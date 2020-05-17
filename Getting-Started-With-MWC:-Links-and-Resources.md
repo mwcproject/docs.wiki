@@ -2,10 +2,10 @@
 If you are using the QT Wallet the relevant detailed Guides are all you should need to get started.
 
 ## Starter Guides 
-* [How to run a MWC Node](how-to-run-a-MWC-Node)
+* [How to run a MWC Node](https://github.com/mwcproject/mwc-node/blob/master/doc/build.md)
 * [[How to run a MWC Node (Windows)|How to run a MWC Node (Windows)]]
 * [How to use the MWC CLI wallet](how-to-use-the-MWC-wallet)
-* [How to Mine](https://github.com/MrCryptoT/mwc-node/blob/master/doc/mwc_mining_guide.md)
+* [How to Mine](https://github.com/mwcproject/mwc-node/blob/master/doc/mwc_mining_guide.md)
 * [Wallet User Guide/Full Documentation](wallet-user-guide)
 
 
