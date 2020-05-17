@@ -1,0 +1,59 @@
+## Get started
+If you are using the QT Wallet the relevant detailed Guides are all you should need to get started.
+
+## Starter Guides 
+* [How to run a MWC Node](how-to-run-a-MWC-Node)
+* [[How to run a MWC Node (Windows)|How to run a MWC Node (Windows)]]
+* [How to use the MWC CLI wallet](how-to-use-the-MWC-wallet)
+* [How to Mine](https://github.com/MrCryptoT/mwc-node/blob/master/doc/mwc_mining_guide.md)
+* [Wallet User Guide/Full Documentation](wallet-user-guide)
+
+
+## Detailed Guides: 
+
+### Receiving Funds
+
+* [Receive over HTTP (NGrok) using the QT Wallet](Receive-via-HTTP-with-ngrok-using-a-QT-Wallet)
+* [Receive over HTTP (Port Forwarding) using the QT Wallet](Receive-via-HTTP-with-a-forwarded-Port-using-a-QT-Wallet)
+* [Receive over HTTP (NGrok) using the CLI Wallet](Receive-via-HTTP-with-ngrok-using-a-CLI-Wallet)
+* [Receive over Files using the QT Wallet](Receive-via-Files-using-a-QT-Wallet)
+* [Receive over Files using the CLI Wallet](Receive-via-Files-using-a-CLI-Wallet)
+* [Receive over Files using a cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md#receivesend-mwc)
+
+### Sending Funds
+
+* [Send over HTTP using the QT Wallet](Send-via-HTTP-using-the-QT-Wallet)
+* [Send over HTTP using the CLI Wallet](Send-via-HTTP-using-the-CLI-Wallet)
+* [Send over Files using the QT Wallet](Send-via-File-using-the-QT-Wallet)
+* [Send over Files using the CLI Wallet](Send-via-File-using-the-CLI-Wallet)
+* [Send over Files using a cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md#receivesend-mwc)
+
+### Restore from Seed / Troubleshooting
+
+* [Restore a QT Wallet from Seed](Restore-a-QT-Wallet-from-Seed)
+* [Restore a CLI Wallet from Seed](Restore-a-CLI-Wallet-from-Seed)
+
+### Managing Funds
+
+* [Create/Manage Instances QT Wallet](Managing-Instances-in-the-QT-Wallet)
+* [Create/Manage Cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md)
+* [Claim HODL Rewards](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/hodl_claims.md)
+* [Lock Outputs to prevent spending](Managing-Outputs-and-locking-them-to-prevent-spending)
+
+
+### Node Management
+
+* [Build, Configuring, and Running the Node](https://github.com/mwcproject/mwc-node/blob/master/doc/build.md)
+* [Solomining Setup](https://www.mwc.mw/mimble-wimble-coin-articles/how-to-solo-mine-the-mimblewimblecoin)
+
+
+### More Information
+
+* [Introduction to MimbleWimble](https://github.com/mimblewimble/MWC/blob/master/doc/intro.md)
+* [Exchange Recommendations](https://github.com/mwcproject/mwc-node/blob/master/doc/exchange_recommendations.md)
+
+### Support
+
+(Be respectful)
+
+* [Discord](https://discord.gg/n5dZaty) - Please use the #questions-node or #questions-wallets channel for help with technical issues. Lobby and Dev channels are for general discussion and development.
