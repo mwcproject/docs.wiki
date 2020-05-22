@@ -32,8 +32,8 @@
 <details>
   <summary>Restore from Seed / Troubleshooting</summary>
 
-* [Restore a QT Wallet from Seed](guides/restore_from_seed_qt-wallet.md)
-* [Restore a CLI Wallet from Seed](guides/restore_from_seed_cli-wallet.md)
+* [Restore a QT Wallet from Seed](Restore-QT-Wallet-from-Seedphrase)
+* [Restore a CLI Wallet from Seed](Restore-CLI-Wallet-from-Seedphrase)
 
 </details>
 
