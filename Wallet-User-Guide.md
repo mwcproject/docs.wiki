@@ -68,11 +68,11 @@ A MWC wallet maintains its state in an LMDB database, with the master seed store
 
 ## Data Directory
 
-By default MWC will create all wallet files in the hidden directory `.MWC` under your home directory (i.e. `~/.MWC`). You can also create and use a wallet with data files in the current directory, as explained in the `MWC-wallet init` command below.
+By default MWC will create all wallet files in the hidden directory `.MWC` under your home directory (i.e. `~/.MWC`). You can also create and use a wallet with data files in the current directory, as explained in the `mwc-wallet init` command below.
 
 ## Logging Output
 
-Logging configuration for the wallet is read from `MWC-wallet.toml`.
+Logging configuration for the wallet is read from `mwc-wallet.toml`.
 
 ## TOR configuration
 
@@ -89,7 +89,7 @@ Logging configuration for the wallet is read from `MWC-wallet.toml`.
 The wallet supports multiple accounts. To set the active account for a wallet command, use the '-a' switch, e.g:
 
 ```sh
-MWC-wallet -a account_1 info
+mwc-wallet -a account_1 info
 ```
 
 All output creation, transaction building, and querying is done against a particular account in the wallet. If the '-a' switch is not provided for a command, the account named 'default' is used.
@@ -99,7 +99,7 @@ All output creation, transaction building, and querying is done against a partic
 The wallet generally needs to talk to a running MWC node in order to remain up-to-date and verify its contents. By default, the wallet tries to contact a node at `127.0.0.1:3413`. To change this, modify the value in the wallet's `MWC_wallet.toml` file. Alternatively, you can provide the `-r` (seRver) switch to the wallet command, e.g.:
 
 ```sh
-MWC-wallet -r "http://192.168.0.2:1341" info
+mwc-wallet -r "http://192.168.0.2:1341" info
 ```
 
 If commands that need to update from a MWC node can't find one, they will generally inform you that the node couldn't be reached and the results could not be verified against the latest chain information.
@@ -109,31 +109,31 @@ If commands that need to update from a MWC node can't find one, they will genera
 Your wallet.seed file, which contains your wallet's unique master seed, is encrypted with your password. Your password is specified at wallet creation time, and must be provided for any wallet operation. You will be prompted for your password when required, but you can also specify it on the command line by providing the `-p` argument. Please note this will place your password in your shell's command history, so use this switch with caution.
 
 ```sh
-MWC-wallet -p mypass info
+mwc-wallet -p mypass info
 ```
 
 # Wallet Commands
 
 ## help
 
-`MWC-wallet --help` will display usage info and all flags.
-`MWC-wallet help [command]` will display flags specific to the command, e.g `MWC-wallet help listen`
+`mwc-wallet --help` will display usage info and all flags.
+`mwc-wallet help [command]` will display flags specific to the command, e.g `mwc-wallet help listen`
 
 ## init
 
-Before using a wallet a new `MWC-wallet.toml` configuration file, master seed (contained in `wallet.seed`) and storage database need to be generated via the init command as follows:
+Before using a wallet a new `mwc-wallet.toml` configuration file, master seed (contained in `wallet.seed`) and storage database need to be generated via the init command as follows:
 
 ```sh
-MWC-wallet init
+mwc-wallet init
 ```
 
 You will be prompted to enter a password for the new wallet. By default, your wallet files will be placed into `~/.MWC`. Alternatively, if you'd like to run a wallet in a directory other than the default, you can run:
 
 ```sh
-MWC-wallet init -h
+mwc-wallet init -h
 ```
 
-This will create a `MWC-wallet.toml` file in the current directory configured to use the data files in the current directory, as well as all needed data files. When running any `MWC-wallet` command, MWC will check the current directory to see if a `mwc-wallet.toml` file exists. If not it will use the default in `~/.MWC`
+This will create a `mwc-wallet.toml` file in the current directory configured to use the data files in the current directory, as well as all needed data files. When running any `mwc-wallet` command, MWC will check the current directory to see if a `mwc-wallet.toml` file exists. If not it will use the default in `~/.MWC`
 
 On a successful wallet init, the wallet will print a 24 (or 12) word recovery phrase, which you should write down and store in a non-digital format. This phrase can be used to re-create your master seed file if it gets lost or corrupted, or if you forget the wallet password. If you'd prefer to use a 12-word recovery phrase, you can also pass in the `--short_wordlist` or `-s` parameter.
 
@@ -144,7 +144,7 @@ It is highly recommended that you back up the `~/.MWC/main/wallet_data/wallet.se
 If you need to recreate your wallet from an existing seed, you can `init` a wallet with an existing recovery phrase using the `-r` `--recover` flag. The following initializes a wallet in the current directory, prompting the user for a recovery phrase to use when creating its `wallet.seed` file.
 
 ```sh
-MWC-wallet init -hr
+mwc-wallet init -hr
 File /home/yeastplume/wallet/mwc-wallet.toml configured and created
 Please enter your recovery phrase:
 phrase> error decide hen crunch despair play entry decorate moon risk mixed exit century razor endless attack either spray small stable fan result wrong brief
@@ -167,7 +167,7 @@ This command will recreate your existing wallet seed. On first run, the wallet w
 The `recover` command is used to display the wallet's 24 (or 12) word recovery phrase, e.g:
 
 ```sh
-MWC-wallet recover
+mwc-wallet recover
 Password:
 Your recovery phrase is:
 
@@ -178,22 +178,22 @@ Please back-up these words in a non-digital format.
 
 ## account
 
-The `account` command is use used to manage wallet accounts. To create a new account, use the `MWC-wallet account` command with the argument '-c', e.g.:
+The `account` command is use used to manage wallet accounts. To create a new account, use the `mwc-wallet account` command with the argument '-c', e.g.:
 
 ```sh
-MWC-wallet account -c my_account
+mwc-wallet account -c my_account
 ```
 
 This will create a new account called 'my_account'. To use this account in subsequent commands, provide the '-a' flag to all wallet commands:
 
 ```sh
-MWC-wallet -a my_account info
+mwc-wallet -a my_account info
 ```
 
 To display a list of created accounts in the wallet, use the 'account' command with no flags:
 
 ```sh
-MWC-wallet account
+mwc-wallet account
 
 ____ Wallet Accounts ____
 
@@ -209,7 +209,7 @@ ____ Wallet Accounts ____
 The `info` command summarizes wallet account balances.
 
 ```sh
-MWC-wallet info
+mwc-wallet info
 Password:
 
 ____ Wallet Summary Info - Account 'default' as of height 13833 ____
@@ -239,18 +239,18 @@ The `listen` command opens an http and (if available) TOR listener on the specif
 * Coinbase Transaction from a mining server
 * Transactions initiated by other parties
 
-By default the `listen` commands runs in a manner that only allows http access from the local machine. To open this port up to other machines, you can either modify the `api_listen_interface` parameter in `MWC-wallet.toml`, or use the `-e` switch:
+By default the `listen` commands runs in a manner that only allows http access from the local machine. To open this port up to other machines, you can either modify the `api_listen_interface` parameter in `mwc-wallet.toml`, or use the `-e` switch:
 
 ```sh
-MWC-wallet -e listen
+mwc-wallet -e listen
 ```
 
 Note that listening externally via the `-e` switch is not necessary when using your TOR hidden service address ([see below](#listening-via-tor).
 
-To change the port on which the wallet is listening, either configure `api_listen_port` in `MWC-wallet.toml` or use the `-l` flag, e.g:
+To change the port on which the wallet is listening, either configure `api_listen_port` in `mwc-wallet.toml` or use the `-l` flag, e.g:
 
 ```sh
-MWC-wallet -l 14000 listen
+mwc-wallet -l 14000 listen
 ```
 
 The wallet will listen for requests until the process is cancelled with `<Ctrl-C>`. Note that external ports/firewalls need to be configured properly if you're expecting requests from outside your local network (well out of the scope of this document). As an alternative to this, you can ensure your wallet is:
@@ -261,7 +261,7 @@ As of v3.0.0, the wallet listener is capable of listening via a TOR hidden servi
 
 The wallet listener will automatically listen via TOR so long as the `tor` or `tor.exe` executable is available on the system path. If TOR is found, the wallet will automatically configure a hidden service and display the wallet's listening address. This address can then be provided to other users to send you funds via the [`send`](#send) command.
 
-Note that the TOR listener still requires the http listener to be active, however it does not need to be listening externally (i.e. with the `-e`) flag. So long as the TOR executable is on the path, it should suffice to run `MWC-wallet listen`.
+Note that the TOR listener still requires the http listener to be active, however it does not need to be listening externally (i.e. with the `-e`) flag. So long as the TOR executable is on the path, it should suffice to run `mwc-wallet listen`.
 
 You can prevent starting the TOR listener with the `-n`,`--no-tor` flag.
 
@@ -287,7 +287,7 @@ There are currently several methods of sending:
 If the recipient is running an accessible wallet listener, sending a transaction via HTTP is the most direct method. Usually, all that should be required are the destination (`-d`) and the amount itself. To send an amount to another listening wallet:
 
 ```sh
-MWC-wallet send -d "http://192.168.0.10:13415" 60.00
+mwc-wallet send -d "http://192.168.0.10:13415" 60.00
 ```
 
 This will create a transaction with the other wallet listening at 192.168.0.10, port 13415 which credits the other wallet 60 MWCs while debiting the 60 MWC + fees from your wallet.
@@ -297,7 +297,7 @@ This will create a transaction with the other wallet listening at 192.168.0.10, 
 If the recipient is running a TOR listener (see the [`listen`](#listen) command above), you can send directly to the listener's TOR hidden service address:
 
 ```sh
-MWC-wallet send -d "http://zw5ws7q4oh3arzskmlkco6ia4awmjr2usv72ax7z3pfmhvklhmavzoid.onion" 60.00
+mwc-wallet send -d "http://zw5ws7q4oh3arzskmlkco6ia4awmjr2usv72ax7z3pfmhvklhmavzoid.onion" 60.00
 ```
 
 ### Sending via File
@@ -307,18 +307,18 @@ MWC-wallet send -d "http://zw5ws7q4oh3arzskmlkco6ia4awmjr2usv72ax7z3pfmhvklhmavz
 Transaction can also be created via the exchange of files. If the parameter `-m file` is specified, MWC wallet will generate a partial transaction file under the file name specified in the `-d` flag:
 
 ```sh
-MWC-wallet send -d "transaction.tx" -m file 60.00
+mwc-wallet send -d "transaction.tx" -m file 60.00
 ```
 
 This file then needs to be sent to the recipient, who can then import the transaction into their wallet using:
 ```sh
-MWC-wallet receive -i transaction.tx
+mwc-wallet receive -i transaction.tx
 ```
 
 This will create a `transaction.tx.response` file, which the recipient must send back to the sender to finalize:
 
 ```sh
-MWC-wallet finalize -i transaction.tx.response`
+mwc-wallet finalize -i transaction.tx.response`
 ```
 
 ### Self Sending
@@ -326,13 +326,13 @@ MWC-wallet finalize -i transaction.tx.response`
 You can also create a transaction entirely within your own wallet by specifying the method 'self'. Using the 'self' method, you can send yourself money in a single command (for testing purposes,) or distribute funds between accounts within your wallet without having to run a listener or manipulate files. For instance, to send funds from your wallet's 'default' account to an account called 'account1', use:
 
 ```sh
-MWC-wallet send -m self -d "account1" 60
+mwc-wallet send -m self -d "account1" 60
 ```
 
 or, to send between accounts, use the -a flag to specify the source account:
 
 ```sh
-MWC-wallet -a "my_source_account" send -m self -d "my_dest_account" 60
+mwc-wallet -a "my_source_account" send -m self -d "my_dest_account" 60
 ```
 
 When sending to self, the transaction will be created and posted to the chain in the same operation.
@@ -348,13 +348,13 @@ Conveniently, this address also corresponds to the TOR hidden service address us
 To request the that the recipient complete a payment proof as part of a transaction, use the `--request-payment-proof` (`-y`) flag when performing as send. If sending via TOR:
 
 ```sh
-MWC-wallet send -y -d "http://zw5ws7q4oh3arzskmlkco6ia4awmjr2usv72ax7z3pfmhvklhmavzoid.onion" 60.00
+mwc-wallet send -y -d "http://zw5ws7q4oh3arzskmlkco6ia4awmjr2usv72ax7z3pfmhvklhmavzoid.onion" 60.00
 ```
 
 If not sending via TOR, a payment proof can still be specified so long as the recipient provides the user with their address (which can be retrieved via the [`address`](#address) command). If not sending via TOR, this must be provided via the `--proof-address` (`-z`) option:
 
 ```sh
-MWC-wallet send -y -z zw5ws7q4oh3arzskmlkco6ia4awmjr2usv72ax7z3pfmhvklhmavzoid -d "http://192.168.0.2:3415" 60.00
+mwc-wallet send -y -z zw5ws7q4oh3arzskmlkco6ia4awmjr2usv72ax7z3pfmhvklhmavzoid -d "http://192.168.0.2:3415" 60.00
 ```
 
 Once a payment-proof enabled transaction is completed, the proof can be viewed in the sender's transaction log when viewing a single transaction (see the [`txs`](#txs) command). It can also be exported and verified via the [`export-proof` and `verify_proof`](#export_proof-and-verify_proof) commands.
@@ -368,20 +368,20 @@ Once a payment-proof enabled transaction is completed, the proof can be viewed i
 * `-s` 'Selection strategy', which can be 'all' or 'smallest'. This defaults to `smallest`, which chooses the minimum number of outputs needed from your wallet to cover the requested amount. You can also use `all`, which reduces your wallet size and increases operation speed by consolidating your wallet's content (up to a maximum number of inputs) into a single output. The downside of this that the entire contents of your wallet remains locked until the transaction is validated on the chain. To use this method:
 
 ```sh
-MWC-wallet send -d "http://192.168.0.10:13415" -s all 60.00
+mwc-wallet send -d "http://192.168.0.10:13415" -s all 60.00
 ```
 
 * `-f` 'Fluff' MWC uses a protocol called 'Dandelion' which bounces your transaction directly through several listening nodes in a 'Stem Phase' before randomly 'Fluffing', i.e. broadcasting it to the entire network. This reduces traceability at the cost of lengthening the time before your transaction appears on the chain. To ignore the stem phase and broadcast immediately:
 
 ```sh
-MWC-wallet send -f -d "http://192.168.0.10:13415" 60.00
+mwc-wallet send -f -d "http://192.168.0.10:13415" 60.00
 ```
 
-* `-g` 'Message' - You can specify an optional message to include alongside your transaction data. This message is purely for informational purposes between all transacting participants, and is not included in transaction data sent to the chain. Each participant message includes a signature that can be verified with the participant's public key. A message can also be specified by the recipient during a `MWC-wallet receive`
+* `-g` 'Message' - You can specify an optional message to include alongside your transaction data. This message is purely for informational purposes between all transacting participants, and is not included in transaction data sent to the chain. Each participant message includes a signature that can be verified with the participant's public key. A message can also be specified by the recipient during a `mwc-wallet receive`
 command.
 
 ```sh
-MWC-wallet send -f -d "http://192.168.0.10:13415" -g "This is from Dave" 60.00
+mwc-wallet send -f -d "http://192.168.0.10:13415" -g "This is from Dave" 60.00
 ```
 
 * `-b`, `--ttl_blocks` - If this is specified, the number of blocks into the future after which wallets should refuse to process transaction further. This can be useful for putting time limits on transaction finalization, but please note this is not enforced at the MWC protocol level; it's completely up to individual wallets whether they wish to respect this flag.
@@ -393,13 +393,13 @@ It is also possible to send an `invoice` transaction, e.g. a transaction in whic
 Since invoice transactions require manual confirmation from the party inserting the funds, they can only be created and sent to payers via file. The command is
 
 ```sh
-MWC-wallet invoice -d "invoice.tx" 60.00
+mwc-wallet invoice -d "invoice.tx" 60.00
 ```
 
 The transaction file can be sent to the other party, who can choose to fill out the transaction using the [`pay`](#pay) command:
 
 ```sh
-MWC-wallet pay -m file -i "invoice.tx" -d "invoice.tx.resp"
+mwc-wallet pay -m file -i "invoice.tx" -d "invoice.tx.resp"
 
 Password: 
 
@@ -427,7 +427,7 @@ This file can then be sent back to the initiator for completion via the [`finali
 Note that it is possible to send the paid transaction directly back to the initiator's listening wallet:
 
 ```sh
-MWC-wallet pay -i "invoice.tx" -d zw5ws7q4oh3arzskmlkco6ia4awmjr2usv72ax7z3pfmhvklhmavzoid
+mwc-wallet pay -i "invoice.tx" -d zw5ws7q4oh3arzskmlkco6ia4awmjr2usv72ax7z3pfmhvklhmavzoid
 ```
 
 See the [`pay`](#pay) command for further details
@@ -437,7 +437,7 @@ See the [`pay`](#pay) command for further details
 Simply displays all the the outputs in your wallet: e.g:
 
 ```sh
-MWC-wallet outputs
+mwc-wallet outputs
 Wallet Outputs - Account 'default' - Block Height: 49                                                                                                               
 ------------------------------------------------------------------------------------------------------------------------------------------------
  Key Id                Child Key Index  Block Height  Locked Until  Status       Is Coinbase?  Num. of Confirmations  Value         Transaction
@@ -460,7 +460,7 @@ Wallet Outputs - Account 'default' - Block Height: 12548
 Spent outputs are not shown by default. To show them, provide the `-s` flag.
 
 ```sh
-MWC-wallet -s outputs
+mwc-wallet -s outputs
 ```
 
 ## txs
@@ -468,7 +468,7 @@ MWC-wallet -s outputs
 Every time an operation is performed in your wallet (receive coinbase, send, receive), an entry is added to an internal transaction log containing vital information about the transaction. Because the Mimblewimble chain contains no identifying information whatsoever, this transaction log is necessary in order to allow your wallet to keep track of what was sent and received. To view the contents of the transaction log, use the `txs` command:
 
 ```sh
-MWC-wallet txs
+mwc-wallet txs
 Transaction Log - Account 'default' - Block Height: 353623                                                                                                                                                                                                                                                                     
 ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
  Id  Type         Shared Transaction Id                 Creation Time        TTL Cutoff Height  Confirmed?  Confirmation Time    Num.    Num.     Amount    Amount   Fee    Net         Payment   Kernel                                                              Tx  
@@ -493,7 +493,7 @@ Transaction Log - Account 'default' - Block Height: 353623
 To see the inputs/outputs associated with a particular transaction, as well as any messages or payment proofs associated with the transaction use the `-i` switch providing the Id of the given transaction, e.g:
 
 ```sh
-MWC-wallet txs -i 26
+mwc-wallet txs -i 26
 Transaction Log - Account 'default' - Block Height: 353625
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
  Id  Type     Shared Transaction Id                 Creation Time        TTL Cutoff Height  Confirmed?  Confirmation Time    Num.    Num.     Amount    Amount   Fee    Net         Payment   Kernel                                                              Tx  
@@ -535,7 +535,7 @@ Sender Signature: 66aee2aa869b949a05af45a380826cf820dd3759a0c57ac887c754ad932498
 
 Everything before Step 6 in the [`send`](#send) phase above happens completely locally in the wallets' data storage and separately from the chain. Since it's very easy for a sender, (through error or malice,) to fail to post a transaction to the chain, it's very possible for the contents of a wallet to become locked, with all outputs unable to be selected because the wallet is waiting for a transaction that will never hit the chain to complete. 
 
-For example, this transaction from `MWC-wallet txs` is showing as `confirmed == false`:
+For example, this transaction from `mwc-wallet txs` is showing as `confirmed == false`:
 
 ```sh
  8   Sent Tx      ac6778e1-7fdc-423e-ba78-5f3b05b840af  2019-12-03 20:30:42  None               false       None                 2       1        765.936   766.943  0.007  -1.007      None      0923fdb0447b15fd1548939e6ad5a8b0c69abeafd082555553deefbecf52cb78e7  Yes                                                                                                                                                                                                                                                          
@@ -546,8 +546,8 @@ Meaning the wallet has not seen any of the associated outputs on the chain. If i
 Running against the data above, as an example:
 
 ```sh
-MWC-wallet cancel -i 8
-MWC-wallet txs -i 8
+mwc-wallet cancel -i 8
+mwc-wallet txs -i 8
 Transaction Log - Account 'default' - Block Height: 353626
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
  Id  Type         Shared Transaction Id                 Creation Time        TTL Cutoff Height  Confirmed?  Confirmation Time  Num.    Num.     Amount    Amount   Fee    Net         Payment   Kernel                                                              Tx  
@@ -585,10 +585,10 @@ Be sure to use this command with caution. It's generally best to confirm with th
 
 If you're the sender of a posted transaction that doesn't confirm on the chain (due to a fork or full transaction pool), you can repost the copy of it that MWC automatically stores in your wallet data whenever a transaction is finalized. This doesn't need to communicate with the recipient again, it just re-posts a transaction created during a previous `send` attempt.  
 
-To do this, look up the transaction id using the `MWC-wallet txs` command, and using the id (say 3 in this example,) enter:
+To do this, look up the transaction id using the `mwc-wallet txs` command, and using the id (say 3 in this example,) enter:
 
 ```sh
-MWC-wallet repost -i 3
+mwc-wallet repost -i 3
 ```
 
 This will attempt to repost the transaction to the chain. Note this won't attempt to send if the transaction is already marked as 'confirmed' within the wallet.
@@ -596,7 +596,7 @@ This will attempt to repost the transaction to the chain. Note this won't attemp
 You can also use the `repost` command to dump the transaction in a raw json format with the `-m` (duMp) switch, e.g:
 
 ```sh
-MWC-wallet repost -i 3 -m tx_3.json
+mwc-wallet repost -i 3 -m tx_3.json
 ```
 
 This will create a file called tx_3.json containing your raw transaction data. Note that this formatting in the file isn't very user-readable.
@@ -606,7 +606,7 @@ This will create a file called tx_3.json containing your raw transaction data. N
 This command outputs your unique wallet address which can be provided to a sender to request a payment proof. When transacting via methods other than TOR, this will need to be provided to the sender manually.
 
 ```sh
-MWC-wallet address
+mwc-wallet address
 Password: 
 
 Address for account - default
@@ -630,13 +630,13 @@ Pays a file-based invoice transaction received from an initiator. Note that many
 Used to complete a file-based transaction that has already been completed by the transaction recipient. For example:
 
 ```sh
-MWC-wallet finalize -i "tx_3.tx.resp"
+mwc-wallet finalize -i "tx_3.tx.resp"
 ```
 
 This will attempt to finalize the transaction and post it to the chain. If you don't wish the completed transaction to be posted to the chain, specify an output file with the `-d`, `--dest` option:
 
 ```sh
-MWC-wallet finalize -d "tx_3_finalized.tx" -i "tx_3.tx.resp"
+mwc-wallet finalize -d "tx_3_finalized.tx" -i "tx_3.tx.resp"
 ```
 
 This finalized transaction can then be posted to the chain via the [`post`](#post) command.
@@ -646,7 +646,7 @@ This finalized transaction can then be posted to the chain via the [`post`](#pos
 Posts a finalized transaction saved to file via the [`finalize`](#finalize) command.
 
 ```sh
-MWC-wallet post -i "tx_3_finalized.tx"
+mwc-wallet post -i "tx_3_finalized.tx"
 ```
 
 ## scan
@@ -656,13 +656,13 @@ The wallet continually scans the outputs on the chain to help ensure the wallet 
 It should not usually be necessary to run the `scan` command manually. However, if for some reason the you believe your outputs and transactions are in an inconsistent state, you can initiate a manual `scan` process, which will scan the node's entire output set and attempt to fix/restore missing outputs and transactions:
 
 ```sh
-MWC-wallet scan
+mwc-wallet scan
 ```
 
 If you'd like to limit the scan to a certain number of blocks, you can specify the first block from which to scan via the `-h`, `--start_height` option:
 
 ```sh
-MWC-wallet scan -h 500000
+mwc-wallet scan -h 500000
 ```
 
 The `scan` command will scan the entire UTXO set from the node, identify which outputs are yours and update your wallet state to be consistent with what's currently in the UTXO set. This command will unlock all outputs, restore any missing outputs, and mark any outputs that have been marked 'Spent' but are still in the UTXO set as 'Unspent' (as can happen during a fork). 
@@ -670,12 +670,12 @@ The `scan` command will scan the entire UTXO set from the node, identify which o
 If you would like to also cancel any transaction log entries and delete any unconfirmed outputs, you can specify the `-d`, `--delete-unconfirmed` flag:
 
 ```sh
-MWC-wallet scan -d
+mwc-wallet scan -d
 ```
 
 In addition to the above repairs, this command will also attempt to cancel any transaction log entries associated with any locked outputs and unlock the outputs. For these reasons, you should be fairly sure that nobody will attempt to post any unconfirmed transactions involving your wallet before using the -d flag, (but even it someone does, it should be possible to re-run this command to fix any resulting issues.
 
-Also note that on initializing a wallet from an existing seed via the [`MWC-wallet init -r`](#init) command, this scan is performed automatically on first run.
+Also note that on initializing a wallet from an existing seed via the [`mwc-wallet init -r`](#init) command, this scan is performed automatically on first run.
 
 ## export_proof and verify_proof
 
@@ -686,7 +686,7 @@ Payment proofs can be exported for validation by other wallets. To export a paym
 The sender can then export the payment proof by specifying either the transaction ID or transaction log ID of the transaction:
 
 ```sh
-MWC-wallet export_proof -i 26 proof.txt
+mwc-wallet export_proof -i 26 proof.txt
 ```
 
 Another wallet can then verify this proof via the `verify_proof` command. Briefly, this ensures that:
@@ -696,7 +696,7 @@ Another wallet can then verify this proof via the `verify_proof` command. Briefl
 Additionally, if the sender or recipient address belongs to the wallet doing the verification, the user will be informed.
 
 ```sh
-MWC-wallet verify_proof proof.txt
+mwc-wallet verify_proof proof.txt
 Password: 
 Payment proof's signatures are valid.
 The proof's recipient address belongs to this wallet.
@@ -713,13 +713,13 @@ MWC comes bundled with an experimental keybase.io plugin. The keybase client mus
 
 Recipient starts a keybase listener.
 ```sh
-MWC-wallet listen -m keybase
+mwc-wallet listen -m keybase
 ```
 
 Sender creates a transaction, sends it to the recipient and awaits for the reply.
 
 ```sh
-MWC-wallet send <amount> -m keybase -d <recipient>
+mwc-wallet send <amount> -m keybase -d <recipient>
 ```
 
 Where recipient is a keybase username. If everything goes well the transaction is finalized and sent to the node for broadcasting.
