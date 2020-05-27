@@ -68,7 +68,7 @@ A MWC wallet maintains its state in an LMDB database, with the master seed store
 
 ## Data Directory
 
-By default MWC will create all wallet files in the hidden directory `.MWC` under your home directory (i.e. `~/.MWC`). You can also create and use a wallet with data files in the current directory, as explained in the `mwc-wallet init` command below.
+By default MWC will create all wallet files in the hidden directory `.mwc` under your home directory (i.e. `~/.mwc`). You can also create and use a wallet with data files in the current directory, as explained in the `mwc-wallet init` command below.
 
 ## Logging Output
 
@@ -127,17 +127,17 @@ Before using a wallet a new `mwc-wallet.toml` configuration file, master seed (c
 mwc-wallet init
 ```
 
-You will be prompted to enter a password for the new wallet. By default, your wallet files will be placed into `~/.MWC`. Alternatively, if you'd like to run a wallet in a directory other than the default, you can run:
+You will be prompted to enter a password for the new wallet. By default, your wallet files will be placed into `~/.mwc`. Alternatively, if you'd like to run a wallet in a directory other than the default, you can run:
 
 ```sh
 mwc-wallet init -h
 ```
 
-This will create a `mwc-wallet.toml` file in the current directory configured to use the data files in the current directory, as well as all needed data files. When running any `mwc-wallet` command, MWC will check the current directory to see if a `mwc-wallet.toml` file exists. If not it will use the default in `~/.MWC`
+This will create a `mwc-wallet.toml` file in the current directory configured to use the data files in the current directory, as well as all needed data files. When running any `mwc-wallet` command, MWC will check the current directory to see if a `mwc-wallet.toml` file exists. If not it will use the default in `~/.mwc`
 
 On a successful wallet init, the wallet will print a 24 (or 12) word recovery phrase, which you should write down and store in a non-digital format. This phrase can be used to re-create your master seed file if it gets lost or corrupted, or if you forget the wallet password. If you'd prefer to use a 12-word recovery phrase, you can also pass in the `--short_wordlist` or `-s` parameter.
 
-It is highly recommended that you back up the `~/.MWC/main/wallet_data/wallet.seed` file somewhere safe and private, and ensure you somehow remember the password used to encrypt the wallet seed file.
+It is highly recommended that you back up the `~/.mwc/main/wallet_data/wallet.seed` file somewhere safe and private, and ensure you somehow remember the password used to encrypt the wallet seed file.
 
 ### Recovering from an existing seed
 
