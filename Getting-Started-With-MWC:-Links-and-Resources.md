@@ -45,7 +45,7 @@ If you are using the QT Wallet the relevant detailed Guides are all you should n
 
 * [Build, Configuring, and Running the Node](https://github.com/mwcproject/mwc-node/blob/master/doc/build.md)
 * [Solomining Setup](https://www.mwc.mw/mimble-wimble-coin-articles/how-to-solo-mine-the-mimblewimblecoin)
-
+* [Installing openssl Linux](https://github.com/mwcproject/mwc-wallet/blob/master/doc/installing_openssl.md)
 
 ### More Information
 
