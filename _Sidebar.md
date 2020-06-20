@@ -78,7 +78,7 @@
 
 * [[FAQ|FAQ]]
 * [Exchange Recommendations](https://github.com/mwcproject/mwc-node/blob/master/doc/exchange_recommendations.md)
-
+* [TOR Implementation](https://github.com/mwcproject/mwc-wallet/blob/master/doc/tor_for_exchanges_pools.md)
 </details>
 
 
