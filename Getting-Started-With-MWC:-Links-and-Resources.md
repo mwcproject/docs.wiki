@@ -51,6 +51,7 @@ If you are using the QT Wallet the relevant detailed Guides are all you should n
 
 * [Introduction to MimbleWimble](https://github.com/mimblewimble/MWC/blob/master/doc/intro.md)
 * [Exchange Recommendations](https://github.com/mwcproject/mwc-node/blob/master/doc/exchange_recommendations.md)
+* [TOR Implementation](https://github.com/mwcproject/mwc-wallet/blob/master/doc/tor_for_exchanges_pools.md)
 
 ### Support
 
