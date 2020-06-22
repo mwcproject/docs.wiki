@@ -1,5 +1,3 @@
-# Send via HTTP using the CLI Wallet
-
 ## Contents : 
   * [Requirements](#requirements)
   * [Send via HTTP using the CLI Wallet](#send-via-http-using-the-cli-wallet-1)
