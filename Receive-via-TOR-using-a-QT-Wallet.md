@@ -1,5 +1,3 @@
-# Receive via TOR using a QT Wallet  
-
 ## Contents : 
   * [Requirements](#requirements)
   * [Receive via TOR using a QT Wallet](#Receive-via-TOR-using-a-QT-Wallet)
