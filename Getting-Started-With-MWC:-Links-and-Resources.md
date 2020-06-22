@@ -32,6 +32,7 @@ If you are using the QT Wallet the relevant detailed Guides are all you should n
 
 * [Restore a QT Wallet from Seed](Restore-a-QT-Wallet-from-Seed)
 * [Restore a CLI Wallet from Seed](Restore-a-CLI-Wallet-from-Seed)
+* [Troubleshooting TOR](Troubleshooting-TOR)
 
 ### Managing Funds
 
