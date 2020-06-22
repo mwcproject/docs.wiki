@@ -36,7 +36,7 @@
 
 * [Restore a QT Wallet from Seed](Restore-QT-Wallet-from-Seedphrase)
 * [Restore a CLI Wallet from Seed](Restore-CLI-Wallet-from-Seedphrase)
-
+* [Troubleshooting TOR](Troubleshooting-TOR)
 </details>
 
 <details>
