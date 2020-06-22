@@ -1,5 +1,3 @@
-# Send via File using the CLI Wallet
-
 ## Contents : 
   * [Requirements](#requirements)
   * [Send via File using the CLI Wallet](#send-via-file-using-the-cli-wallet-1)
