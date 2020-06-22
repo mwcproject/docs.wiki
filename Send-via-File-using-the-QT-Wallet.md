@@ -1,5 +1,3 @@
-# Send via File using the QT Wallet
-
 ## Contents : 
   * [Requirements](#requirements)
   * [Send via File using the GUI Wallet](#Send-via-File-using-the-GUI-Wallet)
