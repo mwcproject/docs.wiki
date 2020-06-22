@@ -102,57 +102,6 @@ To follow this tutorial, you will need the following:
   <br />
   <br /> 
   
-  - By default, the HTTP listener is disabled, as you can see below.
-  
-  ![httpdisable](https://github.com/mwcproject/docs/blob/master/static/img/gui1.png "HTTP listener offline")  
-  
-  <br />
-  <br /> 
-  <br /> 
-  
-  - To enable the HTTP listener click the gear Icon at the Top right of your Wallet, then click on `listeners` to get into the "listener" Page.
-  
-   ![settings](https://github.com/mwcproject/docs/blob/master/static/img/gui2.png "Listener Page")  
-   
-   <br />
-   <br /> 
-   <br /> 
-   
-  - Then click on _**Configure**_ to set-up the HTTP listener as we can see below.
-  
-  ![configure](https://github.com/mwcproject/docs/blob/master/static/img/gui3.png "Configure HTTP listener")
-  
-  <br />
-  <br /> 
-  <br /> 
-  
-  - A tab named _**FOREIGN API LISTENER**_ will open, in there tick the checkbox _**Activate Foreign REST API listener**_, to enable the HTTP listener. 
-  
-  - Make sure to edit the _**Listening Address**_ to `127.0.0.1:3415`, then you can click on _**Apply**_.
-  > Note that if you use the ip:port address instead of ngrok address, you will need to set this to `0.0.0.0:3415`
-
-  ![enable](https://github.com/mwcproject/docs/blob/master/static/img/gui4.png "FOREIGN API LISTENER")  
-  
-  <br />
-  <br /> 
-  <br /> 
-
-  - A warning pop-up, click on _**Continue**_ then the wallet will restart.
-    
-  ![warning](https://github.com/mwcproject/docs/blob/master/static/img/gui5.png "Warning pop-up")  
-  
-  <br />
-  <br /> 
-  <br /> 
-
-  - As we can see below, the HTTP listener is now _**Online**_.
-  
-   ![withdrawal](https://github.com/mwcproject/docs/blob/master/static/img/gui6.png "withdrawal")
-   
-  <br /> 
-  <br /> 
-  <br /> 
-
 - Now you can run ngrok to expose your local web server and type in newly opened ngrok terminal : 
 
   - On Windows 7-10 :
@@ -170,7 +119,7 @@ To follow this tutorial, you will need the following:
   <br />
 
 
-- Once you have the http listener on the MWC wallet and ngrok running, you can make your withdrawal with the ngrok address that you can find on the ngrok terminal as we can see below.
+- Once you have the MWC wallet and ngrok running, you can make your withdrawal with the ngrok address that you can find on the ngrok terminal as we can see below.
 
    > Make sure to have the MWC wallet and ngrok open and running. Note that a typical ngrok address for withdrawal is : https://xxxxxx.ngrok.io
    
