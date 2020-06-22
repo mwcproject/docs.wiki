@@ -1,7 +1,4 @@
 
-# Restore QT-Wallet from Seedphrase 
-
-
 ## Contents : 
   * [Preamble](#preamble)
   * [Restore and keep Chaindata](#Restore-and-keep-Chaindata)
