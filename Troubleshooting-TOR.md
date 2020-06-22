@@ -17,7 +17,7 @@ Set the Foreign API Listener to 127.0.0.1:3415 and restart the QT Wallet.
 You can do this by:
 1) Start and unlock your wallet
 
-2) Enter the Listener Settings by clikcing the Gear Icon and selecting "Listeners"
+2) Enter the Listener Settings by clicking the Gear Icon and selecting "Listeners"
 
    ![settings](https://github.com/mwcproject/docs/blob/master/static/img/gui2.png "Listener Page")  
 
