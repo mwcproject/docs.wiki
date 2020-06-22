@@ -1,5 +1,3 @@
-# Receive via Files using a CLI Wallet  
-
 
 ## Contents : 
   * [Requirements](#requirements)
