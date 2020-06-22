@@ -2,24 +2,24 @@
 <details>
   <summary>Sending Guides</summary>
 
-* [Send over HTTP using the QT Wallet](Send-via-HTTP-using-the-QT-Wallet)
-* [Send over HTTP using the CLI Wallet](Send-via-HTTP-using-the-CLI-Wallet)
-* [Send over Files using the QT Wallet](Send-via-File-using-the-QT-Wallet)
-* [Send over Files using the CLI Wallet](Send-via-File-using-the-CLI-Wallet)
-* [Send over Files using a cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md#receivesend-mwc)
-* [Send over TOR using the QT Wallet](Send-via-TOR-using-the-QT-Wallet)
+* [Send over HTTP QT Wallet](Send-via-HTTP-using-the-QT-Wallet)
+* [Send over HTTP CLI Wallet](Send-via-HTTP-using-the-CLI-Wallet)
+* [Send over Files QT Wallet](Send-via-File-using-the-QT-Wallet)
+* [Send over Files CLI Wallet](Send-via-File-using-the-CLI-Wallet)
+* [Send over Files Cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md#receivesend-mwc)
+* [Send over TOR QT Wallet](Send-via-TOR-using-the-QT-Wallet)
 </details>
 
 <details>
   <summary>Receiving Guides</summary>
 
-* [Receive over HTTP (NGrok) using the QT Wallet](Receive-via-HTTP-with-ngrok-using-a-QT-Wallet)
-* [Receive over HTTP (Port Forwarding) using the QT Wallet](Receive-via-HTTP-with-a-forwarded-Port-using-a-QT-Wallet)
-* [Receive over HTTP (NGrok) using the CLI Wallet](Receive-via-HTTP-with-ngrok-using-a-CLI-Wallet)
-* [Receive over Files using the QT Wallet](Receive-via-Files-using-a-QT-Wallet)
-* [Receive over Files using the CLI Wallet](Receive-via-Files-using-a-CLI-Wallet)
-* [Receive over Files using a cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md#receivesend-mwc)
-* [Receive over TOR using the QT Wallet](Receive-via-TOR-using-a-QT-Wallet)
+* [Receive over HTTP (NGrok) QT Wallet](Receive-via-HTTP-with-ngrok-using-a-QT-Wallet)
+* [Receive over HTTP (Port Forwarding) QT Wallet](Receive-via-HTTP-with-a-forwarded-Port-using-a-QT-Wallet)
+* [Receive over HTTP (NGrok) CLI Wallet](Receive-via-HTTP-with-ngrok-using-a-CLI-Wallet)
+* [Receive over Files QT Wallet](Receive-via-Files-using-a-QT-Wallet)
+* [Receive over Files CLI Wallet](Receive-via-Files-using-a-CLI-Wallet)
+* [Receive over Files Cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md#receivesend-mwc)
+* [Receive over TOR QT Wallet](Receive-via-TOR-using-a-QT-Wallet)
 </details>
 
 
