@@ -1,5 +1,3 @@
-# Send via HTTP using the QT Wallet
-
 ## Contents : 
   * [Requirements](#requirements)
   * [Send via HTTP using the GUI Wallet](#Send-via-HTTP-using-the-GUI-Wallet)
