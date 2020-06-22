@@ -1,5 +1,3 @@
-# Receive via Files using a QT Wallet  
-
 
 ## Contents : 
   * [Requirements](#requirements)
