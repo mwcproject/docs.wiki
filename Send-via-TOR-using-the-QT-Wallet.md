@@ -1,5 +1,3 @@
-# Send via TOR using the QT Wallet
-
 ## Contents : 
   * [Requirements](#requirements)
   * [Send via TOR using the QT Wallet](#Send-via-TOR-using-the-GUI-Wallet)
