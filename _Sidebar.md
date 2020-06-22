@@ -7,6 +7,7 @@
 * [Send over Files using the QT Wallet](Send-via-File-using-the-QT-Wallet)
 * [Send over Files using the CLI Wallet](Send-via-File-using-the-CLI-Wallet)
 * [Send over Files using a cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md#receivesend-mwc)
+* [Send over TOR using the QT Wallet](Send-via-TOR-using-the-QT-Wallet)
 </details>
 
 <details>
@@ -18,6 +19,7 @@
 * [Receive over Files using the QT Wallet](Receive-via-Files-using-a-QT-Wallet)
 * [Receive over Files using the CLI Wallet](Receive-via-Files-using-a-CLI-Wallet)
 * [Receive over Files using a cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md#receivesend-mwc)
+* [Receive over TOR using the QT Wallet](Receive-via-TOR-using-a-QT-Wallet)
 </details>
 
 
