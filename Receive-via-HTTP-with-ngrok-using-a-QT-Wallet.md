@@ -21,9 +21,8 @@ To follow this tutorial, you will need the following:
  First let's lay out the overall procedure, more detailed instructions with screenshots are below:
  
  1) Start NGrok
- 2) Enable the HTTP Listener
- 3) Request the Payment
- 4) Dont close the wallet until the payment was received
+ 2) Request the Payment
+ 3) Dont close the wallet until the payment was received
  
   
 - **Download [Ngrok](https://ngrok.com/download) with no account on all plateforms** with the link below :  
