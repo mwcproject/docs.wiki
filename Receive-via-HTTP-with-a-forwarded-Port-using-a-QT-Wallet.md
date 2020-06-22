@@ -19,7 +19,7 @@ To follow this tutorial, you will need the following:
  
  First let's lay out the overall procedure, more detailed instructions with screenshots are below:
  
- 1) Enable the HTTP Listener
+ 1) Configure the HTTP Listener
  2) Request the Payment
  3) Dont close the wallet until the payment was received
  
@@ -27,15 +27,14 @@ To follow this tutorial, you will need the following:
   <br />
   <br /> 
   
-  - By default, the HTTP listener is disabled, as you can see below.
+  - By default, the HTTP listener is enabled, but configured for another Usecase. 
   
   ![httpdisable](https://github.com/mwcproject/docs/blob/master/static/img/gui1.png "HTTP listener offline")  
   
-  <br />
-  <br /> 
+ 
   <br /> 
   
-  - To enable the HTTP listener click the gear Icon at the Top right of your Wallet, then click on `listeners` to get into the "listener" Page.
+  - To configure the HTTP listener click the gear Icon at the Top right of your Wallet, then click on `listeners` to get into the "listener" Page.
   
    ![settings](https://github.com/mwcproject/docs/blob/master/static/img/gui2.png "listener Page")  
    
