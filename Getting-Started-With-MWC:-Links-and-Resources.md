@@ -13,21 +13,21 @@ If you are using the QT Wallet the relevant detailed Guides are all you should n
 
 ### Receiving Funds
 
-* [Receive over HTTP (NGrok) using the QT Wallet](Receive-via-HTTP-with-ngrok-using-a-QT-Wallet)
-* [Receive over HTTP (Port Forwarding) using the QT Wallet](Receive-via-HTTP-with-a-forwarded-Port-using-a-QT-Wallet)
-* [Receive over HTTP (NGrok) using the CLI Wallet](Receive-via-HTTP-with-ngrok-using-a-CLI-Wallet)
-* [Receive over Files using the QT Wallet](Receive-via-Files-using-a-QT-Wallet)
-* [Receive over Files using the CLI Wallet](Receive-via-Files-using-a-CLI-Wallet)
-* [Receive over Files using a cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md#receivesend-mwc)
-
+* [Receive via HTTP (NGrok) using the QT Wallet](Receive-via-HTTP-with-ngrok-using-a-QT-Wallet)
+* [Receive via er HTTP (Port Forwarding) using the QT Wallet](Receive-via-HTTP-with-a-forwarded-Port-using-a-QT-Wallet)
+* [Receive via HTTP (NGrok) using the CLI Wallet](Receive-via-HTTP-with-ngrok-using-a-CLI-Wallet)
+* [Receive via Files using the QT Wallet](Receive-via-Files-using-a-QT-Wallet)
+* [Receive via Files using the CLI Wallet](Receive-via-Files-using-a-CLI-Wallet)
+* [Receive via Files using a cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md#receivesend-mwc)
+* [Receive via TOR - QT Wallet](Send-via-TOR-using-the-QT-Wallet)
 ### Sending Funds
 
-* [Send over HTTP using the QT Wallet](Send-via-HTTP-using-the-QT-Wallet)
-* [Send over HTTP using the CLI Wallet](Send-via-HTTP-using-the-CLI-Wallet)
-* [Send over Files using the QT Wallet](Send-via-File-using-the-QT-Wallet)
-* [Send over Files using the CLI Wallet](Send-via-File-using-the-CLI-Wallet)
-* [Send over Files using a cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md#receivesend-mwc)
-
+* [Send via HTTP using the QT Wallet](Send-via-HTTP-using-the-QT-Wallet)
+* [Send via HTTP using the CLI Wallet](Send-via-HTTP-using-the-CLI-Wallet)
+* [Send via Files using the QT Wallet](Send-via-File-using-the-QT-Wallet)
+* [Send via Files using the CLI Wallet](Send-via-File-using-the-CLI-Wallet)
+* [Send via Files using a cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md#receivesend-mwc)
+* [Send via TOR - QT Wallet](Send-via-TOR-using-the-QT-Wallet)
 ### Restore from Seed / Troubleshooting
 
 * [Restore a QT Wallet from Seed](Restore-a-QT-Wallet-from-Seed)
