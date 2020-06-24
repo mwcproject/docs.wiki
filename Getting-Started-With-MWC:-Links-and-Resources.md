@@ -1,4 +1,4 @@
-If you are using the QT Wallet the relevant Guides are all you should need to get started.
+**If you are using the QT Wallet the relevant Guides are all you should need to get started.**
 
 ## Starter Guides 
 * [How to run a MWC Node](https://github.com/mwcproject/mwc-node/blob/master/doc/build.md)
