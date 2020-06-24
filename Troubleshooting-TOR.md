@@ -5,11 +5,11 @@ Here is a List of known Issue(s) which might cause a Problem
 
 ## Known Issues
 
-### Foreign API Listener bound to `0.0.0.0:3415` (Windows)
+### Foreign API Listener bound to '0.0.0.0:3415' (Windows)
 
 There is a known Issue on Windows where TOR is unable to start if the Foreign API Listener is bound to `0.0.0.0:3415`
 
-This may occur if Users changed their configuration as this Value will be set to 127.0.0.1:3415 by default from now on. 
+This may occur if Users changed their configuration as this Value will be set to `127.0.0.1:3415` by default from now on. 
 
 **Solution:**
 Set the Foreign API Listener to `127.0.0.1:3415` and restart the QT Wallet. 
