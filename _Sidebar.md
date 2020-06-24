@@ -30,6 +30,7 @@
 * [[Wallet JSON-RPC API Guide |Wallet-JSON-RPC-API-Guide]]
 * [Exchange Recommendations](https://github.com/mwcproject/mwc-node/blob/master/doc/exchange_recommendations.md)
 * [TOR Implementation](https://github.com/mwcproject/mwc-wallet/blob/master/doc/tor_for_exchanges_pools.md)
+* [[Wallet API Documentation |http://mwcproject.github.io/]]
 </details>
 
 
