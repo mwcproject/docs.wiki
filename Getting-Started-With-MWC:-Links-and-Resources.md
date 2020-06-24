@@ -1,4 +1,3 @@
-## Get started
 If you are using the QT Wallet the relevant detailed Guides are all you should need to get started.
 
 ## Starter Guides 
