@@ -1,4 +1,4 @@
-**If you are using the QT Wallet the relevant Guides are all you should need to get started.**
+**If you are using the QT Wallet the detailed Guides are all you should need to get started.**
 
 ## Starter Guides 
 * [How to run a MWC Node](https://github.com/mwcproject/mwc-node/blob/master/doc/build.md)
@@ -39,7 +39,7 @@
 * [Create/Manage Cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md)
 * [Claim HODL Rewards](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/hodl_claims.md)
 * [Lock Outputs to prevent spending](Managing-Outputs-and-locking-them-to-prevent-spending)
-
+* [Configure QT Node](Configure-Node-for-QT-Wallet)
 
 ### Node Management
 
