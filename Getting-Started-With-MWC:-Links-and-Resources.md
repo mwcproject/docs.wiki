@@ -39,7 +39,6 @@
 * [Create/Manage Cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md)
 * [Claim HODL Rewards](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/hodl_claims.md)
 * [Lock Outputs to prevent spending](Managing-Outputs-and-locking-them-to-prevent-spending)
-* [Configure QT Node](Configure-Node-for-QT-Wallet)
 
 ### Node Management
 
