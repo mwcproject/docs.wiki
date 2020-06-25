@@ -5,7 +5,7 @@
 * [[How to run a MWC Node (Windows)|How to run a MWC Node (Windows)]]
 * [How to use the MWC CLI wallet](how-to-use-the-MWC-wallet)
 * [How to Mine](https://github.com/mwcproject/mwc-node/blob/master/doc/mwc_mining_guide.md)
-* [Wallet User Guide/Full Documentation](wallet-user-guide)
+* [CLI Wallet User Guide/Full Documentation](wallet-user-guide)
 
 
 ## Detailed Guides: 
