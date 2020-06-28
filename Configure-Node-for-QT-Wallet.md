@@ -9,13 +9,13 @@
 The QT Wallet needs an active Node Connection in order to function. 
 By default it's connected to a developer Cloud Node.
 
-To verify transactions on your own Node you can configure your QT Wallet to use the embedded Node, or run a Node and configure it as a custom Node.
+To verify transactions on your own Node you can configure your QT Wallet to use the embedded Node, or run a Node and configure it as a custom Node. You are encouraged to run your own Node.
 
 
 ------
 
 ## Cloud Node
-By default to QT is running over a Cloud Node, no further actions needed. <br> (Please note this will eventually be deprecated and switched to embedded Nodes instead) 
+By default the QT is running over a Cloud Node, no further actions needed. <br> (Please note this will eventually be deprecated and switched to embedded Nodes instead) 
 
 ------
 ## Embedded Node
