@@ -6,7 +6,7 @@ Here is a List of known Issue(s) which might cause a Problem
 ## Known Issues
 
 * [Foreign API Listener bound to '0.0.0.0:3415' (Windows)](https://github.com/mwcproject/docs/wiki/Troubleshooting-TOR/#foreign-api-listener-bound-to-00003415-windows)
-* [Unable to start TOR Listener; Check that TOR is installed and on your path (CLI/Windows Only)](https://github.com/mwcproject/docs/wiki/Troubleshooting-TOR/#unable-to-start-tor-listener-check-that-tor-is-installed-and-on-your-path-cli-only)
+* [Unable to start TOR Listener; Check that TOR is installed and on your path (CLI/Windows Only)](https://github.com/mwcproject/docs/wiki/Troubleshooting-TOR#unable-to-start-tor-listener-check-that-tor-is-installed-and-on-your-path-cliwindows-only)
 
 ### Foreign API Listener bound to '0.0.0.0:3415' (Windows)
 
