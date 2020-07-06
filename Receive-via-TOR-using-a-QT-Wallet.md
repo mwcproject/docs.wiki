@@ -16,7 +16,7 @@ To follow this tutorial, you will need the following:
  
  First let's lay out the overall procedure, more detailed instructions with screenshots are below:
  
- 1) Request the Payment to your TOR address
+ 1) Request the Payment to your TOR address (you can find it in the Receive Tab)
  2) Dont close the wallet until the payment was received
  
 
