@@ -9,7 +9,6 @@ To follow this tutorial, you will need the following:
 - Up-to-date mwc-node Software: https://github.com/mwcproject/mwc-node/releases
 - An active Internet Connection
 - Up-to-date [TOR](https://www.torproject.org/download/) Installation
-- An existing initialized CLI Wallet [(See CLI Doc here)](Wallet-User-Guide#init)
 ------
 ## Installing TOR
 
