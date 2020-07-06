@@ -11,7 +11,7 @@ To follow this tutorial, you will need the following:
 - Up-to-date mwc-wallet Software: https://github.com/mwcproject/mwc-wallet/releases
 - Up-to-date mwc-node Software: https://github.com/mwcproject/mwc-node/releases
 - An active Internet Connection
-- Up-to-date [TOR](https://www.torproject.org/download/) Browser Installation
+- Up-to-date [TOR](https://www.torproject.org/download/) Installation
 
 ------
 ## Installing TOR
