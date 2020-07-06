@@ -47,7 +47,7 @@ On **Windows** you will need to Download and execute the Setup of [TOR](https://
 - **Open a Commandline or shell in your Walletfolder and then execute the following command:** 
   > Let this terminal open and running during the whole withdrawal process
    
-    `mwc-wallet listen`
+    `mwc-wallet listen`<br>
     `<enter password>`
        
   ![mwc-wallet](https://github.com/mwcproject/docs/blob/master/static/img/check_listeners_cli_1.png "run mwc-wallet")  
