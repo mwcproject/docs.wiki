@@ -8,6 +8,8 @@
 * [Send via Files - CLI Wallet](Send-via-File-using-the-CLI-Wallet)
 * [Send via Files - Cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md#receivesend-mwc)
 * [Send via TOR - QT Wallet](Send-via-TOR-using-the-QT-Wallet)
+* [Send via TOR - CLI Wallet](Send-via-TOR-using-the-CLI-Wallet)
+
 </details>
 
 <details>
@@ -20,6 +22,8 @@
 * [Receive via Files - CLI Wallet](Receive-via-Files-using-a-CLI-Wallet)
 * [Receive via Files - Cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md#receivesend-mwc)
 * [Receive via TOR - QT Wallet](Receive-via-TOR-using-a-QT-Wallet)
+* [Receive via TOR - CLI Wallet](Receive-via-TOR-using-the-CLI-Wallet)
+
 </details>
 
 
