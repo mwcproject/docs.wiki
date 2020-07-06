@@ -13,12 +13,14 @@
 ### Receiving Funds
 
 * [Receive via HTTP (NGrok) using the QT Wallet](Receive-via-HTTP-with-ngrok-using-a-QT-Wallet)
-* [Receive via er HTTP (Port Forwarding) using the QT Wallet](Receive-via-HTTP-with-a-forwarded-Port-using-a-QT-Wallet)
+* [Receive via HTTP (Port Forwarding) using the QT Wallet](Receive-via-HTTP-with-a-forwarded-Port-using-a-QT-Wallet)
 * [Receive via HTTP (NGrok) using the CLI Wallet](Receive-via-HTTP-with-ngrok-using-a-CLI-Wallet)
 * [Receive via Files using the QT Wallet](Receive-via-Files-using-a-QT-Wallet)
 * [Receive via Files using the CLI Wallet](Receive-via-Files-using-a-CLI-Wallet)
 * [Receive via Files using a cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md#receivesend-mwc)
 * [Receive via TOR - QT Wallet](Send-via-TOR-using-the-QT-Wallet)
+* [Receive via TOR - CLI Wallet](Receive-via-TOR-using-the-CLI-Wallet)
+
 ### Sending Funds
 
 * [Send via HTTP using the QT Wallet](Send-via-HTTP-using-the-QT-Wallet)
@@ -27,6 +29,8 @@
 * [Send via Files using the CLI Wallet](Send-via-File-using-the-CLI-Wallet)
 * [Send via Files using a cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md#receivesend-mwc)
 * [Send via TOR - QT Wallet](Send-via-TOR-using-the-QT-Wallet)
+* [Send via TOR - CLI Wallet](Send-via-TOR-using-the-CLI-Wallet)
+
 ### Restore from Seed / Troubleshooting
 
 * [Restore a QT Wallet from Seed](Restore-a-QT-Wallet-from-Seed)
