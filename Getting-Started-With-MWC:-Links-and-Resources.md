@@ -55,7 +55,8 @@
 
 * [Introduction to MimbleWimble](https://github.com/mimblewimble/MWC/blob/master/doc/intro.md)
 * [Exchange Recommendations](https://github.com/mwcproject/mwc-node/blob/master/doc/exchange_recommendations.md)
-* [TOR Implementation](https://github.com/mwcproject/mwc-wallet/blob/master/doc/tor_for_exchanges_pools.md)
+* [TOR Wallet Implementation](https://github.com/mwcproject/mwc-wallet/blob/master/doc/tor_for_exchanges_pools.md)
+* [TOR Node Implementation](https://github.com/mwcproject/mwc-node/blob/master/doc/outbound_tor_for_full_node.md)
 
 ### Support
 
