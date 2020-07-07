@@ -33,7 +33,10 @@
 * [[Full CLI-Wallet Documentation|Wallet-User-Guide]]
 * [[Wallet JSON-RPC API Guide |Wallet-JSON-RPC-API-Guide]]
 * [Exchange Recommendations](https://github.com/mwcproject/mwc-node/blob/master/doc/exchange_recommendations.md)
-* [TOR Implementation](https://github.com/mwcproject/mwc-wallet/blob/master/doc/tor_for_exchanges_pools.md)
+* [TOR Wallet Implementation](https://github.com/mwcproject/mwc-wallet/blob/master/doc/tor_for_exchanges_pools.md)
+* [TOR Node Implementation](https://github.com/mwcproject/mwc-node/blob/master/doc/outbound_tor_for_full_node.md)
+
+
 * [[Wallet API Documentation |http://mwcproject.github.io/]]
 </details>
 
