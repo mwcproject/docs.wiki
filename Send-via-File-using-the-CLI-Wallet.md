@@ -57,5 +57,18 @@ To follow this tutorial, you will need the following:
    <br />
    <br /> 
    <br /> 
+
+Finalize the transaction with the following command:
+
+   #### Linux
+
+	mwc-wallet finalize -i Mytransactionfile.tx.response
+	<enter password>
+ 
+
+   #### Windows
+	mwc-wallet.exe finalize -i Mytransactionfile.tx.response
+	<enter password>
+
    
 - **Once the transaction is confirmed and sent, the recipient needs to wait for enough confirmations (set to 10 blocks by default) to spend the fund received recently.**   
