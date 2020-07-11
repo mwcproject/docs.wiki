@@ -32,13 +32,11 @@ To follow this tutorial, you will need the following:
   
   ![nodesynced](https://github.com/mwcproject/docs/blob/master/static/img/nodesynced.png "Node Fully Synced")  
   
-  <br />
-  <br /> 
   <br /> 
   
 - **Open a Commandline or shell in your Walletfolder and use the following command:** 
   
-   #### Linux
+ #### Linux
 
 	mwc-wallet send -m file -d Mytransactionfile.tx %Amount%
 	<enter password>
@@ -58,17 +56,17 @@ To follow this tutorial, you will need the following:
    <br /> 
    <br /> 
 
-Finalize the transaction with the following command:
+- **Exchange the created Mytransactionfile.tx with the receiving party and wait for the anwserfile.**
 
-   #### Linux
+Once received, finalize the transaction with the following command:
+
+ #### Linux
 
 	mwc-wallet finalize -i Mytransactionfile.tx.response
 	<enter password>
  
-
-   #### Windows
+ #### Windows
 	mwc-wallet.exe finalize -i Mytransactionfile.tx.response
 	<enter password>
-
-   
-- **Once the transaction is confirmed and sent, the recipient needs to wait for enough confirmations (set to 10 blocks by default) to spend the fund received recently.**   
+ 
+- **Once the transaction is finalized, the recipient needs to wait for enough confirmations (set to 10 blocks by default) to spend the fund received recently.**   
