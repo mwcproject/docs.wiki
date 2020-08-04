@@ -36,8 +36,8 @@
 * [TOR Wallet Implementation](https://github.com/mwcproject/mwc-wallet/blob/master/doc/tor_for_exchanges_pools.md)
 * [TOR Node Outbound Implementation](https://github.com/mwcproject/mwc-node/blob/master/doc/outbound_tor_for_full_node.md)
 * [TOR Node Inbound Implementation](https://github.com/mwcproject/mwc-node/blob/master/doc/tor_inbound_feature.md)
-
 * [[Wallet API Documentation |http://mwcproject.github.io/]]
+
 </details>
 
 
@@ -47,6 +47,7 @@
 * [Restore a QT Wallet from Seed](Restore-QT-Wallet-from-Seedphrase)
 * [Restore a CLI Wallet from Seed](Restore-CLI-Wallet-from-Seedphrase)
 * [Troubleshooting TOR](Troubleshooting-TOR)
+* [Testing HTTP Listener](Troubleshooting-HTTP-listener)
 </details>
 
 <details>
