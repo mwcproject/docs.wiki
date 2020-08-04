@@ -36,6 +36,7 @@
 * [Restore a QT Wallet from Seed](Restore-a-QT-Wallet-from-Seed)
 * [Restore a CLI Wallet from Seed](Restore-a-CLI-Wallet-from-Seed)
 * [Troubleshooting TOR](Troubleshooting-TOR)
+* [Testing HTTP Listener](Troubleshooting-HTTP-listener)
 
 ### Managing Funds
 
