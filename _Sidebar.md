@@ -47,7 +47,7 @@
 * [Restore a QT Wallet from Seed](Restore-QT-Wallet-from-Seedphrase)
 * [Restore a CLI Wallet from Seed](Restore-CLI-Wallet-from-Seedphrase)
 * [Troubleshooting TOR](Troubleshooting-TOR)
-* [Testing HTTP Listener](Troubleshooting-HTTP-listener)
+* [Testing HTTP Listener](Testing-HTTP-listener)
 </details>
 
 <details>
