@@ -53,7 +53,7 @@
 <details>
   <summary>Managing Funds</summary>
 
-* [Create/Manage Instances QT Wallet](guides/create_Instance_qt-wallet.md)
+* [Create/Manage Instances QT Wallet](https://github.com/mwcproject/docs/wiki/Managing-Instances-in-the-QT-Wallet)
 * [Create/Manage Cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md)
 * [Claim HODL Rewards](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/hodl_claims.md)
 * [Lock Outputs to prevent spending](Managing-Outputs-and-locking-them-to-prevent-spending)
