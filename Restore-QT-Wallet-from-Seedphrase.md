@@ -18,7 +18,7 @@ If the Error persists, Go for the second Option and Wipe Chaindata too!
  
  First let's lay out the overall procedure, more detailed instructions with screenshots are below:
  
- 1) [Create a new Wallet Instance](create_Instance_qt-wallet.md)
+ 1) [Create a new Wallet Instance](https://github.com/mwcproject/docs/wiki/Managing-Instances-in-the-QT-Wallet)
  2) Make sure to restore an existing Seed instead of creating a new one
  
  Here is a short GIF Illustrating the process:  <br />
