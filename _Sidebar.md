@@ -1,5 +1,6 @@
 <details>
   <summary>Introduction</summary>
+
 * [Getting Started](https://github.com/mwcproject/docs/wiki/Getting-Started-With-MWC%3A-Links-and-Resources)
 * [FAQ](https://github.com/mwcproject/docs/wiki/FAQ)
 </details>
