@@ -1,4 +1,11 @@
-### [Getting Started](https://github.com/mwcproject/docs/wiki/Getting-Started-With-MWC%3A-Links-and-Resources)
+
+<details>
+  <summary>Introduction </summary>
+* [Getting Started](https://github.com/mwcproject/docs/wiki/Getting-Started-With-MWC%3A-Links-and-Resources)
+* [FAQ](https://github.com/mwcproject/docs/wiki/FAQ)
+
+</details>
+
 <details>
   <summary>Sending Guides</summary>
 
@@ -86,12 +93,3 @@
 * [Contributing Guide](https://github.com/mwcproject/mwc-node/blob/master/CONTRIBUTING.md)
 * [Code of Conduct](https://github.com/mwcproject/mwc-node/blob/master/CODE_OF_CONDUCT.md)
 </details>
-
-
-* [FAQ](https://github.com/mwcproject/docs/wiki/FAQ)
-
-
-
-
-
-
