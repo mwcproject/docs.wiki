@@ -18,7 +18,7 @@ If the Error persists, Go for the second Option and Wipe Chaindata too!
  
  First let's lay out the overall procedure, more detailed instructions with screenshots are below:
  
- 1) [Create a new Wallet Instance](https://github.com/mwcproject/docs/wiki/Managing-Instances-in-the-QT-Wallet)
+ 1) [Create a new Wallet Instance](https://github.com/mwcproject/docs/wiki/Managing-Instances-in-the-QT-Wallet-(-=V1.0.23))
  2) Make sure to restore an existing Seed instead of creating a new one
  
  Here is a short GIF Illustrating the process:  <br />
@@ -36,7 +36,7 @@ If the Error persists, Go for the second Option and Wipe Chaindata too!
    **Make sure your QT Wallet is stopped for this**
    
  1) Delete the Chaindata Directory (Folders/Commands listed below)
- 2) [Create a new Wallet Instance](https://github.com/mwcproject/docs/wiki/Managing-Instances-in-the-QT-Wallet)
+ 2) [Create a new Wallet Instance](https://github.com/mwcproject/docs/wiki/Managing-Instances-in-the-QT-Wallet-(-=V1.0.23))
  3) Make sure to restore an existing Seed instead of creating a new one
  
 
