@@ -16,7 +16,7 @@
   
 ## Requirements
 To follow this tutorial, you will need the following:
-- Up-to-date MWC QT-Wallet Software: https://github.com/mwcproject/mwc-qt-wallet/releases
+- V1.0.23 or older MWC QT-Wallet Software: https://github.com/mwcproject/mwc-qt-wallet/releases
 
 
 ------
