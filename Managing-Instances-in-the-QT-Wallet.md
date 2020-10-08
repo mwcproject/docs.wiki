@@ -52,6 +52,6 @@ To follow this tutorial, you will need the following:
 ## How to switch between Instances
 
   Switching between Instances can be easily done after starting the wallet by selecting one in the Dropdown. 
-  *NOTE*: You can also select your Instance Folder by pressing Shift before clicking the Create Button. <br>(This will bring up the old fashioned Dialog to select a Walletdata Folder) 
+<br><br>  *NOTE*: You can also select your Instance Folder by pressing Shift before clicking the Create Button. <br>(This will bring up the old fashioned Dialog to select a Walletdata Folder) 
 		
   ![SwitchInstances](https://github.com/mwcproject/docs/blob/master/static/img/QT_SelectInstance.png "QT_SelectInstance")
