@@ -13,6 +13,7 @@
   * [How to Create a new Instance](#How-to-Create-a-new-Instance)
   * [How to Restore a Instance by Seed](#How-to-Restore-a-Instance-by-Seed)
   * [How to switch between Instances](#How-to-switch-between-Instances)
+  * [How to Locate an Instance not in the Dropdow](#How-to-Locate-an-Instance-not-in-the-Dropdow)
   
 ## Requirements
 To follow this tutorial, you will need the following:
@@ -52,6 +53,11 @@ To follow this tutorial, you will need the following:
 ## How to switch between Instances
 
   Switching between Instances can be easily done after starting the wallet by selecting one in the Dropdown. 
-<br><br>  *NOTE*: You can also select your Instance Folder by pressing Shift before clicking the Create Button. <br>(This will bring up the old fashioned Dialog to select a Walletdata Folder) 
 		
   ![SwitchInstances](https://github.com/mwcproject/docs/blob/master/static/img/QT_SelectInstance.png "QT_SelectInstance")
+
+## How to Locate an Instance not in the Dropdown
+
+If an Instance does not appear in the Dropdownlist you can manually search the Folder by clicking the "Open Wallet" Button which will bring up the old fashioned Dialog to select a Walletdata Folder. 
+
+  ![LocateInstance](https://github.com/mwcproject/docs/blob/master/static/img/QT_LocateInstance.png "QT_LocateInstance")
