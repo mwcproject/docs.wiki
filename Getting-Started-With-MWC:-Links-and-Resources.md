@@ -33,7 +33,7 @@
 
 ### Restore from Seed / Troubleshooting
 
-* [Restore a QT Wallet from Seed](Restore-a-QT-Wallet-from-Seed)
+* [Restore a QT Wallet from Seed](Restore-a-QT-Wallet-from-Seedphrase)
 * [Restore a CLI Wallet from Seed](Restore-a-CLI-Wallet-from-Seed)
 * [Troubleshooting TOR](Troubleshooting-TOR)
 * [Testing HTTP Listener](Testing-HTTP-listener)
