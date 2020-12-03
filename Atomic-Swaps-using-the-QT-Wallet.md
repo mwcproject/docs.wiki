@@ -1,6 +1,3 @@
-**# DRAFT - WIP**
-
-
 ## Contents : 
   * [Requirements](#Requirements)
   * [Important to know](#Restore-and-keep-Chaindata)
