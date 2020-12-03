@@ -6,6 +6,8 @@
   * [Important to know](#Restore-and-keep-Chaindata)
   * [Start a Trade (Offer)](#Restore-and-wipe-Chaindata)
   * [Accept a Trade (Offer)](#Restore-and-wipe-Chaindata)	
+  * [Monitoring and Troubleshooting](Monitoring-and-troubleshooting)
+  * [Safety Advisory](#Safety-Advisory)	
 
  ### Requirements
 To follow this tutorial, you will need the following:
@@ -30,28 +32,68 @@ This second redeem transaction however is required to be mined "in a timely mann
 **_What to take away from this paragragh?_**
 
 1) Make sure to set the Timewindows long enough to do required trading steps. (For example 1-3 Days) 
-If you don't act in a timely manner the trade will be canceled (and you will get your funds back minus some TX fees) 
 
-2) Specify a larger TX fee than you usually would do, as the "redeem transaction" may be mined hours from now, and the TX fees may vary in the future. It is incredibly important that your redeem transaction is included by miners in time to redeem the funds, or they may be at risk! (If not redeemed until after locktime ends you probably loose the locked funds, so make sure the redeem TX will be mined in time) 
+You need to define “Offer Expiration Time”, “Redeem time” and number of confirmations, let's explain those terms here.  <br>
+
+`Offer Expiration Time` needs to be long enough for your peer to accept the offer, send you a message back and start locking the funds. If you specify not enough time your trade will be cancelled automatically and you will need some time until your funds will be unlocked.   <br>
+`Redeem time` needs to be long enough for your transaction to be mined. That might depend on the Transaction fee that you specify. If it takes longer than expected to be mined, that will affect your security because you are not acting in a timely manner.<br>
+`Number of confirmations` need to be large enough so the cost of attack will be higher than your swap amount. By default QT wallet calculating the reasonable numbers, but you might adjust them according to your needs.
+
+
+2) The QT wallet automatically requests the BTC transaction fee to be included in 2 Blocks from now using www.bitgo.com API's. BTC fees are fluctuating over time therefore the optimal fee value might be slightly different when the BTC redeem/refund will happen. During the trade you can adjust the transactions fee. If you see that your transaction is stuck at the transaction pool, please increase the fee and it will be reposted to the blockchain.
+For BCH fee doesn't need to be adjusted, normally each block includes all transactions from the memory pool.
  
-3) Your Wallet needs to stay online during this process to complete the Swap.
+3) Your Wallet needs to be online for certain steps during the Swap process, which will be indicated by highlighting the trade green;
+
+The Swap can be divided into two phases. First funds get locked and then parties exchang neede secrets (do the swap).
+
+During the first phase, the wallet just waits until it gets enough confirmations. If you close the wallet or your wallet is not online until you miss the timeline (expiration time) your trade will be cancelled and your funds will be refunded when lock time is expired. In this phase your funds are not at risk because no secret is shared yet. 
+
+During the second stage, you start sharing your secret and an attacker might try to attack you by making you act in a non-timely manner.
+The QT wallet does it's best to protect you from possible mistakes. You will not be able to close your wallet if you have any trade that needs to be online. If your PC was restarted or the QT otherwise closed, please restart it as soon as possible. If you are in a Swap trade make sure to check on it's status from time to time.
+
+ 
+4) Backup your swap trade data.
+Every swap trade uses special secret keys and signatures from another party. As a result, if you lost this data during some hardware failure, you will lose access to your funds which are used in ongoing Swaps. By default the QT wallet forces you to backup your trade data that is needed to refund your trade (this backup doesn’t cover redeem steps). The Trade will be stopped until you successfully saved the trade data. The secondary backup is optional, it doesn't stop the trade and it can be skipped. With the secondary backup you will be able to redeem your funds or get a refund if your peer walks away.
+For the backup we recommend using external data storage that will survive possible hardware failure.
+
 
 ------
 
  ### Create a Trade offer
   
-If you have another party that wants to trade with you, you just need their mwcmqs:// or http:// tor-address in order to send a Proposal. <br>
+If you have another party that wants to trade with you, you just need their mwcmqs:// or tor-address in order to send a Proposal.  <br>
+Both, mwcmqs- and TOR- addresses are shown at the “Receive” page.<br><br>
 Once agreed upon exchange Rates and locktimes you can create an offer as follows: 
 
- 1.1) Select the Secondary Currency you want to Swap your MWC for, in this example we use BTC.<br> (Consult the [Supported Secondary Currency List](https://github.com/mwcproject/mwc-wallet/blob/master/doc/atomic_swaps.md#secondary-currency-list) for availlable ones)
+ 1.1) Select the Secondary Currency you want to Swap your MWC for, in a first Release we Support BTC and BCH.<br> 
+> **There are some Limitations on what type of addresses can be used for Swaps**, please make sure you use a supported addres type as listed below:
+
+_**BCH:**_
+  - legacy public key address, Leading symbol is ‘1’
+  - public key bitcoin back address, started with “bitcoincash:”
+No Multisig address support!
+
+_**BTC:**_   https://en.bitcoin.it/wiki/List_of_address_prefixes
+   - Pubkey hash (P2PKH address), Leading ‘1’
+   - Testnet pubkey hash, leading symbols ‘m’ or ‘n’
+No Multisig address support!
+
+> There are plans to include more address types in future releases.
+
  <br>1.2) Enter your Bitcoin Address to receive the funds from the Swap. 
  <br>1.3) Enter the mwcmqs:// or http:// .onion tor address into the "Send Offer to..." Field.
  <br>1.4) Click "continue" 
 <br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Createoffer1.png)
 
  2.1) Set an "Offer Expiration time" - the Offer is only Valid for this timeframe.
+Please include enough time to start locking the funds in this timeframe.
  <br>2.2) Select the BTC Redeem Time, set this high enough to make sure the BTC Transaction will be mined in time to redeem your funds. (And set a high enough fee) 
-<br>2.3) Set a high enough TX Fee to make sure the Transaction is included in a Block my Miners before the BTC Redeem time window is over.
+<br>2.3) Set a TX Fee to make sure the Transaction is included in a Block my Miners before the BTC Redeem time window is over.
+The default fee value is usually reasonable for the current moment.
+> fees can be adjusted at any moment. If your transaction is stuck at the memory pool, you can increase the fee to make it go through.
+
+
 <br>2.4) Click "Review" 
 <br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Createoffer2.png)
 
@@ -72,6 +114,8 @@ Once The Buyer locked his collateral too you both just need to wait for enough c
  1.1)If you receive a new offer you will get a Pop up informing you, click on "review" (you can also see received Offers in the swaps window)
 <br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Receiveoffer1.png)
  <br>2.1) Make sure the receiver's BTC Address is displayed as receiving address
+> If the wallet rejects the address, please check what type of addresses we are supporting listed in the [Create a Trade Offer](#create-a-trade-offer) section. If the address gets rejected you may need to create a new standard legacy BTC wallet to get such address.
+
  <br>2.2) Review the Information of the Swap Offer, make sure the Redeem times&Fees are high enough.
 <br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Receiveoffer2.png)
  <br>3.1) Make sure to Backup the Trade to ensure access to your funds in case of a Hardware failure.
@@ -80,3 +124,35 @@ Once The Buyer locked his collateral too you both just need to wait for enough c
 <br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Receiveoffer5.png)
  <br>5.1) Leave the Wallet open and wait for required Confirmations/Locktimes and the Wallet will will redeem the MWC automatically to finish the Trade. <br>
 <br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Receiveoffer6_waiting.png)
+
+
+
+------
+
+ ### Monitoring and troubleshooting
+If there are some errors during the swap trade, the “Swap” icon will start blinking. Please check for error messages at the Swap list.  You might have a connection problem, please restore it if possible.
+
+You can review the history of the errors at the swap journal. To view it please double click on the trade row.  Then press the “TradeDetails” button. You should have a “trade plan” and a “Trade Journal”. The Trade Plan gives you understanding about the timeline. Most steps have a time limit (expiration time). The Trade Journal allows you to view the main events. If you will ask for help from the dev team, you will need that data.
+
+------
+
+ ### Safety Advisory
+In order to make your trade safe, please follow the timeline and be as decentralized as possible.
+
+ #### Follow the timeline
+QT wallet tracks your timeline well, the timing is calculated to ensure that your trade will be safe (attack cost will be higher than your trade amount). You can increase attack cost by increasing the number of confirmations. But a larger number of confirmations will require longer lock time and longer swap time.
+
+ #### Be decentralized.
+By default the QT wallet is using a public MWC node and a pair of public electrumX servers. Please keep in mind that any public service is a weakness point. Attackers can DDos public services and make them irresponsible. That is why for the swaps we recommend to [be decentralized and run the embedded MWC node](https://github.com/mwcproject/docs/wiki/Configure-Node-for-QT-Wallet#embedded-node) and your own instance of an ElectrumX server. To ensure your privacy the embedded Node is using TOR connections. Furthermore instances that run over TOR are very hard to locate and attack.
+
+Installing your own ElectrumX server is a bit more complicated, but for large trades it is really make sense to [run your own BTC node and ElectrumX instance](https://freedomnode.com/blog/how-to-install-an-electrum-server-using-full-bitcoin-node-and-electrumx/).
+
+MWC QT wallet is tested with 
+https://github.com/kyuupichan/electrumx
+Branch: altcoin
+
+Also please keep in mind, in order to be able to change the fees for the posted transaction, you will need to modify the ElectrumX API “blockchain.scripthash.listunspent”. That API should not exclude outputs that belong to the transactions at the memory pool. 
+
+
+
+
