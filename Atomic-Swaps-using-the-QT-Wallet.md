@@ -59,7 +59,7 @@ For the backup we recommend using external data storage that will survive possib
 
  ### Create a Trade offer
   
-If you have another party that wants to trade with you, you just need their mwcmqs:// or tor-address in order to send a Proposal.  <br>
+If you have another party that wants to trade with you, you just need their mwcmqs:// or tor-address in order to send a Proposal. 
 Both, mwcmqs- and TOR- addresses are shown at the “Receive” page.<br><br>
 Once agreed upon exchange Rates and locktimes you can create an offer as follows: 
 
@@ -71,7 +71,7 @@ _**BCH:**_
   - public key bitcoin back address, started with “bitcoincash:”
 No Multisig address support!
 
-_**BTC:**_   https://en.bitcoin.it/wiki/List_of_address_prefixes
+_**BTC:**_   (https://en.bitcoin.it/wiki/List_of_address_prefixes)
    - Pubkey hash (P2PKH address), Leading ‘1’
    - Testnet pubkey hash, leading symbols ‘m’ or ‘n’
 No Multisig address support!
