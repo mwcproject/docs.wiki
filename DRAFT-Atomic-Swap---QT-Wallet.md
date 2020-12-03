@@ -40,8 +40,8 @@ You need to define “Offer Expiration Time”, “Redeem time” and number of 
 `Number of confirmations` need to be large enough so the cost of attack will be higher than your swap amount. By default QT wallet calculating the reasonable numbers, but you might adjust them according to your needs.
 
 
-2) The QT wallet automatically requests the BTC transaction fee to be included in 2 Blocks from now using www.bitgo.com API's. BTC fees are fluctuating over time therefore the optimal fee value might be slightly different when the BTC redeem/refund will happen. During the trade you can adjust the transactions fee. If you see that your transaction is stuck at the transaction pool, please increase the fee and it will be reposted to the blockchain.
-For BCH fee doesn't need to be adjusted, normally each block includes all transactions from the memory pool.
+2) The QT wallet automatically requests the BTC transaction fee to be included in 2 Blocks from now using www.bitgo.com API's. BTC fees are fluctuating over time, therefore the optimal fee value might be slightly different when the BTC redeem/refund transcation will happen. During the trade you can adjust the transactions fee. If you see that your transaction is stuck at the transaction pool, please increase the fee and it will be reposted to the blockchain.
+For BCH the fee doesn't need to be adjusted, normally each block includes all transactions from the memory pool.
  
 3) Your Wallet needs to be online for certain steps during the Swap process, which will be indicated by highlighting the trade green;
 
@@ -50,7 +50,7 @@ The Swap can be divided into two phases. First funds get locked and then parties
 During the first phase, the wallet just waits until it gets enough confirmations. If you close the wallet or your wallet is not online until you miss the timeline (expiration time) your trade will be cancelled and your funds will be refunded when lock time is expired. In this phase your funds are not at risk because no secret is shared yet. 
 
 During the second stage, you start sharing your secret and an attacker might try to attack you by making you act in a non-timely manner.
-The QT wallet does it's best to protect you from possible mistakes. You will not be able to close your wallet if you have any trade that needs to be online. If your PC was restarted or the QT otherwise closed, please restart it as soon as possible. If you are in a Swap trade make sure to check on it's status from time to time.
+The QT wallet does it's best to protect you from possible mistakes. You will not be able to close your wallet if you have any trade that needs to be online. If your PC was restarted or the QT Wallet was closed, please restart it as soon as possible. If you are in a Swap trade make sure to check on it's status from time to time.
 
  
 4) Backup your swap trade data.
@@ -82,7 +82,7 @@ No Multisig address support!
 > There are plans to include more address types in future releases.
 
  <br>1.2) Enter your Bitcoin Address to receive the funds from the Swap. 
- <br>1.3) Enter the mwcmqs:// or http:// .onion tor address into the "Send Offer to..." Field.
+ <br>1.3) Enter the mwcmqs:// or .onion tor address into the "Send Offer to..." Field.
  <br>1.4) Click "continue" 
 <br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Createoffer1.png)
 
@@ -97,9 +97,9 @@ The default fee value is usually reasonable for the current moment.
 <br>2.4) Click "Review" 
 <br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Createoffer2.png)
 
-In the upcoming Window, make sure to review all the parameters of the Trade. <br>If you are sure everything is correct and the Fee/Redemtion time is high enough click "Send Offer" 
+In the upcoming Window, make sure to review all the parameters of the Trade. <br>If you are sure everything is correct and the Fee/Redemtion time is high enough click "Send Offer".
 
-Now wait for the Buyer to accept the Trade Offer, once accepted your Wallet will Lock your MWC Funds automatically and wait for the Buyer to post the BTC collateral. The Wallet will ask you to Backup the Trade into a File, if possible safe this externally on an USB drive to make sure you have access to those funds if your harddrive fails.
+Now wait for the Buyer to accept the Trade Offer. Once accepted your Wallet will Lock your MWC Funds automatically and wait for the Buyer to post the BTC collateral. The Wallet will ask you to Backup the Trade to File, if possible safe this externally on an USB drive to make sure you have access to those funds if your harddrive fails.
 
 Once Backed-up you just need to wait for the buyer to post his funds to the lock address. This will look simiar to the following Screen: 
 ![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Createoffer5_waiting.png)
@@ -114,7 +114,7 @@ Once The Buyer locked his collateral too you both just need to wait for enough c
  1.1)If you receive a new offer you will get a Pop up informing you, click on "review" (you can also see received Offers in the swaps window)
 <br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Receiveoffer1.png)
  <br>2.1) Make sure the receiver's BTC Address is displayed as receiving address
-> If the wallet rejects the address, please check what type of addresses we are supporting listed in the [Create a Trade Offer](#create-a-trade-offer) section. If the address gets rejected you may need to create a new standard legacy BTC wallet to get such address.
+> If the wallet rejects the address, please check what type of addresses we are supporting listed in the [Create a Trade Offer](#create-a-trade-offer) section. If the address gets rejected you may need to create a new standard legacy BTC wallet to get such an address.
 
  <br>2.2) Review the Information of the Swap Offer, make sure the Redeem times&Fees are high enough.
 <br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Receiveoffer2.png)
@@ -130,9 +130,9 @@ Once The Buyer locked his collateral too you both just need to wait for enough c
 ------
 
  ### Monitoring and troubleshooting
-If there are some errors during the swap trade, the “Swap” icon will start blinking. Please check for error messages at the Swap list.  You might have a connection problem, please restore it if possible.
+If there are some errors during the swap trade, the “Swap” icon will start blinking. Please check the status of the Swap for error messages. You might just have a connection problem, please restore your connection if possible.
 
-You can review the history of the errors at the swap journal. To view it please double click on the trade row.  Then press the “TradeDetails” button. You should have a “trade plan” and a “Trade Journal”. The Trade Plan gives you understanding about the timeline. Most steps have a time limit (expiration time). The Trade Journal allows you to view the main events. If you will ask for help from the dev team, you will need that data.
+You can review the history of the Swap at the trade journal, this will also reveal Errors. To view it please double click on the trade row.  Then press the “TradeDetails” button. You should have a “trade plan” and a “Trade Journal”. The Trade Plan gives you understanding about the timeline. Most steps have a time limit (expiration time). The Trade Journal allows you to view the main events. If you will ask for help from the dev team, you will need to provide that data in order to troublehoot the Issue.
 
 ------
 
