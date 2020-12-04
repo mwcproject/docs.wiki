@@ -30,9 +30,9 @@ This second redeem transaction however is required to be mined "in a timely mann
 
 1) Make sure to set the Timewindows long enough to do required trading steps. (For example 1-3 Days) 
 
-You need to define “Offer Expiration Time”, “Redeem time” and number of confirmations, let's explain those terms here.  <br>
+You need to define “Offer Expiration Time”, “Redeem time” and "Number of Confirmations", let's explain those terms here.  <br>
 
-`Offer Expiration Time` needs to be long enough for your peer to accept the offer, send you a message back and start locking the funds. If you specify not enough time your trade will be cancelled automatically and you will need some time until your funds will be unlocked.   <br>
+`Offer Expiration Time` needs to be long enough for your peer to accept the offer, send you a message back, and start locking the funds. If you don't specify enough time, your trade will be cancelled automatically and your funds will be locked .   <br>
 `Redeem time` needs to be long enough for your transaction to be mined. That might depend on the Transaction fee that you specify. If it takes longer than expected to be mined, that will affect your security because you are not acting in a timely manner.<br>
 `Number of confirmations` need to be large enough so the cost of attack will be higher than your swap amount. By default QT wallet calculating the reasonable numbers, but you might adjust them according to your needs.
 
