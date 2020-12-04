@@ -1,8 +1,8 @@
 ## Contents : 
   * [Requirements](#Requirements)
-  * [Important to know](#Restore-and-keep-Chaindata)
-  * [Start a Trade (Offer)](#Restore-and-wipe-Chaindata)
-  * [Accept a Trade (Offer)](#Restore-and-wipe-Chaindata)	
+  * [Important to know](#important-to-know)
+  * [Create a Trade (Offer)](#create-a-trade-offer)
+  * [Accept a Trade (Offer)](#accept-a-trade-offer)	
   * [Monitoring and Troubleshooting](Monitoring-and-troubleshooting)
   * [Safety Advisory](#Safety-Advisory)	
 
@@ -90,10 +90,10 @@ Please include enough time to start locking the funds in this timeframe.
  <br>2.2) Select the BTC Redeem Time, set this high enough to make sure the BTC Transaction will be mined in time to redeem your funds. (And set a high enough fee) 
 <br>2.3) Set a TX Fee to make sure the Transaction is included in a Block my Miners before the BTC Redeem time window is over.
 The default fee value is usually reasonable for the current moment.
+<br>2.4) Click "Review" 
+
 > fees can be adjusted at any moment. If your transaction is stuck at the memory pool, you can increase the fee to make it go through.
 
-
-<br>2.4) Click "Review" 
 <br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Createoffer2.png)
 
 In the upcoming Window, make sure to review all the parameters of the Trade. <br>If you are sure everything is correct and the Fee/Redemtion time is high enough click "Send Offer".
@@ -121,7 +121,7 @@ Once The Buyer locked his collateral too you both just need to wait for enough c
 <br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Receiveoffer3.png)
  <br>4.1) Deposit your Funds into the Multisig Address displayed to you 
 <br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Receiveoffer5.png)
- <br>5.1) Leave the Wallet open and wait for required Confirmations/Locktimes and the Wallet will will redeem the MWC automatically to finish the Trade. <br>
+ <br>5.1) Leave the Wallet open and wait for required Confirmations/Locktimes and the Wallet will redeem the MWC automatically to finish the Trade. <br>
 <br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Receiveoffer6_waiting.png)
 
 
@@ -131,7 +131,7 @@ Once The Buyer locked his collateral too you both just need to wait for enough c
  ### Monitoring and troubleshooting
 If there are some errors during the swap trade, the “Swap” icon will start blinking. Please check the status of the Swap for error messages. You might just have a connection problem, please restore your connection if possible.
 
-You can review the history of the Swap at the trade journal, this will also reveal Errors. To view it please double click on the trade row.  Then press the “TradeDetails” button. You should have a “trade plan” and a “Trade Journal”. The Trade Plan gives you understanding about the timeline. Most steps have a time limit (expiration time). The Trade Journal allows you to view the main events. If you will ask for help from the dev team, you will need to provide that data in order to troublehoot the Issue.
+You can review the history of the Swap at the trade journal, this will also reveal Errors. To view it please double click on the trade row.  Then press the “Trade Details” button. You should have a “trade plan” and a “Trade Journal”. The Trade Plan gives you understanding about the timeline. Most steps have a time limit (expiration time). The Trade Journal allows you to view the main events. If you will ask for help from the dev team, you will need to provide that data in order to troublehoot the Issue.
 
 ------
 
