@@ -10,8 +10,20 @@ If you are using the QT Wallet the [GUI Wallet Guides](https://github.com/mwcpro
 
 ## Detailed Guides: 
 
+### Sending Funds
+
+* [Send via Atomic Swap - QT Wallet](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet#create-a-trade-offer)
+* [Send via HTTP using the QT Wallet](Send-via-HTTP-using-the-QT-Wallet)
+* [Send via HTTP using the CLI Wallet](Send-via-HTTP-using-the-CLI-Wallet)
+* [Send via Files using the QT Wallet](Send-via-File-using-the-QT-Wallet)
+* [Send via Files using the CLI Wallet](Send-via-File-using-the-CLI-Wallet)
+* [Send via Files using a cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md#receivesend-mwc)
+* [Send via TOR - QT Wallet](Send-via-TOR-using-the-QT-Wallet)
+* [Send via TOR - CLI Wallet](Send-via-TOR-using-the-CLI-Wallet)
+
 ### Receiving Funds
 
+* [Receive via Atomic Swap - QT Wallet](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet#accept-a-trade-offer)
 * [Receive via HTTP (NGrok) using the QT Wallet](Receive-via-HTTP-with-ngrok-using-a-QT-Wallet)
 * [Receive via HTTP (Port Forwarding) using the QT Wallet](Receive-via-HTTP-with-a-forwarded-Port-using-a-QT-Wallet)
 * [Receive via HTTP (NGrok) using the CLI Wallet](Receive-via-HTTP-with-ngrok-using-a-CLI-Wallet)
@@ -21,15 +33,6 @@ If you are using the QT Wallet the [GUI Wallet Guides](https://github.com/mwcpro
 * [Receive via TOR - QT Wallet](Send-via-TOR-using-the-QT-Wallet)
 * [Receive via TOR - CLI Wallet](Receive-via-TOR-using-the-CLI-Wallet)
 
-### Sending Funds
-
-* [Send via HTTP using the QT Wallet](Send-via-HTTP-using-the-QT-Wallet)
-* [Send via HTTP using the CLI Wallet](Send-via-HTTP-using-the-CLI-Wallet)
-* [Send via Files using the QT Wallet](Send-via-File-using-the-QT-Wallet)
-* [Send via Files using the CLI Wallet](Send-via-File-using-the-CLI-Wallet)
-* [Send via Files using a cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md#receivesend-mwc)
-* [Send via TOR - QT Wallet](Send-via-TOR-using-the-QT-Wallet)
-* [Send via TOR - CLI Wallet](Send-via-TOR-using-the-CLI-Wallet)
 
 ### Restore from Seed / Troubleshooting
 
@@ -44,7 +47,6 @@ If you are using the QT Wallet the [GUI Wallet Guides](https://github.com/mwcpro
 * [Create/Manage Cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md)
 * [Lock Outputs to prevent spending](https://github.com/mwcproject/docs/wiki/Managing-Outputs-and-locking-them-to-prevent-spending)
 * [Notification Windows](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/notifications.md)
-* [Atomic Swaps](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet)
 
 
 ### Node Management
