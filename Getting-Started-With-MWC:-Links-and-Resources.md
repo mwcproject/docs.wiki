@@ -1,4 +1,4 @@
-If you are using the QT Wallet the [GUI Wallet Guides]( https://github.com/mwcproject/docs/wiki/Getting-Started-With-MWC%3A-Links-and-Resources#gui-wallet-management) explain how to get Setup and Manage the wallet. Send and Receive Guides can be found in their own categories.
+If you are using the QT Wallet the [GUI Wallet Guides](https://github.com/mwcproject/docs/wiki/Getting-Started-With-MWC%3A-Links-and-Resources#gui-wallet-management) explain how to get Setup and Manage the wallet. Send and Receive Guides can be found in their own categories.
 
 ## Starter Guides 
 * [How to run a MWC Node](https://github.com/mwcproject/mwc-node/blob/master/doc/build.md)
@@ -6,7 +6,7 @@ If you are using the QT Wallet the [GUI Wallet Guides]( https://github.com/mwcpr
 * [How to use the MWC CLI wallet](how-to-use-the-MWC-wallet)
 * [How to Mine](https://github.com/mwcproject/mwc-node/blob/master/doc/mwc_mining_guide.md)
 * [CLI Wallet User Guide/Full Documentation](wallet-user-guide)
-* [GUI Wallet Guides]( https://github.com/mwcproject/docs/wiki/Getting-Started-With-MWC%3A-Links-and-Resources#gui-wallet-management)
+* [GUI Wallet Guides](https://github.com/mwcproject/docs/wiki/Getting-Started-With-MWC%3A-Links-and-Resources#gui-wallet-management)
 
 ## Detailed Guides: 
 
