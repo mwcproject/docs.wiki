@@ -57,11 +57,13 @@
 </details>
 
 <details>
-  <summary>Managing Funds</summary>
+  <summary>GUI Wallet Management</summary>
 
 * [Create/Manage Instances QT Wallet](https://github.com/mwcproject/docs/wiki/Managing-Instances-in-the-QT-Wallet)
 * [Create/Manage Cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md)
 * [Lock Outputs to prevent spending](https://github.com/mwcproject/docs/wiki/Managing-Outputs-and-locking-them-to-prevent-spending)
+* [Notification Windows](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/notifications.md)
+
 </details>
 
 <details>
