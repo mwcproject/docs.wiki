@@ -28,16 +28,18 @@ This second redeem transaction however is required to be mined "in a timely mann
 
 **_What to take away from this paragragh?_**
 
-1) Make sure to set the Time window is long enough to do required trading steps. (For example 1-3 Days) 
+For a Swap Offer you need to define “Offer Expiration Time”, “Redeem time” and "Number of Confirmations", let's explain those terms and important caviats here.  <br>
 
-You need to define “Offer Expiration Time”, “Redeem time” and "Number of Confirmations", let's explain those terms here.  <br>
+1) Make sure to set the Timewindows long enough to do required trading steps. (For example 1-3 Days) 
 
-`Offer Expiration Time` needs to be long enough for your peer to accept the offer, send you a message back, and start locking the funds. If you don't specify enough time, your trade will be cancelled automatically and your funds may be locked for a specified period of time.  <br>
+`Offer Expiration Time` needs to be long enough for your peer to accept the offer, send you a message back, and start locking the funds. If you don't specify enough time, your trade will be cancelled automatically and your funds will be locked .   <br>
 `Redeem time` needs to be long enough for your transaction to be mined. That might depend on the Transaction fee that you specify. If it takes longer than expected to be mined, that will affect your security because you are not acting in a timely manner.<br>
-`Number of confirmations` needs to be large enough so the cost of attack will be higher than your swap amount. By default QT wallet calculating the reasonable numbers, but you might adjust them according to your needs.
 
+2) Make sure the security and required fees suit your needs.
 
-2) The QT wallet automatically requests the BTC transaction fee to be included in 2 Blocks from now using www.bitgo.com API's. BTC fees are fluctuating over time, therefore the optimal fee value might be slightly different when the BTC redeem/refund transcation will happen. During the trade you can adjust the transactions fee. If you see that your transaction is stuck at the transaction pool, please increase the fee and it will be reposted to the blockchain.
+`Number of confirmations` need to be large enough so the cost of attack will be higher than your swap amount. The QT wallet calculates what should be a reasonable default value for you; however, you may adjust them as you see fit.
+
+Furhtermore the wallet requests the BTC transaction fee to be included in 2 Blocks from now using www.bitgo.com API's. BTC fees are fluctuating over time, therefore the optimal fee value might be slightly different when the BTC redeem/refund transcation will happen. During the trade you can adjust the transactions fee. If you see that your transaction is stuck at the transaction pool, please increase the fee and it will be reposted to the blockchain.
 For BCH the fee doesn't need to be adjusted, normally each block includes all transactions from the memory pool.
  
 3) Your Wallet needs to be online for certain steps during the Swap process, which will be indicated by highlighting the trade green;
