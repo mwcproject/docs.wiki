@@ -44,7 +44,7 @@ For BCH the fee doesn't need to be adjusted, normally each block includes all tr
  
 3) Your Wallet needs to be online for certain steps during the Swap process, which will be indicated by highlighting the trade green;
 
-The Swap can be divided into two phases. First funds get locked and then parties exchang neede secrets (do the swap).
+The Swap can be divided into two phases. First funds get locked and then parties exchange neede secrets (do the swap).
 
 During the first phase, the wallet just waits until it gets enough confirmations. If you close the wallet or your wallet is not online until you miss the timeline (expiration time) your trade will be cancelled and your funds will be refunded when lock time is expired. In this phase your funds are not at risk because no secret is shared yet. 
 
@@ -142,9 +142,9 @@ In order to make your trade safe, please follow the timeline and be as decentral
 QT wallet tracks your timeline well, the timing is calculated to ensure that your trade will be safe (attack cost will be higher than your trade amount). You can increase attack cost by increasing the number of confirmations. But a larger number of confirmations will require longer lock time and longer swap time.
 
  #### Be decentralized.
-By default the QT wallet is using a public MWC node and a pair of public electrumX servers. Please keep in mind that any public service is a weakness point. Attackers can DDos public services and make them irresponsible. That is why for the swaps we recommend to [be decentralized and run the embedded MWC node](https://github.com/mwcproject/docs/wiki/Configure-Node-for-QT-Wallet#embedded-node) and your own instance of an ElectrumX server. To ensure your privacy the embedded Node is using TOR connections. Furthermore instances that run over TOR are very hard to locate and attack.
+By default the QT wallet is using a public MWC node and a pair of public electrumX servers. Please keep in mind that any public service is a weakness point. Attackers can DDos public services and make them irresponsible. This is why we recommend to [be decentralized and run the embedded MWC node](https://github.com/mwcproject/docs/wiki/Configure-Node-for-QT-Wallet#embedded-node) and your own instance of an ElectrumX server. To ensure your privacy the embedded Node is using TOR connections. Furthermore instances that run over TOR are very hard to locate and attack.
 
-Installing your own ElectrumX server is a bit more complicated, but for large trades it is really make sense to [run your own BTC node and ElectrumX instance](https://freedomnode.com/blog/how-to-install-an-electrum-server-using-full-bitcoin-node-and-electrumx/).
+Installing your own ElectrumX server is a bit more complicated, but for large trades it really makes sense to [run your own BTC node and ElectrumX instance](https://freedomnode.com/blog/how-to-install-an-electrum-server-using-full-bitcoin-node-and-electrumx/).
 
 MWC QT wallet is tested with 
 https://github.com/kyuupichan/electrumx
