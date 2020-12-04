@@ -8,6 +8,7 @@
 <details>
   <summary>Sending Guides</summary>
 
+* [Send via Atomic Swap - QT Wallet](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet#create-a-trade-offer)
 * [Send via HTTP - QT Wallet](https://github.com/mwcproject/docs/wiki/Send-via-HTTP-using-the-QT-Wallet)
 * [Send via HTTP - CLI Wallet](https://github.com/mwcproject/docs/wiki/Send-via-HTTP-using-the-CLI-Wallet)
 * [Send via Files - QT Wallet](https://github.com/mwcproject/docs/wiki/Send-via-File-using-the-QT-Wallet)
@@ -21,6 +22,7 @@
 <details>
   <summary>Receiving Guides</summary>
 
+* [Receive via Atomic Swap - QT Wallet](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet#accept-a-trade-offer)
 * [Receive via HTTP (NGrok) - QT Wallet](https://github.com/mwcproject/docs/wiki/Receive-via-HTTP-with-ngrok-using-a-QT-Wallet)
 * [Receive via HTTP (Port Forwarding) - QT Wallet](https://github.com/mwcproject/docs/wiki/Receive-via-HTTP-with-a-forwarded-Port-using-a-QT-Wallet)
 * [Receive via HTTP (NGrok) - CLI Wallet](https://github.com/mwcproject/docs/wiki/Receive-via-HTTP-with-ngrok-using-a-CLI-Wallet)
@@ -63,7 +65,7 @@
 * [Create/Manage Cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md)
 * [Lock Outputs to prevent spending](https://github.com/mwcproject/docs/wiki/Managing-Outputs-and-locking-them-to-prevent-spending)
 * [Notification Windows](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/notifications.md)
-* [Atomic Swaps](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet)
+
 
 </details>
 
