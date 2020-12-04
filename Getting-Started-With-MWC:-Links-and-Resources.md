@@ -44,7 +44,7 @@ If you are using the QT Wallet the [GUI Wallet Guides](https://github.com/mwcpro
 * [Create/Manage Cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md)
 * [Lock Outputs to prevent spending](https://github.com/mwcproject/docs/wiki/Managing-Outputs-and-locking-them-to-prevent-spending)
 * [Notification Windows](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/notifications.md)
-
+* [Atomic Swaps](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet)
 
 
 ### Node Management
