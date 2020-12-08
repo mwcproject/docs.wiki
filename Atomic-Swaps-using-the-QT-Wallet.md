@@ -106,7 +106,7 @@ The next window (not displayed here) will display the parameters you have chosen
 
 At this point you will need to wait for the Buyer to accept the Trade Offer. Once accepted your Wallet will Lock your MWC Funds automatically and wait for the Buyer to post the BTC collateral. The Wallet will ask you to Backup the Trade to File, if possible save this externally on an USB drive to make sure you have access to those funds in case of catastrophic system failures (such as your hard drive dying).
 
-Once Backed-up you just need to wait for the buyer to post his funds to the lock address. This will look similar to the following Screen: 
+Once Backed-up you just need to wait for the buyer to post their funds to the lock address. This will look similar to the following Screen: 
 ![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Createoffer5_waiting.png)
 
 Once The Buyer has locked their collateral, both parties will need to wait for the specified number of confirmations, after which the wallet will complete the Swap, and redeem the Funds accordingly. <br>Congratulations, you swapped your MWC succesfully =) 
@@ -116,10 +116,10 @@ Once The Buyer has locked their collateral, both parties will need to wait for t
 
  ### Accept a Trade offer
   
- 1.1)If you receive a new offer you will get a Pop up informing you, click on "review" (you can also see received Offers in the swaps window)
+ 1.1)When you receive a new offer, you will be notified via a pop-up dialogue. click on "review" (you can also see received Offers in the swaps window)
 <br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Receiveoffer1.png)
  <br>2.1) Make sure the receiver's BTC Address is displayed as receiving address
-> If the wallet rejects the address, please check what type of addresses we are supporting listed in the [Create a Trade Offer](#create-a-trade-offer) section. If the address gets rejected you may need to create a new standard legacy BTC wallet to get such an address.
+> If the wallet rejects the address, please your address conforms to one listed in the [Create a Trade Offer](#create-a-trade-offer) section. If the address gets rejected you may need to create a new standard legacy BTC wallet to get such an address.
 
  <br>2.2) Review the Information of the Swap Offer, make sure the Redeem times&Fees are high enough.
 <br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Receiveoffer2.png)
