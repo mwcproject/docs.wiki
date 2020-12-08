@@ -91,18 +91,18 @@ No Multisig address support!
  <br>1.4) Click "continue" 
 <br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Createoffer1.png)
 
- 2.1) Set an "Offer Expiration time" - the Offer is only Valid for this timeframe.
-Please include enough time to start locking the funds in this timeframe.
+ 2.1) Set an "Offer Expiration time" - the Offer is only Valid for this time-frame.
+Please include enough time to start locking the funds in this time-frame.
  <br>2.2) Select the BTC Redeem Time, set this high enough to make sure the BTC Transaction will be mined in time to redeem your funds. (And set a high enough fee) 
-<br>2.3) Set a TX Fee to make sure the Transaction is included in a Block my Miners before the BTC Redeem time window is over.
-The default fee value is usually reasonable for the current moment.
+<br>2.3) Set a TX Fee to make sure the Transaction is included in a Block by Miners before the BTC Redeem time window is over.
+The default fee value is usually reasonable for the current time.
 <br>2.4) Click "Review" 
 
-> fees can be adjusted at any moment. If your transaction is stuck at the memory pool, you can increase the fee to make it go through.
+> fees can be adjusted at any moment. If your transaction is stuck at the memory pool, you can increase the fee to decrease the time needed for confirmations.
 
 <br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Createoffer2.png)
 
-In the upcoming Window, make sure to review all the parameters of the Trade. <br>If you are sure everything is correct and the Fee/Redemtion time is high enough click "Send Offer".
+In the following Window, make sure to review all the parameters of the Trade. <br>If you are sure everything is correct and the Fee/Redemtion time is high enough click "Send Offer".
 
 Now wait for the Buyer to accept the Trade Offer. Once accepted your Wallet will Lock your MWC Funds automatically and wait for the Buyer to post the BTC collateral. The Wallet will ask you to Backup the Trade to File, if possible safe this externally on an USB drive to make sure you have access to those funds if your harddrive fails.
 
