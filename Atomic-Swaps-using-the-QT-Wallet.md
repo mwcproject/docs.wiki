@@ -1,5 +1,6 @@
 ## Contents : 
   * [Requirements](#Requirements)
+  * [Explanation Video](#Explanation-Video)
   * [Important to know](#important-to-know)
   * [Create a Trade (Offer)](#create-a-trade-offer)
   * [Accept a Trade (Offer)](#accept-a-trade-offer)	
@@ -9,9 +10,13 @@
  ### Requirements
 To follow this tutorial, you will need the following:
 
-Up-to-date MWC QT-Wallet Software: https://github.com/mwcproject/mwc-qt-wallet/releases
-
+Up-to-date MWC QT-Wallet Software: https://github.com/mwcproject/mwc-qt-wallet/releases <br>
 Before you start, make sure your Software is up to date and to _carefully_ read through needed instructions. 
+
+ ------
+
+ ### Explanation Video
+Besides of this document there is also [a Video explaining the Swap process](https://www.youtube.com/watch?v=qSYP-uq4KX0), but consider reading through this document first to understand important context about Atomic Swaps.
 
  ------
 
