@@ -58,6 +58,7 @@ The QT wallet does it's best to protect you from possible mistakes. You will not
 
  
 4) Backup your swap trade data.
+
 Every swap trade uses special secret keys and signatures from another party. As a result, if you lost this data during some hardware failure, you will lose access to your funds which are used in ongoing Swaps. By default the QT wallet forces you to backup your trade data that is needed to refund your trade (this backup doesn’t cover redeem steps). The Trade will be stopped until you successfully saved the trade data. The secondary backup is optional, it doesn't stop the trade and it can be skipped. With the secondary backup you will be able to redeem your funds or get a refund if your peer walks away.
 For the backup we recommend using external data storage that will survive possible hardware failure.
 
