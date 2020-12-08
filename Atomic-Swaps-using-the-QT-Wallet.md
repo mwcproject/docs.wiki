@@ -16,7 +16,7 @@ Before you start, make sure your Software is up to date and to _carefully_ read 
  ------
 
  ### Explanation Video
-Besides of this document there is also [a Video explaining the Swap process](https://www.youtube.com/watch?v=qSYP-uq4KX0), but consider reading through this document first to understand important context about Atomic Swaps.
+In addition to this document there is also [a Video explaining the Swap process](https://www.youtube.com/watch?v=qSYP-uq4KX0), but consider reading through this document first to understand important context about Atomic Swaps.
 
  ------
 
@@ -24,7 +24,7 @@ Besides of this document there is also [a Video explaining the Swap process](htt
  
 
 Atomic Swaps are a special way to make sure a crosschain peer to peer trade either completes on both sides, or not at all. 
-This enables trustless trades between 2 parties without an exchange, but for this to work there are 2 important requirements, 1 connected to "acting in a timely manner" and a second one connected to not cheaping out on required fees. 
+This enables trustless trades between 2 parties without an exchange, but for this to work there are 2 important requirements, 1 relates to "acting in a timely manner" and a second one relates to not setting fee values high enough. 
 
 Due to the nature of Swaps using Multisigs there are technically 2 transactions connected to a trade, the first one "locks" the assets into the multisig. 
 The second transaction redeems the locked funds once both parties know required secrets (or in simpler words, the trade was succesfull). 
@@ -35,7 +35,7 @@ This second redeem transaction however is required to be mined "in a timely mann
 
 For a Swap Offer you need to define “Offer Expiration Time”, “Redeem time” and "Number of Confirmations", let's explain those terms and important caviats here.  <br>
 
-1) Make sure to set the Timewindows long enough to do required trading steps. (For example 1-3 Days) 
+1) Make sure to set the Time windows long enough to do required trading steps. (For example 1-3 Days) 
 
 `Offer Expiration Time` needs to be long enough for your peer to accept the offer, send you a message back, and start locking the funds. If you don't specify enough time, your trade will be cancelled automatically and your funds will be locked .   <br>
 `Redeem time` needs to be long enough for your transaction to be mined. That might depend on the Transaction fee that you specify. If it takes longer than expected to be mined, that will affect your security because you are not acting in a timely manner.<br>
@@ -44,12 +44,12 @@ For a Swap Offer you need to define “Offer Expiration Time”, “Redeem time�
 
 `Number of confirmations` need to be large enough so the cost of attack will be higher than your swap amount. The QT wallet calculates what should be a reasonable default value for you; however, you may adjust them as you see fit.
 
-Furhtermore the wallet requests the BTC transaction fee to be included in 2 Blocks from now using www.bitgo.com API's. BTC fees are fluctuating over time, therefore the optimal fee value might be slightly different when the BTC redeem/refund transcation will happen. During the trade you can adjust the transactions fee. If you see that your transaction is stuck at the transaction pool, please increase the fee and it will be reposted to the blockchain.
+Furhtermore the wallet requests the BTC transaction fee to be included in 2 Blocks from now using www.bitgo.com API's. BTC fees are fluctuating over time, therefore the optimal fee value might be slightly different when the BTC redeem/refund transcation happens. During the trade you can adjust the transaction fee. If you see that your transaction is stuck at the transaction pool, please increase the fee and it will be reposted to the blockchain.
 For BCH the fee doesn't need to be adjusted, normally each block includes all transactions from the memory pool.
  
 3) Your Wallet needs to be online for certain steps during the Swap process, which will be indicated by highlighting the trade green;
 
-The Swap can be divided into two phases. First funds get locked and then parties exchange neede secrets (do the swap).
+The Swap can be divided into two phases. First funds get locked and then parties exchange needed secrets (do the swap).
 
 During the first phase, the wallet just waits until it gets enough confirmations. If you close the wallet or your wallet is not online until you miss the timeline (expiration time) your trade will be cancelled and your funds will be refunded when lock time is expired. In this phase your funds are not at risk because no secret is shared yet. 
 
