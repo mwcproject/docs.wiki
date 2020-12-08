@@ -47,7 +47,7 @@ For a Swap Offer you need to define “Offer Expiration Time”, “Redeem time�
 Furhtermore the wallet requests the BTC transaction fee to be included in 2 Blocks from now using www.bitgo.com API's. BTC fees are fluctuating over time, therefore the optimal fee value might be slightly different when the BTC redeem/refund transcation happens. During the trade you can adjust the transaction fee. If you see that your transaction is stuck at the transaction pool, please increase the fee and it will be reposted to the blockchain.
 For BCH the fee doesn't need to be adjusted, normally each block includes all transactions from the memory pool.
  
-3) Your Wallet needs to be online for certain steps during the Swap process (Indicated by a green bar on the left corner of the current step in your "Trade plan").
+3) Your Wallet needs to be online for certain steps during the Swap process (Indicated by a green bar on the left border of the current step in your "Trade plan").
 
 The Swap can be divided into two phases. First funds get locked and then parties exchange needed secrets (do the swap).
 
