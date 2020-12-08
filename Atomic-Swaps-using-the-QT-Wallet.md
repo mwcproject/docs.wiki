@@ -47,7 +47,7 @@ For a Swap Offer you need to define “Offer Expiration Time”, “Redeem time�
 Furhtermore the wallet requests the BTC transaction fee to be included in 2 Blocks from now using www.bitgo.com API's. BTC fees are fluctuating over time, therefore the optimal fee value might be slightly different when the BTC redeem/refund transcation happens. During the trade you can adjust the transaction fee. If you see that your transaction is stuck at the transaction pool, please increase the fee and it will be reposted to the blockchain.
 For BCH the fee doesn't need to be adjusted, normally each block includes all transactions from the memory pool.
  
-3) Your Wallet needs to be online for certain steps during the Swap process, which will be indicated by highlighting the trade green;
+3) Your Wallet needs to be online for certain steps during the Swap process (Indicated by a green bar on the left corner of the current step in your "Trade plan").
 
 The Swap can be divided into two phases. First funds get locked and then parties exchange needed secrets (do the swap).
 
@@ -102,14 +102,14 @@ The default fee value is usually reasonable for the current time.
 
 <br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Createoffer2.png)
 
-In the following Window, make sure to review all the parameters of the Trade. <br>If you are sure everything is correct and the Fee/Redemtion time is high enough click "Send Offer".
+The next window (not displayed here) will display the parameters you have chosen for your trade.Please make sure to review all the parameters of the Trade. <br>If you are sure everything is correct and the Fee/Redemtion time is high enough click "Send Offer".
 
-Now wait for the Buyer to accept the Trade Offer. Once accepted your Wallet will Lock your MWC Funds automatically and wait for the Buyer to post the BTC collateral. The Wallet will ask you to Backup the Trade to File, if possible safe this externally on an USB drive to make sure you have access to those funds if your harddrive fails.
+At this point you will need to wait for the Buyer to accept the Trade Offer. Once accepted your Wallet will Lock your MWC Funds automatically and wait for the Buyer to post the BTC collateral. The Wallet will ask you to Backup the Trade to File, if possible save this externally on an USB drive to make sure you have access to those funds in case of catastrophic system failures (such as your hard drive dying).
 
-Once Backed-up you just need to wait for the buyer to post his funds to the lock address. This will look simiar to the following Screen: 
+Once Backed-up you just need to wait for the buyer to post his funds to the lock address. This will look similar to the following Screen: 
 ![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Createoffer5_waiting.png)
 
-Once The Buyer locked his collateral too you both just need to wait for enough confirmations and the wallet will complete the Swap and redeem the Funds accordingly. <br>Congratulations, you swapped your MWC succesfully =) 
+Once The Buyer has locked their collateral, both parties will need to wait for the specified number of confirmations, after which the wallet will complete the Swap, and redeem the Funds accordingly. <br>Congratulations, you swapped your MWC succesfully =) 
 
 
 ------
