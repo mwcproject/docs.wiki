@@ -51,7 +51,7 @@ For BCH the fee doesn't need to be adjusted, normally each block includes all tr
 
 The Swap can be divided into two phases. First funds get locked and then parties exchange needed secrets (do the swap).
 
-During the first phase, the wallet just waits until it gets enough confirmations. If you close the wallet or your wallet is not online until you miss the timeline (expiration time) your trade will be cancelled and your funds will be refunded when lock time is expired. In this phase your funds are not at risk because no secret is shared yet. 
+During the first phase, the wallet waits until it gets enough confirmations. If you close the wallet or your wallet is not online such that you miss the timeline (expiration time) your trade will be cancelled and your funds will be refunded when the lock time expires. In this phase your funds are not at risk because no secret has been shared yet. 
 
 During the second stage, you start sharing your secret and an attacker might try to attack you by making you act in a non-timely manner.
 The QT wallet does it's best to protect you from possible mistakes. You will not be able to close your wallet if you have any trade that needs to be online. If your PC was restarted or the QT Wallet was closed, please restart it as soon as possible. If you are in a Swap trade make sure to check on it's status from time to time.
@@ -67,8 +67,8 @@ For the backup we recommend using external data storage that will survive possib
  ### Create a Trade offer
   
 If you have another party that wants to trade with you, you just need their mwcmqs:// or tor-address in order to send a Proposal. 
-Both, mwcmqs- and TOR- addresses are shown at the “Receive” page.<br><br>
-Once agreed upon exchange Rates and locktimes you can create an offer as follows: 
+Both, mwcmqs- and TOR- addresses are shown on the “Receive” page.<br><br>
+Once both parties have agreed upon exchange Rates and locktimes you can create an offer as follows: 
 
  1.1) Select the Secondary Currency you want to Swap your MWC for, in a first Release we Support BTC and BCH.<br> 
 > **There are some Limitations on what type of addresses can be used for Swaps**, please make sure you use a supported addres type as listed below:
