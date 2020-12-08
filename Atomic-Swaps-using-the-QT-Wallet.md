@@ -72,7 +72,7 @@ Both, mwcmqs- and TOR- addresses are shown on the “Receive” page.<br><br>
 Once both parties have agreed upon exchange Rates and locktimes you can create an offer as follows: 
 
  1.1) Select the Secondary Currency you want to Swap your MWC for, in a first Release we Support BTC and BCH.<br> 
-> **There are some Limitations on what type of addresses can be used for Swaps**, please make sure you use a supported addres type as listed below:
+> **There are some Limitations on what type of addresses can be used for Swaps**, please make sure you use a supported address type from the list below:
 
 _**BCH:**_
   - legacy public key address, Leading symbol is ‘1’
