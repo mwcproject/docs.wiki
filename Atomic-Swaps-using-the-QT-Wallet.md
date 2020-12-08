@@ -119,7 +119,7 @@ Once The Buyer has locked their collateral, both parties will need to wait for t
  1.1)When you receive a new offer, you will be notified via a pop-up dialogue. click on "review" (you can also see received Offers in the swaps window)
 <br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Receiveoffer1.png)
  <br>2.1) Make sure the receiver's BTC Address is displayed as receiving address
-> If the wallet rejects the address, please your address conforms to one listed in the [Create a Trade Offer](#create-a-trade-offer) section. If the address gets rejected you may need to create a new standard legacy BTC wallet to get such an address.
+> If the wallet rejects the address, please ensure that your address conforms to one listed in the [Create a Trade Offer](#create-a-trade-offer) section of this guide. If the address gets rejected you may need to create a new standard legacy BTC wallet in order to receive such an address.
 
  <br>2.2) Review the Information of the Swap Offer, make sure the Redeem times&Fees are high enough.
 <br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Receiveoffer2.png)
@@ -137,7 +137,7 @@ Once The Buyer has locked their collateral, both parties will need to wait for t
  ### Monitoring and troubleshooting
 If there are some errors during the swap trade, the “Swap” icon will start blinking. Please check the status of the Swap for error messages. You might just have a connection problem, please restore your connection if possible.
 
-You can review the history of the Swap at the trade journal, this will also reveal Errors. To view it please double click on the trade row.  Then press the “Trade Details” button. You should have a “trade plan” and a “Trade Journal”. The Trade Plan gives you understanding about the timeline. Most steps have a time limit (expiration time). The Trade Journal allows you to view the main events. If you will ask for help from the dev team, you will need to provide that data in order to troublehoot the Issue.
+You can review the history of the Swap at the trade journal, this will also reveal Errors. To view it please double click on the trade row.  Then press the “Trade Details” button. You should have a “trade plan” and a “Trade Journal”. The Trade Plan gives you understanding about the timeline. Most steps have a time limit (expiration time). The Trade Journal allows you to view the main events. If you ever need to ask for help from the dev team, you will need to provide the data located in the Trade Journal in order to troubleshoot the Issue.
 
 ------
 
@@ -148,11 +148,11 @@ In order to make your trade safe, please follow the timeline and be as decentral
 QT wallet tracks your timeline well, the timing is calculated to ensure that your trade will be safe (attack cost will be higher than your trade amount). You can increase attack cost by increasing the number of confirmations. But a larger number of confirmations will require longer lock time and longer swap time.
 
  #### Be decentralized.
-By default the QT wallet is using a public MWC node and a pair of public electrumX servers. Please keep in mind that any public service is a weakness point. Attackers can DDos public services and make them irresponsible. This is why we recommend to [be decentralized and run the embedded MWC node](https://github.com/mwcproject/docs/wiki/Configure-Node-for-QT-Wallet#embedded-node) and your own instance of an ElectrumX server. To ensure your privacy the embedded Node is using TOR connections. Furthermore instances that run over TOR are very hard to locate and attack.
+By default the QT wallet is using a public MWC node and a pair of public electrumX servers. Please keep in mind that any public service are a weak point. Attackers can DDos public services and make them irresponsible. In order to be decentralized we recommend running the embedded MWC node (https://github.com/mwcproject/docs/wiki/Configure-Node-for-QT-Wallet#embedded-node) and your own instance of an ElectrumX server. To ensure your privacy the embedded Node should use TOR connections. Furthermore instances that run over TOR are very hard to locate and attack.
 
-Installing your own ElectrumX server is a bit more complicated, but for large trades it really makes sense to [run your own BTC node and ElectrumX instance](https://freedomnode.com/blog/how-to-install-an-electrum-server-using-full-bitcoin-node-and-electrumx/).
+Installing your own ElectrumX server is a bit more complicated, but it highly recommended for large trades  [run your own BTC node and ElectrumX instance](https://freedomnode.com/blog/how-to-install-an-electrum-server-using-full-bitcoin-node-and-electrumx/).
 
-MWC QT wallet is tested with 
+MWC QT wallet has been  tested with 
 https://github.com/kyuupichan/electrumx
 Branch: altcoin
 
