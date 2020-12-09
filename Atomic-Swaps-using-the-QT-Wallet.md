@@ -75,12 +75,12 @@ Once both parties have agreed upon exchange Rates and locktimes you can create a
 > **There are some Limitations on what type of addresses can be used for Swaps**, please make sure you use a supported address type from the list below:
 
 _**BCH:**_
-  - legacy public key address, Leading symbol is ‘1’
+  - legacy public key address, Leading symbol is ‘1’ ([Guide to create Legacy address for Trezor](https://wiki.trezor.io/Bitcoin_Cash_(BCH)))
   - public key bitcoin back address, started with “bitcoincash:”
 No Multisig address support!
 
 _**BTC:**_   (https://en.bitcoin.it/wiki/List_of_address_prefixes)
-   - Pubkey hash (P2PKH address), Leading ‘1’
+   - Legacy Address (P2PKH address), Leading ‘1’ ([Guide to create Legacy Address for Trezor](https://blog.trezor.io/bitcoin-addresses-and-how-to-use-them-35e7312098ff))
    - Testnet pubkey hash, leading symbols ‘m’ or ‘n’
 No Multisig address support!
 
