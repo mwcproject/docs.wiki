@@ -40,6 +40,10 @@ Check out the [Build Docs](https://github.com/mimblewimble/MWC/blob/master/doc/b
 #### Where can I find MWC wallets?
 See the [official Webpage's Download Section](https://www.mwc.mw/downloads).
 
+#### How to receive via HTTP?
+The Wallets listener is configured to listen on localhost (127.0.0.1) by default. <br>
+If you want to [receive over HTTP using port forwarding](https://github.com/mwcproject/docs/wiki/Receive-via-HTTP-with-a-forwarded-Port-using-a-QT-Wallet) you may need to reconfigure your listener to accept connections from the "Outside world" first which is outlined in the linked document. 
+
 ## Money and Monetary Supply
 
 #### What is MWC's monetary policy regarding emission rate and block rewards?
