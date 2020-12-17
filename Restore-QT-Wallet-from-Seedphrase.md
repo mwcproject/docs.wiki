@@ -1,3 +1,4 @@
+https://github.com/mwcproject/docs/wiki/Restore-QT-Wallet-from-Seedphrase/_edit
 
 ## Contents : 
   * [Preamble](#preamble)
@@ -16,13 +17,7 @@ If the Error persists, Go for the second Option and Wipe Chaindata too!
  
  ### Restore and keep Chaindata 
  
- First let's lay out the overall procedure, more detailed instructions with screenshots are below:
- 
- 1) [Create a new Wallet Instance](https://github.com/mwcproject/docs/wiki/Managing-Instances-in-the-QT-Wallet-(-=V1.0.23))
- 2) Make sure to restore an existing Seed instead of creating a new one
- 
- Here is a short GIF Illustrating the process:  <br />
-![restore_seed_qt](https://github.com/mwcproject/docs/blob/master/static/img/restore_seed_qt-wallet.gif "restore_seed_qt")
+ 1) [How to Restore a Instance by Seed](https://github.com/mwcproject/docs/wiki/Managing-Instances-in-the-QT-Wallet/#how-to-restore-a-instance-by-seed)
  
  Usually this does the trick, in Case the Error persists try to wipe Chaindata as shown below.
  
@@ -31,13 +26,10 @@ If the Error persists, Go for the second Option and Wipe Chaindata too!
 
  ### Restore and Wipe Chaindata 
   
-  First let's lay out the overall procedure, the needed Commmands to accomplish this are below.
-  
    **Make sure your QT Wallet is stopped for this**
    
  1) Delete the Chaindata Directory (Folders/Commands listed below)
- 2) [Create a new Wallet Instance](https://github.com/mwcproject/docs/wiki/Managing-Instances-in-the-QT-Wallet-(-=V1.0.23))
- 3) Make sure to restore an existing Seed instead of creating a new one
+ 2) [How to Restore a Instance by Seed](https://github.com/mwcproject/docs/wiki/Managing-Instances-in-the-QT-Wallet/#how-to-restore-a-instance-by-seed)
  
 
  **How to remove the Chaindata Folder:** 
@@ -51,8 +43,6 @@ If the Error persists, Go for the second Option and Wipe Chaindata too!
  `rmdir /S /Q C:\Users\%username%\.mwc\main\chain_data`
 
  Make sure your Node is Synced completely before further actions you can see this by a green Circle in the bottom right "Mainnet" Button.
- 
- 
  
 
 
