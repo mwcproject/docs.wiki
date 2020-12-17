@@ -1,5 +1,3 @@
-https://github.com/mwcproject/docs/wiki/Restore-QT-Wallet-from-Seedphrase/_edit
-
 ## Contents : 
   * [Preamble](#preamble)
   * [Restore and keep Chaindata](#Restore-and-keep-Chaindata)
