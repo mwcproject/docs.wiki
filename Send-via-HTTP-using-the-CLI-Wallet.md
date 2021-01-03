@@ -35,8 +35,8 @@ To follow this tutorial, you will need the following:
   
 - **Open a Commandline or shell in your Walletfolder and execute the following command:** 
   
-   #### Linux
-
+ #### Linux
+ 
 	mwc-wallet send -d %Recipient-URL% %Amount%
 	<enter password>
 
