@@ -23,7 +23,7 @@ To follow this tutorial, you will need the following:
   <br />
   <br /> 
   
-- **If you received a Transactionfile simply click on the "Receive MWC by File" Button in the "receive" Tab of the Wallet**
+- **If you received a Slatepack simply click on the "Receive MWC by Slatepack" Button in the "receive" Tab of the Wallet**
   
   ![receivefileqt](https://github.com/mwcproject/docs/blob/master/static/img/receivefileqt.png "Receive Transaction File")  
   
@@ -31,7 +31,7 @@ To follow this tutorial, you will need the following:
   <br /> 
   <br /> 
   
-- **Click on "Generate Response" and confirm by typing your password**
+- **Click on Continue and then on "Generate Response" and confirm by typing your password**
  
   
    ![generateresponse](https://github.com/mwcproject/docs/blob/master/static/img/generateresponse1.png "Generate Response")  
