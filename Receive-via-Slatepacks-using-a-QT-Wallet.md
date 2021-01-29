@@ -34,7 +34,7 @@ To follow this tutorial, you will need the following:
 - **Click on Continue and then on "Generate Response" and confirm by typing your password**
 <br>
    
-- **Copy paste the Response Slatepack to the exchange or Sender and wait for the Transaction to confirm.**
+- **Copy and paste the Response Slatepack back to the exchange or Sender and wait for the Transaction to confirm.**
   
   ![generateredsponse](https://github.com/mwcproject/docs/blob/master/static/img/generateresponseslatepack.png "Generate Response")
   
