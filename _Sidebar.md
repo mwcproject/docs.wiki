@@ -16,6 +16,7 @@
 * [Send via Files - Cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md#receivesend-mwc)
 * [Send via TOR - QT Wallet](https://github.com/mwcproject/docs/wiki/Send-via-TOR-using-the-QT-Wallet)
 * [Send via TOR - CLI Wallet](https://github.com/mwcproject/docs/wiki/Send-via-TOR-using-the-CLI-Wallet)
+* [Send via Slatepack - QT Wallet](https://github.com/mwcproject/docs/wiki/Send-via-Slatepack-using-the-QT-Wallet)
 
 </details>
 
@@ -31,6 +32,7 @@
 * [Receive via Files - Cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md#receivesend-mwc)
 * [Receive via TOR - QT Wallet](https://github.com/mwcproject/docs/wiki/Receive-via-TOR-using-a-QT-Wallet)
 * [Receive via TOR - CLI Wallet](https://github.com/mwcproject/docs/wiki/Receive-via-TOR-using-the-CLI-Wallet)
+* [Receive via Slatepack- QT Wallet](https://github.com/mwcproject/docs/wiki/Receive-via-Slatepacks-using-a-QT-Wallet)
 
 </details>
 
