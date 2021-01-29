@@ -25,7 +25,7 @@ To follow this tutorial, you will need the following:
   
 - **If you received a Slatepack simply click on the "Receive MWC by Slatepack" Button in the "receive" Tab of the Wallet and paste the Slatepack you received**
   
-  ![receivefileqt](https://github.com/mwcproject/docs/blob/master/static/img/receiveslatepackqt.png "Receive Transaction File")  
+  ![receivefileqt](https://github.com/mwcproject/docs/blob/master/static/img/receiveslatepackq.png "Receive Transaction File")  
   
   <br />
   <br /> 
