@@ -15,34 +15,28 @@ To follow this tutorial, you will need the following:
  
  First let's lay out the overall procedure, more detailed instructions with screenshots are below:
  
- 1) Receive the Slatepack and generate a respone
- 2) Upload the Response to the Exchange or Sender
+ 1) Receive the Slatepack and generate a respone. (This can be done by a copy paste, or is received via TOR directly if you are online)
+ 2) Generate a Slatepack respone and Exchange it with the sender (This can be done by a copy paste, or is received via TOR directly if the Sender is online)
  3) Wait for the Transaction to confirm
  
   
   <br />
   <br /> 
   
-- **If you received a Slatepack simply click on the "Receive MWC by Slatepack" Button in the "receive" Tab of the Wallet**
+- **If you received a Slatepack simply click on the "Receive MWC by Slatepack" Button in the "receive" Tab of the Wallet and paste the Slatepack you received**
   
-  ![receivefileqt](https://github.com/mwcproject/docs/blob/master/static/img/receivefileqt.png "Receive Transaction File")  
+  ![receivefileqt](https://github.com/mwcproject/docs/blob/master/static/img/receiveslatepackqt.png "Receive Transaction File")  
   
   <br />
   <br /> 
   <br /> 
   
 - **Click on Continue and then on "Generate Response" and confirm by typing your password**
- 
-  
-   ![generateresponse](https://github.com/mwcproject/docs/blob/master/static/img/generateresponse1.png "Generate Response")  
+<br>
    
-   <br />
-   <br /> 
-   <br /> 
-   
-- **Note down the Location of the anwserfile and Upload it to the exchange or Sender.**
+- **Copy paste the Response Slatepack to the exchange or Sender and wait for the Transaction to confirm.**
   
-  ![generateredsponse](https://github.com/mwcproject/docs/blob/master/static/img/generateresponse2.png "Generate Response")
+  ![generateredsponse](https://github.com/mwcproject/docs/blob/master/static/img/generateresponseslatepack.png "Generate Response")
   
   <br />
   <br /> 
