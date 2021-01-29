@@ -21,6 +21,7 @@ If you are using the QT Wallet the [GUI Wallet Guides](https://github.com/mwcpro
 * [Send via Files using a cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md#receivesend-mwc)
 * [Send via TOR - QT Wallet](Send-via-TOR-using-the-QT-Wallet)
 * [Send via TOR - CLI Wallet](Send-via-TOR-using-the-CLI-Wallet)
+* [Send via Slatepack - QT Wallet](https://github.com/mwcproject/docs/wiki/Send-via-Slatepack-using-the-QT-Wallet)
 
 ### Receiving Funds
 
@@ -33,7 +34,7 @@ If you are using the QT Wallet the [GUI Wallet Guides](https://github.com/mwcpro
 * [Receive via Files using a cold Wallet](https://github.com/mwcproject/mwc-qt-wallet/blob/master/DOC/cold_wallet.md#receivesend-mwc)
 * [Receive via TOR - QT Wallet](Send-via-TOR-using-the-QT-Wallet)
 * [Receive via TOR - CLI Wallet](Receive-via-TOR-using-the-CLI-Wallet)
-
+* [Receive via Slatepack- QT Wallet](https://github.com/mwcproject/docs/wiki/Receive-via-Slatepacks-using-a-QT-Wallet)
 
 ### Restore from Seed / Troubleshooting
 
