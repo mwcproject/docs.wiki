@@ -49,9 +49,7 @@ To follow this tutorial, you will need the following:
   <br /> 
   <br /> 
   
-  - A tab named _**FOREIGN API LISTENER**_ will open, in there tick the checkbox _**Activate Foreign REST API listener**_, to enable the HTTP listener. 
-  
-  - Make sure to edit the _**Listening Address**_ to `0.0.0.0:3415`, then you can click on _**Apply**_.
+  - A tab named _**FOREIGN API LISTENER**_ will open, in there tick the checkbox _**Local and Internet**_, to enable the HTTP listener to accept connections for the Internet as well. 
 
   ![enable](https://github.com/mwcproject/docs/blob/master/static/img/apilistenerconfig.png "FOREIGN API LISTENER")  
   
