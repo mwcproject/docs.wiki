@@ -15,15 +15,16 @@ To follow this tutorial, you will need the following:
  
  First let's lay out the overall procedure, more detailed instructions with screenshots are below:
  
- 1) Receive the Slatepack Message and generate a respone.
- 2) Exchange the response with the Sender 
- 3) Wait for the Transaction to confirm
+ 1) Provide TOR Address to Sender to encrypt Slatepack Message (_This step is optional but required for encryption_)
+ 2) Receive the Slatepack Message and generate a respone.
+ 3) Exchange the response with the Sender 
+ 4) Wait for the Transaction to confirm
  
   
   <br />
   <br /> 
   
-- **If you received a Slatepack simply click on the "Receive MWC by Slatepack" Button in the "receive" Tab of the Wallet and paste the Slatepack you received**
+- **If you received a Slatepack click on the "Receive MWC by Slatepack" Button in the "receive" Tab of the Wallet and paste the Slatepack you received**
   
   ![receivefileqt](https://github.com/mwcproject/docs/blob/master/static/img/receiveslatepackq.png "Receive Transaction File")  
   
