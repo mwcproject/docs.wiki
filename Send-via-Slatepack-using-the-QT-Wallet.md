@@ -25,8 +25,8 @@ To follow this tutorial, you will need the following:
  6) Enter a Description if you wish and click "Send" 
  7) Enter the receivers Tor Address
  8) Confirm typing your password and click continue
- 9) Exchange your Slatepack content with the recipient (This can be done via copy paste or via TOR if the recipient is online)
- 10) Receive the Respone Slatepack from your recipient (This can be done via copy paste or via TOR if the recipient is online)
+ 9) Exchange your Slatepack content with the recipient 
+ 10) Receive the Respone Slatepack from your recipient 
  11) Select "Finalize" in the Wallet and click on "Paste Slatepack"
  12) Confirm by typing your password and wait for the transaction to confirm
  
