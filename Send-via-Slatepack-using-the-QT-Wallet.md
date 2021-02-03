@@ -49,7 +49,7 @@ To follow this tutorial, you will need the following:
    
 
 - **Exchange your Slatepack with the recipient   **  <br /> 
-    (Hint: This can be done via copy paste or via TOR if the recipient is online)
+    (Hint: This can be done via copy paste)
  
   ![createtransfile](https://github.com/mwcproject/docs/blob/master/static/img/copyslatepack.png "Create Transaction File")  
   <br />
@@ -57,7 +57,7 @@ To follow this tutorial, you will need the following:
   <br />
 
    - **Receive the response Slatepack of the Recipient and Finalize the Transaction in the "Finalize" Tab of the Wallet**  <br /> 
-    (Hint: This can be done via copy paste or via TOR if the you are online)
+    (Hint: This can be done via copy paste)
 
   ![finalizefile](https://github.com/mwcproject/docs/blob/master/static/img/finalizeslatepack.png "Finalize Anwserfile")  
  
