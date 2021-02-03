@@ -22,36 +22,34 @@ To follow this tutorial, you will need the following:
  
   
   <br />
-  <br /> 
+
   
 - **If you received a Slatepack click on the "Receive MWC by Slatepack" Button in the "receive" Tab of the Wallet and paste the Slatepack you received**
   
   ![receivefileqt](https://github.com/mwcproject/docs/blob/master/static/img/receiveslatepackq.png "Receive Transaction File")  
-  
-  <br />
+
   <br /> 
   <br /> 
   
 - **Click on Continue and then on "Generate Response" and confirm by typing your password**
 <br>
    
-- **Copy and paste the Response Slatepack back to the exchange or Sender and wait for the Transaction to confirm.**
+- **Then copy and paste the Response Slatepack back to the exchange or Sender and wait for the Transaction to confirm.**
   
   ![generateredsponse](https://github.com/mwcproject/docs/blob/master/static/img/generateresponseslatepack.png "Generate Response")
   
-  <br />
-  <br /> 
+
   <br /> 
   
 
 
-- **To check the current status of the transaction go in the _Transaction_ tab. As we saw before the transaction still has no confirmations yet, you will need at least to wait 2 min to see it as confirmed.**
+- **To check the current status of the transaction go in the _Transaction_ tab.**<br /> 
+As we saw before the transaction still has no confirmations yet, you will need at least to wait 2 min to see it as confirmed.
 
 ![unconfirmed](https://github.com/mwcproject/docs/blob/master/static/img/gui10.png "Unconfirmed")
 
   <br />
   <br /> 
-  <br />
 
 
 - **Once the transaction is confirmed you need to wait for enough confirmations (set to 10 blocks by default) to spend the fund received recently.**   
@@ -60,7 +58,6 @@ To follow this tutorial, you will need the following:
 
   <br />
   <br /> 
-  <br />
 
 
 - **Once 10 confirmations (10 minutes) are reached, you can spend it directly after**.   
