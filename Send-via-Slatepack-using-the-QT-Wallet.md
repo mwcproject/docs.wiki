@@ -23,12 +23,12 @@ To follow this tutorial, you will need the following:
  4) Enter the Amount you wish to send
  5) click on "Next"
  6) Enter a Description if you wish and click "Send" 
- 7) Enter the receivers Tor Address
+ 7) Enter the receivers Tor Address (_This step is optional but required for encryption_)
  8) Confirm typing your password and click continue
  9) Exchange your Slatepack content with the recipient 
  10) Receive the Respone Slatepack from your recipient 
  11) Select "Finalize" in the Wallet and click on "Paste Slatepack"
- 12) Confirm by typing your password and wait for the transaction to confirm
+ 12) Paste in the Response Slatepack you received and confirm the TX by typing your password
  
  
 - **Select the "Send" Tab of your Wallet, select the Slatepack Method and enter the Amount you want to send:**
@@ -39,7 +39,7 @@ To follow this tutorial, you will need the following:
   <br /> 
   <br /> 
   
-- **Enter the recipients TOR Address and add a Description if you want to, then click "Continue"**
+- **Enter the recipients TOR Address and add a Description if you want to, then click "Continue"** (_Recipient TOR-Address is optional but required for encryption_)
   
    ![sendtransactionfile](https://github.com/mwcproject/docs/blob/master/static/img/sendslatepack.png "sendtransactionfile")  
    
@@ -48,16 +48,14 @@ To follow this tutorial, you will need the following:
    <br /> 
    
 
-- **Exchange your Slatepack with the recipient   **  <br /> 
-    (Hint: This can be done via copy paste)
+- **Exchange your Slatepack with the recipient** (Hint: This can be done via copy paste)
  
   ![createtransfile](https://github.com/mwcproject/docs/blob/master/static/img/copyslatepack.png "Create Transaction File")  
   <br />
   <br /> 
   <br />
 
-   - **Receive the response Slatepack of the Recipient and Finalize the Transaction in the "Finalize" Tab of the Wallet**  <br /> 
-    (Hint: This can be done via copy paste)
+   - **Receive the response Slatepack of the Recipient and Finalize the Transaction in the "Finalize" Tab of the Wallet** (Hint: This can be done via copy paste)
 
   ![finalizefile](https://github.com/mwcproject/docs/blob/master/static/img/finalizeslatepack.png "Finalize Anwserfile")  
  
