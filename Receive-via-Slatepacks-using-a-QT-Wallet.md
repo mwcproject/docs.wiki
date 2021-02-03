@@ -15,8 +15,8 @@ To follow this tutorial, you will need the following:
  
  First let's lay out the overall procedure, more detailed instructions with screenshots are below:
  
- 1) Receive the Slatepack and generate a respone. (This can be done by a copy paste, or is received via TOR directly if you are online)
- 2) Generate a Slatepack respone and Exchange it with the sender (This can be done by a copy paste, or is received via TOR directly if the Sender is online)
+ 1) Receive the Slatepack and generate a respone.
+ 2) Generate a Slatepack respone and Exchange it with the sender 
  3) Wait for the Transaction to confirm
  
   
