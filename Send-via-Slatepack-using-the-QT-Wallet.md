@@ -55,7 +55,7 @@ To follow this tutorial, you will need the following:
   <br /> 
   <br />
 
-   - **Receive the response Slatepack of the Recipient and Finalize the Transaction in the "Finalize" Tab of the Wallet** (Hint: This can be done via copy paste)
+- **Receive the response Slatepack of the Recipient and Finalize the Transaction in the "Finalize" Tab of the Wallet** (Hint: This can be done via copy paste)
 
   ![finalizefile](https://github.com/mwcproject/docs/blob/master/static/img/finalizeslatepack.png "Finalize Anwserfile")  
  
