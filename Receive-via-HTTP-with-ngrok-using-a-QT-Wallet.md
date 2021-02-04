@@ -48,7 +48,7 @@ To follow this tutorial, you will need the following:
   
 
 - **Then click on ```run``` to launch Ngrok.** <br>
->  In case your OS handles this differently than Windows and no Interactive Terminal is launched after clicking the executable you can manually start a terminal to launch ngrok from. You can do this by searching "Terminal" to start it. Then enter: `cd %Folderngrokisin% && ngrok 3415 http` into the terminal and press enter (replace %Folderngrokisin% with the actual folder ngrok is in)
+>  In case your OS handles this differently than Windows and no Interactive Terminal is launched after clicking the executable you can manually start a terminal to launch ngrok from. You can do this by searching "Terminal" to start it. Then enter: `cd %Folderngrokisin% && ./ngrok 3415 http` into the terminal and press enter (replace %Folderngrokisin% with the actual folder ngrok is in)
 
   ![warnlaunchngrok](https://github.com/mwcproject/docs/blob/master/static/img/ngrokrun.png "Click on Run")  
 
