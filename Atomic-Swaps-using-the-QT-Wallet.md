@@ -75,7 +75,7 @@ Once both parties have agreed upon exchange Rates and locktimes you can create a
 > **There are some Limitations on what type of addresses can be used for Swaps**, please make sure you use a supported address type from the list below:
 
 <details open>
-  <summary>Supported Address Types</summary>
+  <summary>Supported Address Types for Version 1.2.1 and above</summary>
 
 _**BCH:**_
   - Legacy public key Address, leading symbol is ‘1’ (Multisig not supported!) ([Guide to create Legacy address for Trezor](https://wiki.trezor.io/Bitcoin_Cash_(BCH)))
