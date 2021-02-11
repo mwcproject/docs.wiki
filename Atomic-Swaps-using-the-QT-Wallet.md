@@ -71,20 +71,39 @@ If you have another party that wants to trade with you, you just need their mwcm
 Both, mwcmqs- and TOR- addresses are shown on the “Receive” page.<br><br>
 Once both parties have agreed upon exchange Rates and locktimes you can create an offer as follows: 
 
- 1.1) Select the Secondary Currency you want to Swap your MWC for, in a first Release we Support BTC and BCH.<br> 
+ 1.1) Select the Secondary Currency you want to Swap your MWC for, we Support BTC and BCH as of V 1.2.1<br> 
 > **There are some Limitations on what type of addresses can be used for Swaps**, please make sure you use a supported address type from the list below:
 
+<details open>
+  <summary>Supported Address Types</summary>
+
 _**BCH:**_
-  - legacy public key address, Leading symbol is ‘1’ ([Guide to create Legacy address for Trezor](https://wiki.trezor.io/Bitcoin_Cash_(BCH)))
-  - public key bitcoin back address, started with “bitcoincash:”
-No Multisig address support!
+  - Legacy public key Address, leading symbol is ‘1’ (Multisig not supported!) ([Guide to create Legacy address for Trezor](https://wiki.trezor.io/Bitcoin_Cash_(BCH)))
+  - Legacy multisig Address, leading symbol is ‘3’ (Multisig supported)
+  - public key bitcoin back Address, started with “bitcoincash:”
+
 
 _**BTC:**_   (https://en.bitcoin.it/wiki/List_of_address_prefixes)
-   - Legacy Address (P2PKH address), Leading ‘1’ ([Guide to create Legacy Address for Trezor](https://blog.trezor.io/bitcoin-addresses-and-how-to-use-them-35e7312098ff))
-   - Testnet pubkey hash, leading symbols ‘m’ or ‘n’
-No Multisig address support!
+   - Legacy Address (P2PKH address), Leading symbol is ‘1’ (Multisig not supported!) ([Guide to create Legacy Address for Trezor](https://blog.trezor.io/bitcoin-addresses-and-how-to-use-them-35e7312098ff))
+   - Segwit Address (bech32 address), Leading symbol is ‘bc1’ (Multisig supported)
+   - Legacy multisig Address (P2SH address), symbol is Leading ‘3’ (Multisig supported)
+   - Testnet pubkey hash, leading symbol is ‘m’ or ‘n’
+</details>
 
-> There are plans to include more address types in future releases.
+
+<details>
+  <summary>Supported Address types for Versions older than 1.2.1</summary>
+  
+_**BCH:**_
+  - Legacy public key Address, leading symbol is ‘1’ (Multisig not supported!) ([Guide to create Legacy address for Trezor](https://wiki.trezor.io/Bitcoin_Cash_(BCH)))
+  - public key bitcoin back Address, started with “bitcoincash:”
+
+
+_**BTC:**_   (https://en.bitcoin.it/wiki/List_of_address_prefixes)
+   - Legacy Address (P2PKH address), Leading symbol is ‘1’ (Multisig not supported!) ([Guide to create Legacy Address for Trezor](https://blog.trezor.io/bitcoin-addresses-and-how-to-use-them-35e7312098ff))
+   - Testnet pubkey hash, leading symbol is ‘m’ or ‘n’
+</details>
+
 
  <br>1.2) Enter your Bitcoin Address to receive the funds from the Swap. 
  <br>1.3) Enter the mwcmqs:// or .onion tor address into the "Send Offer to..." Field.
