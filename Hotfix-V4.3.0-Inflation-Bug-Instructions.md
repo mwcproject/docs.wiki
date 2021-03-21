@@ -8,9 +8,9 @@ In reference to previous announcement: https://forum.mwc.mw/t/critical-bug-repor
 
 ## Backup Data 
 
-IMPORTANT for EXCHANGES: after upgrading, the old chain data will NOT be kept. If you wish to view transactions from the old chain, please back up you old chain data, as well as your old binary.
+**IMPORTANT for EXCHANGES**: <br>After upgrading, the old chain data will **NOT** be kept. If you wish to view transactions from the old chain, please back up you old chain data, as well as your old binary.
 
-Before I start to explain the procedure make sure to export your tx history (`mwc-wallet txs > mwc-wallet_TX_History.data`) and to backup whatever data you need to correlate those transactions with your Users, including the old binary. In case your setup relies on data stored by mwc-wallet or mwc-node to correlate users and deposited/withdrawn amounts, it is important that this data is preserved (`wallet_data` and `chain_data` respectively) This ensures that a complete resync from scratch will not affect your ability to analyze this situation after fixing the invalid Chain under any circumstances. 
+Before we start to explain the procedure make sure to export your tx history (`mwc-wallet txs > mwc-wallet_TX_HistoryInflated.data`) and to backup whatever data you need to correlate those transactions with your Users, including the old binary. In case your setup relies on data stored by mwc-wallet or mwc-node to correlate users and deposited/withdrawn amounts, it is important that this data is preserved (`wallet_data` and `chain_data` folders respectively) This ensures that a complete resync from scratch will not affect your ability to analyze this situation after fixing the invalid Chain under any circumstances. 
 
 Validate the Output is complete and then continue. 
 
@@ -22,8 +22,10 @@ One Way to handle this Situation is to keep Trading, Deposits, and Withdrawals o
 
 In this case, in order to restore trading, deposits and withdrawals you will need to:
 
-1.  Upgrade your Node to Version 4.3.0   
-2.  Start the Node and wait for synchronization to finish
+1.  Wait for the corrected Chain to gain more total_difficulty than the inflated one.
+2.  Upgrade your Node to Version 4.3.0   
+3.  Start the Node and wait for synchronization to finish
+4.  Update your wallet to version 4.1.2
 
 ### Switch chains manually
 The other option would be to force the wallets to switch chains.  
@@ -31,26 +33,25 @@ The other option would be to force the wallets to switch chains.
 In this case, in order to restore trading, deposits and withdrawals you will need to:
 
 1.  Upgrade your Node to Version 4.3.0   
-2.  Start the Node and wait for synchronization to finish
+2.  _If not an Archive node:_ Delete `~/.mwc/main/chain_data` (**Important**: Create a Backup before deleting it https://github.com/mwcproject/docs/wiki/Hotfix-V4.3.0-Inflation-Bug-Instructions#backup-data)
+3.  Start the Node and wait for synchronization to finish
 
-From here on it depends on your Setup, optimally you want to let your wallet just re-scan against the new valid chain without removing it's data first, but this depends on how your system handles the following edge cases;
+From here on it depends on your Setup, the patched wallet will rescan outputs against the correct chain and update transaction statuses accordingly. Make sure your system handles the following edge cases;
  
 * Some of your System Components may panic if amounts are automatically subtracted if they are already spent (Make sure values can be below 0 or ensure they won't get negative)
 * Some of your System Components may not rescan/retouch a transaction that was confirmed once with enough confirmations that doesn't exist anymore now on the fixed chain if you manually switch it as there is no Reorg detected. (Make sure your system handles transactions even if not on chain anymore without a reorg event)
 * This list may not include every possible edgecase depending on your Setup
 
-If your system can handle above cases you can simply rescan against the fixed chain and the wallet should reflect it's transactions accordingly propagating through your software interfaces. 
+**If** your system can handle above cases **and** you are confident your Interfaces can process this automatically you can simply Update your wallet to version 4.1.2 and the wallet should reflect it's transactions accordingly propagating through your software interfaces. 
 
-If your system will not be able to automatically handle confirmed transactions becoming invalid you will need to manually get the data out of your system by comparing the transaction history of the old corrupted chain that you exported and an export of transactions after the resync was finished. 
-This will reveal a difference of Transactions that never happened allowing you to act accordingly.
-You can then link those Transactions that don't exist anymore to the Accounts that received said transactions, subtracting the resulting data in a manual or an automated manner. If that's the route to go, continue with 4. and 5 and 6.
+If your system will not be able to automatically handle confirmed transactions becoming invalid you will need to manually get the data out of your system. You may choose different methods to get the needed data, either you check the wallets outputs when it is rescanning or you compare the transaction history of the old corrupted chain that you exported to an export of transactions after the resync was finished. This will reveal a difference of Transactions that never happened allowing you to act accordingly.
+You can then link those Transactions that don't exist anymore to the Accounts that received said transactions, subtracting the resulting amounts in a manual or an automated manner. If that's the route to go, continue below:
 
 3.  optimally you want to let your wallet just rescan against the new valid chain without removing it's data first "mwc-wallet scan -d -h 694858 or even a smaller height than 694858"
-4. Delete `~/.mwc/main/wallet_data/` (Important backup it before deleting https://github.com/mwcproject/docs/wiki/Hotfix-V4.3.0-Inflation-Bug-Instructions#backup-data)
-5.  Restore the same Wallet from Seedphrase, with mwc-wallet init -r command. The seed phrases can be retrieved by mwc-wallet recover before delete the wallet_data folder.
-6. Scan the chain to get the owned coins into the new restored wallet, by command mwc-wallet outputs.
-7.  export your TX history (`mwc-wallet txs > mwc-wallet_TX_History.data`)
+4.  Validate your Data and verify if this is sufficient to handle affairs.
+5.  If not export your TX history (`mwc-wallet txs > mwc-wallet_TX_HistoryCorrected.data`)
 
+It may be better suited to your architecture to compare outputs for example. 
 This will get you the needed Data to take actions and to trace missing transactions back to the affected user. 
 
 ### Ressources: 
