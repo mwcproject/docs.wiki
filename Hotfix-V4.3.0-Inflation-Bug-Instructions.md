@@ -27,7 +27,7 @@ In that case just make sure to update your Node to be on the right chain, and wa
 
 ### Switch chains manually
 
-In order to restore Trading, deposits and withdrawals earlier than a natural Reorg you will need to:
+In order to restore trading, deposits and withdrawals you will need to:
 1.  Upgrade your Node to Version 4.3.0   
 2.  Start the Node and wait for synchronization to finish
 
