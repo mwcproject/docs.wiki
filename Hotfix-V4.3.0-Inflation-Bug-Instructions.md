@@ -3,9 +3,11 @@
 
 _Please take your time to read this document carefully._
 
+IMPORTANT for EXCHANGES: after upgrading, the old chain data will NOT be kept. To keep the old chain data for your transactions clean up purpose, you will need to backup your old chain data together with old binary.
+
 ## Backup Data 
 
-Before I start to explain the procedure make sure to export your tx history (`mwc-wallet txs > mwc-wallet_TX_History.data`) and to backup whatever Data you need to correlate those transactions with your Users. In case your setup relies on data stored by mwc-wallet or mwc-node to correlate users and deposited/withdrew amounts it is important that this data is preserved (`wallet_data` and `chain_data` respectively) This ensures that a complete resync from scratch will not affect your abillity to analyze this Situation after fixing the invalid Chain under any circumstances. 
+Before I start to explain the procedure make sure to export your tx history (`mwc-wallet txs > mwc-wallet_TX_History.data`) and to backup whatever Data you need to correlate those transactions with your Users. In case your setup relies on data stored by mwc-wallet or mwc-node to correlate users and deposited/withdrew amounts it is important that this data is preserved (`wallet_data` and `chain_data` respectively) This ensures that a complete resync from scratch will not affect your ability to analyze this Situation after fixing the invalid Chain under any circumstances. 
 
 Validate the Output is complete and then continue. 
 
@@ -17,9 +19,8 @@ One Way to handle this Situation is to keep Trading, Deposits and Withdrawals on
 
 In that case just make sure to update your Node to be on the right chain, and wait for the Reorg.
 
-1.  Upgrade your Node to Version 4.3.0
-2.  Delete `~/.mwc/main/chain_data/`   
-3.  Start the Node and wait for synchronization to finish
+1.  Upgrade your Node to Version 4.3.0   
+2.  Start the Node and wait for synchronization to finish
 
 ### Switch chains manually
 
