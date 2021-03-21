@@ -48,7 +48,7 @@ If your system will not be able to automatically handle confirmed transactions b
 You can then link those Transactions that don't exist anymore to the Accounts that received said transactions, subtracting the resulting amounts in a manual or an automated manner. If that's the route to go, continue below:
 
 3.  Update your wallet to version 4.1.2
-4.  Validate your Data and verify if this is sufficient to handle affairs.
+4.  Validate the Output of the Wallets Rescan and verify if this is sufficient to handle affairs.
 5.  If not export your TX history (`mwc-wallet txs > mwc-wallet_TX_HistoryCorrected.data`)
 
 It may be better suited to your architecture to compare outputs for example. 
