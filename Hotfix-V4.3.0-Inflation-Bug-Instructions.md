@@ -31,7 +31,7 @@ In order to restore Trading, deposits and withdrawals earlier than a natural Reo
 From here on it depends on your Setup, optimaly you want to let your wallet just rescan against the new valid chain without removing it's data first, but this depends on how your system handles the following edgecases;
  
 * Some of your System Components may panic if amounts are automatically subtracted if they are allready spent (Make sure values can be below 0 or ensure they won't get negative)
-* Some of your System Components may not rescan/retouch a transaction that was confirmed once with enough confirmations that doesn't exist anymore now on the fixed chain if you manually switch it as there is no Reorg detected. (Make sure your system handles transactions even if they are not on chain anymore)
+* Some of your System Components may not rescan/retouch a transaction that was confirmed once with enough confirmations that doesn't exist anymore now on the fixed chain if you manually switch it as there is no Reorg detected. (Make sure your system handles transactions even if not on chain anymore without a reorg event)
 * This list may not include every possible edgecase depending on your Setup
 
 If your system can handle above Cases you can simply rescan against the fixed chain and the wallet should reflect it's transactions accordingly propagating through your software interaces. 
