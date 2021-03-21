@@ -44,12 +44,12 @@ From here on it depends on your Setup, the patched wallet will rescan outputs ag
 
 **If** your system can handle above cases **and** you are confident your Interfaces can process this automatically you can simply Update your wallet to version 4.1.2 and the wallet should reflect it's transactions accordingly propagating through your software interfaces. 
 
-If your system will not be able to automatically handle confirmed transactions becoming invalid you will need to manually get the data out of your system. You may choose different methods to get the needed data, either you check the wallets outputs when it is rescanning or you compare the transaction history of the old corrupted chain that you exported to an export of transactions after the resync was finished. This will reveal a difference of Transactions that never happened allowing you to act accordingly.
+If your system will not be able to automatically handle confirmed transactions becoming invalid you will need to manually get the data out of your system. You may choose different methods to get the needed data, either you check the wallets output when it is rescanning or you compare the transaction history of the old corrupted chain that you exported to an export of transactions after the resync was finished. This will reveal a difference of Transactions that never happened allowing you to act accordingly.
 You can then link those Transactions that don't exist anymore to the Accounts that received said transactions, subtracting the resulting amounts in a manual or an automated manner. If that's the route to go, continue below:
 
-3.  Update your wallet to version 4.1.2
-4.  Validate the Output of the Wallets Rescan and verify if this is sufficient to handle affairs.
-5.  If not export your TX history (`mwc-wallet txs > mwc-wallet_TX_HistoryCorrected.data`)
+4.  Update your wallet to version 4.1.2
+5.  Validate the Output of the Wallets Rescan and verify if this is sufficient to handle affairs.
+6.  If not export your TX history (`mwc-wallet txs > mwc-wallet_TX_HistoryCorrected.data`)
 
 It may be better suited to your architecture to compare outputs for example. 
 This will get you the needed Data to take actions and to trace missing transactions back to the affected user. 
