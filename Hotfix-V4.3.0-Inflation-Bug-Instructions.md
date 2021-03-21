@@ -43,9 +43,11 @@ If your system will not be able to automatically handle confirmed transactions b
 This will reveal a difference of Transactions that never happened allowing you to act accordingly.
 You can then link those Transactions that don't exist anymore to the Accounts that received said transactions, subtracting the resulting data in a manual or an automated manner. If that's the route to go, continue with 4. and 5 and 6.
 
-4.  Delete `~/.mwc/main/wallet_data/
-5.  Restore the same Wallet from Seedphrase
-6.  export your TX history (`mwc-wallet txs > mwc-wallet_TX_History.data`)
+3.  optimally you want to let your wallet just rescan against the new valid chain without removing it's data first "mwc-wallet scan -d -h 694858 or even a smaller height than 694858"
+4. Delete `~/.mwc/main/wallet_data/` (Important backup it before deleting)
+5.  Restore the same Wallet from Seedphrase, with mwc-wallet init -r command. The seed phrases can be retrieved by mwc-wallet recover before delete the wallet_data folder.
+6. Scan the chain to get the owned coins into the new restored wallet, by command mwc-wallet outputs.
+7.  export your TX history (`mwc-wallet txs > mwc-wallet_TX_History.data`)
 
 This will get you the needed Data to take actions and to trace missing transactions back to the affected user. 
 
