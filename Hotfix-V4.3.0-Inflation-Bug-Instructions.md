@@ -8,7 +8,7 @@ In reference to previous announcement: https://forum.mwc.mw/t/critical-bug-repor
 
 ## Backup Data 
 
-**IMPORTANT for EXCHANGES**: <br>After upgrading, the old chain data will **NOT** be kept. If you wish to view transactions from the old chain, please back up you old chain data, as well as your old binary.
+**IMPORTANT for EXCHANGES**: <br>After upgrading, the chain data State will change and transaction confirmation statuses can change. If you wish to view transactions from the old chains from a pre-patch perspective, please back up your old chain data, as well as your old binary.
 
 Before we start to explain the procedure make sure to export your tx history (`mwc-wallet txs > mwc-wallet_TX_HistoryInflated.data`) and to backup whatever data you need to correlate those transactions with your Users, including the old binary. In case your setup relies on data stored by mwc-wallet or mwc-node to correlate users and deposited/withdrawn amounts, it is important that this data is preserved (`wallet_data` and `chain_data` folders respectively) This ensures that a complete resync from scratch will not affect your ability to analyze this situation after fixing the invalid Chain under any circumstances. 
 
