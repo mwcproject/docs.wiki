@@ -48,4 +48,5 @@ This will get you the needed Data to take actions and to trace missing transacti
 
 ### Ressources: 
 Official Hotfix: https://github.com/mwcproject/mwc-node/releases/tag/4.3.0
+
 Git Patch for Mining Pool Operators and customized Nodes(Please note conflicts, needs some manual interaction): https://cdn.discordapp.com/attachments/554695998585438238/822989244791390218/injection_issue.patch
