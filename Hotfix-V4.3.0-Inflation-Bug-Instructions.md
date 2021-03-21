@@ -23,8 +23,8 @@ One Way to handle this Situation is to keep Trading, Deposits, and Withdrawals o
 In this case, in order to restore trading, deposits and withdrawals you will need to:
 
 1.  Wait for the corrected Chain to gain more total_difficulty than the inflated one.
-2.  Upgrade your Node to Version 4.3.0   
-3.  Start the Node and wait for synchronization to finish
+2.  Start the Node and wait for synchronization to finish
+3.  Upgrade your Node to Version 4.3.0   
 4.  Update your wallet to version 4.1.2
 
 ### Switch chains manually
