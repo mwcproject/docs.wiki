@@ -1,14 +1,27 @@
-# DRAFT VERSION
-## How to handle the Inflation Bug incident. 
+# DRAFT VERSION NOT FINAL YET
+# Inflation Bug Incident Advisory. 
 
 _Please take your time to read this document carefully._
 
-One Way to handle this Situation is to keep Trading, Deposits and Withdrawals on hold until the Valid Chain has more Blocks than the exploited one you currently have stored. After that point the Node should switch to the correct chain beeing Reorganized and your wallets should recognise transactions including inflated coins as invalid. 
+## Backup Data 
 
-It's hard to generalize how Exchange's systems work exactly, but if the chain has reorganized the faulty one rescanning transactions that happened after Block 693,000 should reveal some transactions as invalid/non-existent. Hence it should be determinable how many coins were lost by which accounts. 
+Before I start to explain the procedure make sure to export your tx history (`mwc-wallet txs > mwc-wallet_TX_History.data`) and to backup whatever Data you need to correlate those transactions with your Users. In case your setup relies on data stored by mwc-wallet or mwc-node to correlate users and deposited/withdrew amounts it is important that this data is preserved (`wallet_data` and `chain_data` respectively)! This ensures that a complete resync from scratch will not affect your abillity to analyze this Situation after fixing the invalid Chain under any circumstances. 
 
+Validate the Output is complete and then continue. 
 
-Before I start to explain the procedure to speed up this process, make sure to export your tx history (`mwc-wallet txs > mwc-wallet_TX_History.data`) and to backup whatever Data you need to correlate those transactions with your Users. In case your setup relies on data stored by mwc-wallet or mwc-node to correlate users and deposited/withdrew amounts it is important that this data is preserved (`wallet_data` and `chain_data` respectively)! This ensures that a complete resync from scratch will not affect your abillity to analyze this Situation after fixing the invalid Chain under any circumstances. 
+## Preamble
+There are 2 ways to handle this situation depending on your Setup and preferences, let's elaborate:
+
+### Wait for a Reorg
+One Way to handle this Situation is to keep Trading, Deposits and Withdrawals on hold until the Valid Chain has more Blocks than the exploited one you currently have stored. After that point the Node should switch to the correct chain beeing Reorganized and your wallets should recognise transactions including inflated coins as invalid if reorgs are handled correctly. 
+
+In that case just make sure to update your Node to be on the right chain, and wait for the Reorg.
+
+1.  Upgrade your Node to Version 4.3.0
+2.  Delete `~/.mwc/main/chain_data/`   
+3.  Start the Node and wait for synchronization to finish
+
+### Switch chains manually
 
 In order to restore Trading, deposits and withdrawals earlier than a natural Reorg you will need to:
 1.  Upgrade your Node to Version 4.3.0
