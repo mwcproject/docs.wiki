@@ -25,17 +25,16 @@ In that case just make sure to update your Node to be on the right chain, and wa
 ### Switch chains manually
 
 In order to restore Trading, deposits and withdrawals earlier than a natural Reorg you will need to:
-1.  Upgrade your Node to Version 4.3.0
-2.  Delete `~/.mwc/main/chain_data/`   
-3.  Start the Node and wait for synchronization to finish
+1.  Upgrade your Node to Version 4.3.0   
+2.  Start the Node and wait for synchronization to finish
 
-From here on it depends on your Setup, optimaly you want to let your wallet just rescan against the new valid chain without removing it's data first, but this depends on how your system handles the following edgecases;
+From here on it depends on your Setup, optimally you want to let your wallet just rescan against the new valid chain without removing it's data first, but this depends on how your system handles the following edge cases;
  
-* Some of your System Components may panic if amounts are automatically subtracted if they are allready spent (Make sure values can be below 0 or ensure they won't get negative)
+* Some of your System Components may panic if amounts are automatically subtracted if they are all ready spent (Make sure values can be below 0 or ensure they won't get negative)
 * Some of your System Components may not rescan/retouch a transaction that was confirmed once with enough confirmations that doesn't exist anymore now on the fixed chain if you manually switch it as there is no Reorg detected. (Make sure your system handles transactions even if not on chain anymore without a reorg event)
 * This list may not include every possible edgecase depending on your Setup
 
-If your system can handle above Cases you can simply rescan against the fixed chain and the wallet should reflect it's transactions accordingly propagating through your software interaces. 
+If your system can handle above cases you can simply rescan against the fixed chain and the wallet should reflect it's transactions accordingly propagating through your software interaces. 
 
 If your system will not be able to automatically handle confirmed transactions becoming invalid you will need to manually get the data out of your system by comparing the transaction history of the old corrupted chain that you exported and an export of transactions after the resync was finished. 
 This will reveal a difference of Transactions that never happened allowing you to act accordingly.
