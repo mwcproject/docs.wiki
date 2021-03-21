@@ -47,7 +47,7 @@ From here on it depends on your Setup, the patched wallet will rescan outputs ag
 If your system will not be able to automatically handle confirmed transactions becoming invalid you will need to manually get the data out of your system. You may choose different methods to get the needed data, either you check the wallets outputs when it is rescanning or you compare the transaction history of the old corrupted chain that you exported to an export of transactions after the resync was finished. This will reveal a difference of Transactions that never happened allowing you to act accordingly.
 You can then link those Transactions that don't exist anymore to the Accounts that received said transactions, subtracting the resulting amounts in a manual or an automated manner. If that's the route to go, continue below:
 
-3.  optimally you want to let your wallet just rescan against the new valid chain without removing it's data first "mwc-wallet scan -d -h 694858 or even a smaller height than 694858"
+3.  Update your wallet to version 4.1.2
 4.  Validate your Data and verify if this is sufficient to handle affairs.
 5.  If not export your TX history (`mwc-wallet txs > mwc-wallet_TX_HistoryCorrected.data`)
 
