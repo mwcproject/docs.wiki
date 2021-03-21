@@ -8,9 +8,9 @@ In reference to previous announcement: https://forum.mwc.mw/t/critical-bug-repor
 
 ## Backup Data 
 
-IMPORTANT for EXCHANGES: after upgrading, the old chain data will NOT be kept. To keep the old chain data for your transactions clean up purpose, you will need to backup your old chain data together with old binary.
+IMPORTANT for EXCHANGES: after upgrading, the old chain data will NOT be kept. If you wish to view transactions from the old chain, please back up you old chain data, as well as your old binary.
 
-Before I start to explain the procedure make sure to export your tx history (`mwc-wallet txs > mwc-wallet_TX_History.data`) and to backup whatever data you need to correlate those transactions with your Users including old binary. In case your setup relies on data stored by mwc-wallet or mwc-node to correlate users and deposited/withdrew amounts it is important that this data is preserved (`wallet_data` and `chain_data` respectively) This ensures that a complete resync from scratch will not affect your ability to analyze this Situation after fixing the invalid Chain under any circumstances. 
+Before I start to explain the procedure make sure to export your tx history (`mwc-wallet txs > mwc-wallet_TX_History.data`) and to backup whatever data you need to correlate those transactions with your Users, including the old binary. In case your setup relies on data stored by mwc-wallet or mwc-node to correlate users and deposited/withdrawn amounts, it is important that this data is preserved (`wallet_data` and `chain_data` respectively) This ensures that a complete resync from scratch will not affect your ability to analyze this situation after fixing the invalid Chain under any circumstances. 
 
 Validate the Output is complete and then continue. 
 
@@ -18,20 +18,22 @@ Validate the Output is complete and then continue.
 There are 2 ways to handle this situation depending on your Setup and preferences, let's elaborate:
 
 ### Wait for a Reorg
-One Way to handle this Situation is to keep Trading, Deposits and Withdrawals on hold until the Valid Chain has more Blocks than the exploited one you currently have stored. After that point the Node should switch to the correct chain beeing Reorganized and your wallets should recognise transactions including inflated coins as invalid if reorgs are handled correctly. 
+One Way to handle this Situation is to keep Trading, Deposits, and Withdrawals on hold until the Valid Chain has more Blocks than the exploited one you currently have stored. After that point the Node should switch to the new chain and your wallets should recognize the transactions from the new chain. Once the new chain is recognized, the inflated coins should be invalidated.
 
-In that case just make sure to update your Node to be on the right chain, and wait for the Reorg.
+In this case, in order to restore trading, deposits and withdrawals you will need to:
 
 1.  Upgrade your Node to Version 4.3.0   
 2.  Start the Node and wait for synchronization to finish
 
 ### Switch chains manually
+The other option would be to force the wallets to switch chains.  
 
-In order to restore trading, deposits and withdrawals you will need to:
+In this case, in order to restore trading, deposits and withdrawals you will need to:
+
 1.  Upgrade your Node to Version 4.3.0   
 2.  Start the Node and wait for synchronization to finish
 
-From here on it depends on your Setup, optimally you want to let your wallet just rescan against the new valid chain without removing it's data first, but this depends on how your system handles the following edge cases;
+From here on it depends on your Setup, optimally you want to let your wallet just re-scan against the new valid chain without removing it's data first, but this depends on how your system handles the following edge cases;
  
 * Some of your System Components may panic if amounts are automatically subtracted if they are all ready spent (Make sure values can be below 0 or ensure they won't get negative)
 * Some of your System Components may not rescan/retouch a transaction that was confirmed once with enough confirmations that doesn't exist anymore now on the fixed chain if you manually switch it as there is no Reorg detected. (Make sure your system handles transactions even if not on chain anymore without a reorg event)
