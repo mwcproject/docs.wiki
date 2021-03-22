@@ -17,18 +17,8 @@ Validate the Output is complete and then continue.
 ## Preamble
 There are 2 ways to handle this situation depending on your Setup and preferences, let's elaborate:
 
-### Wait for a Reorg
-One Way to handle this Situation is to keep Trading, Deposits, and Withdrawals on hold until the Valid Chain has more Blocks than the exploited one you currently have stored. After that point the Node should switch to the new chain and your wallets should recognize the transactions from the new chain. Once the new chain is recognized, the inflated coins should be invalidated.
-
-In this case, in order to restore trading, deposits and withdrawals you will need to:
-
-1.  Wait for the corrected Chain to gain more total_difficulty than the inflated one.
-2.  Start the Node and wait for synchronization to finish
-3.  Upgrade your Node to Version 4.3.0   
-4.  Upgrade your wallet to version 4.1.2
-
 ### Switch chains manually
-The other option would be to force the wallets to switch chains.  
+One option would be to force the wallets to switch chains.  
 
 In this case, in order to restore trading, deposits and withdrawals you will need to:
 
@@ -53,6 +43,17 @@ You can then link those Transactions that don't exist anymore to the Accounts th
 
 It may be better suited to your architecture to compare outputs for example. 
 This will get you the needed Data to take actions and to trace missing transactions back to the affected user. 
+
+### Wait for a Reorg
+The other Way to handle this Situation is to keep Trading, Deposits, and Withdrawals on hold until the Valid Chain has more Blocks than the exploited one you currently have stored. This is estimated to happen around Block 707100 but may fluctuate. After that point the Node should switch to the new chain and your wallets should recognize the transactions from the new chain. Once the new chain is recognized, the inflated coins should be invalidated.
+
+In this case, in order to restore trading, deposits and withdrawals you will need to:
+
+1.  Wait for the corrected Chain to gain more total_difficulty than the inflated one.
+2.  Start the Node and wait for synchronization to finish
+3.  Upgrade your Node to Version 4.3.0   
+4.  Upgrade your wallet to version 4.1.2
+
 
 ### Ressources: 
 Official Hotfix: https://github.com/mwcproject/mwc-node/releases/tag/4.3.0
