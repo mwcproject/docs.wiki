@@ -61,3 +61,5 @@ Official Hotfix for Node: https://github.com/mwcproject/mwc-node/releases/tag/4.
 Official Hotfix for wallet: https://github.com/mwcproject/mwc-wallet/releases/tag/4.1.2
 
 Official Hotfix for mwc713: https://github.com/mwcproject/mwc713/releases/tag/4.1.2
+
+Official Hotfix for GUI Wallet: https://github.com/mwcproject/mwc-qt-wallet/releases/tag/1.2.2
