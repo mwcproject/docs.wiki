@@ -1,4 +1,3 @@
-# DRAFT VERSION NOT FINAL YET
 # Inflation Bug Incident Advisory. 
 
 _Please take your time to read this document carefully._
