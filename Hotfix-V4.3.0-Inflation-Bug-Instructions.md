@@ -56,6 +56,8 @@ In this case, in order to restore trading, deposits and withdrawals you will nee
 
 
 ### Ressources: 
-Official Hotfix: https://github.com/mwcproject/mwc-node/releases/tag/4.3.0
+Official Hotfix for Node: https://github.com/mwcproject/mwc-node/releases/tag/4.3.0
 
+Official Hotfix for wallet: https://github.com/mwcproject/mwc-wallet/releases/tag/4.1.2
 
+Official Hotfix for mwc713: https://github.com/mwcproject/mwc713/releases/tag/4.1.2
