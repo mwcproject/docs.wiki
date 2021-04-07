@@ -75,7 +75,39 @@ Once both parties have agreed upon exchange Rates and locktimes you can create a
 > **There are some Limitations on what type of addresses can be used for Swaps**, please make sure you use a supported address type from the list below:
 
 <details open>
-  <summary>Supported Address Types for Version 1.2.1 and above</summary>
+  <summary>Supported Address Types for Version 1.2.3 and above</summary>
+
+_**BCH:**_
+  - Legacy public key Address, leading symbol is ‘1’ (Multisig not supported!) ([Guide to create Legacy address for Trezor](https://wiki.trezor.io/Bitcoin_Cash_(BCH)))
+  - Legacy multisig Address, leading symbol is ‘3’ (Multisig supported)
+  - public key bitcoin back Address, started with “bitcoincash:”
+
+_**BTC:**_   (https://en.bitcoin.it/wiki/List_of_address_prefixes)
+   - Legacy Address (P2PKH address), Leading symbol is ‘1’ (Multisig not supported!) ([Guide to create Legacy Address for Trezor](https://blog.trezor.io/bitcoin-addresses-and-how-to-use-them-35e7312098ff))
+   - Segwit Address (bech32 address), Leading symbol is ‘bc1’ (Multisig supported)
+   - Legacy multisig Address (P2SH address), symbol is Leading ‘3’ (Multisig supported)
+   - Testnet pubkey hash, leading symbol is ‘m’ or ‘n’
+
+_**LTC:**_   
+   - Legacy Address (P2PKH address), Leading symbol is ‘L’ (Multisig not supported!) 
+   - Legacy multisig Address (P2SH address), symbol is Leading ‘M’ (Multisig supported)
+   - Testnet pubkey hash Address (P2PKH address), leading symbol is ‘m’ or ‘n’
+   - Testnet multisig Address (P2SH address), leading symbol is ‘Q’
+
+_**ZCash:**_   
+   - Transparent Addresses, Leading symbol is ‘t’ (Multisig not tested!) 
+
+_**Doge:**_   
+   - Legacy Address, Leading symbol is ‘D’ (Multisig not tested!)
+
+_**Dash:**_   
+   - Legacy Address, Leading symbol is ‘X’
+   - Legacy Multisig Address, Leading symbol is ‘X’
+
+</details>
+
+<details>
+  <summary>DEPRECATED: Supported Address Types for Version 1.2.1 and above</summary>
 
 _**BCH:**_
   - Legacy public key Address, leading symbol is ‘1’ (Multisig not supported!) ([Guide to create Legacy address for Trezor](https://wiki.trezor.io/Bitcoin_Cash_(BCH)))
@@ -92,7 +124,7 @@ _**BTC:**_   (https://en.bitcoin.it/wiki/List_of_address_prefixes)
 
 
 <details>
-  <summary>Supported Address types for Versions older than 1.2.1</summary>
+  <summary>DEPRECATED: Supported Address types for Versions older than 1.2.1</summary>
   
 _**BCH:**_
   - Legacy public key Address, leading symbol is ‘1’ (Multisig not supported!) ([Guide to create Legacy address for Trezor](https://wiki.trezor.io/Bitcoin_Cash_(BCH)))
