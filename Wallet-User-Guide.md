@@ -627,7 +627,7 @@ Pays a file-based invoice transaction received from an initiator. Note that many
 
 ## finalize
 
-Used to complete a file-based transaction that has already been completed by the transaction recipient. For example:
+Used to complete a file-, or Slate-based transaction that has already been completed by the transaction recipient. For example:
 
 ```sh
 mwc-wallet finalize -f "tx_3.tx.resp"
