@@ -312,13 +312,13 @@ mwc-wallet send -d "transaction.tx" -m file 60.00
 
 This file then needs to be sent to the recipient, who can then import the transaction into their wallet using:
 ```sh
-mwc-wallet receive -c transaction.tx
+mwc-wallet receive -f transaction.tx
 ```
 
 This will create a `transaction.tx.response` file, which the recipient must send back to the sender to finalize:
 
 ```sh
-mwc-wallet finalize -c transaction.tx.response`
+mwc-wallet finalize -f transaction.tx.response`
 ```
 
 ### Self Sending
@@ -630,13 +630,13 @@ Pays a file-based invoice transaction received from an initiator. Note that many
 Used to complete a file-based transaction that has already been completed by the transaction recipient. For example:
 
 ```sh
-mwc-wallet finalize -c "tx_3.tx.resp"
+mwc-wallet finalize -f "tx_3.tx.resp"
 ```
 
 This will attempt to finalize the transaction and post it to the chain. If you don't wish the completed transaction to be posted to the chain, specify an output file with the `-d`, `--dest` option:
 
 ```sh
-mwc-wallet finalize -d "tx_3_finalized.tx" -c "tx_3.tx.resp"
+mwc-wallet finalize -d "tx_3_finalized.tx" -f "tx_3.tx.resp"
 ```
 
 This finalized transaction can then be posted to the chain via the [`post`](#post) command.
