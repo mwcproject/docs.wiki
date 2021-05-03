@@ -41,6 +41,10 @@ For BCH the fee doesn't need to be adjusted, normally each block includes all tr
 3) You are using Atomic Swaps to trade if you use the marketplace, make sure you understand the implications of this trading method.  
 
 4) Required MWC for the Offer you post on the Marketplace will get locked on your wallet level, to unlock them again cancel the Offer. <br>[See here for more information about locked outputs](https://github.com/mwcproject/docs/wiki/Managing-Outputs-and-locking-them-to-prevent-spending)
+
+5) In order to post an Offer you need to pay an "Integrity fee", this is required to make sure the marketplace isn't polluted by malicious offers. 
+This fee is paid daily, and you can choose the percentage of fees you are willing to pay to keep an offer posted. It may endorse Market takers to accept your Offer if the fee is higher. 
+
 ------
 
  ### Create a Marketplace offer
