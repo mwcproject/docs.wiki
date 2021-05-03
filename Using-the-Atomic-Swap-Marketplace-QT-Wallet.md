@@ -130,7 +130,7 @@ A: Fee's are renewed daily to keep your offer "alive", see above.
 _Q: How does this work?_ <br>
 A: Its mostly a wrapper around Atomic Swaps, feel free to check the [Atomic Swaps Documentation for further conext](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet).
 
-_Q: My offer was Accepted but isn't getting completed._ 
+_Q: My offer was Accepted but isn't getting completed._ <br>
 A: There's not much you can do about that. If someone accepts an offer and doesn't follow through in a timely manner you will need to repost your offer once your funds got refunded.
 
 _Q: Why can't I spend my funds while I have an offer on the Marketplace?_ <br>
