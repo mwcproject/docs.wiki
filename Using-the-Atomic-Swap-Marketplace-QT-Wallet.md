@@ -92,6 +92,10 @@ If there are some errors during the swap trade, the “Marketpalce” icon will 
 _Q: Does my wallet need to stay online?_  <br>
 A: Yes.
 
+_Q: What happens if I close my wallet while an offer is active?_  <br>
+A: The wallet will detect this and ask you if you want to "continue" those offers!
+<img src="https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_oldoffers.png" width="60%" height="60%">
+
 _Q: Will I need to pay something to keep Offers broadcasted?_ <br>
 A: Yes. The configured fees are paid daily, unless you cancel your offer it will renew itself after 24 hours. (1440 blocks) 
 
