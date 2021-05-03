@@ -40,8 +40,7 @@ For BCH the fee doesn't need to be adjusted, normally each block includes all tr
 
 3) You are using Atomic Swaps to trade if you use the marketplace, make sure you understand the implications of this trading method.  
 
-4) Required MWC for the Offer you post on the Marketplace will get locked on your wallet level, to unlock them again cancel the Offer. 
-
+4) Required MWC for the Offer you post on the Marketplace will get locked on your wallet level, to unlock them again cancel the Offer. <br>[See here for more information about locked outputs](https://github.com/mwcproject/docs/wiki/Managing-Outputs-and-locking-them-to-prevent-spending)
 ------
 
  ### Create a Marketplace offer
@@ -63,7 +62,7 @@ The default fee value is usually reasonable for the current time.
 > Transaction fees can be adjusted at any moment. If your transaction is stuck at the memory pool, you can increase the fee to decrease the time needed for confirmations.
 
 
-At this point you will need to wait for your offer to propagate through Nodes and for a Buyer/seller to accept the Trade Offer. Once accepted whoever created the offer will lock his Funds first and wait for the Buyer/seller to post the collateral. Leave the wallet online and it will complete the Swap for you. 
+At this point you will need to wait for your offer to propagate through Nodes and for a Buyer/seller to accept the Trade Offer. Once accepted whoever created the offer will lock his Funds first and wait for the Buyer/seller to post the collateral. Leave the wallet online and it will complete the Swap for you. Take note that required MWC for the Offer will get locked on your wallet level. [See here for more information about locked outputs](https://github.com/mwcproject/docs/wiki/Managing-Outputs-and-locking-them-to-prevent-spending)
 
 ------
 
