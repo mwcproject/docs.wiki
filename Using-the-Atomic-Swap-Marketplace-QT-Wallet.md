@@ -23,7 +23,7 @@ Due to the nature of Swaps using Multisigs there are technically 2 transactions 
 The second transaction redeems the locked funds once both parties know required secrets (or in simpler words, the trade was succesfull). 
 This second redeem transaction however is required to be mined "in a timely manner" which is set in the Trade Offer initially.
 
-The marketplace allows you to post Swap offers to everyone, or to accept offers of others. Please make sure to choose high enough confirmation times (Blocks) to ensure trades are not vulnerable to small Reorgs!
+The marketplace allows you to post Swap offers to everyone, or to accept offers of others. Please make sure to choose high enough confirmation times (Blocks) to ensure trades are not vulnerable to small Reorgs! 
 
 **_What to take away from this paragragh?_**
 
@@ -39,6 +39,8 @@ For BCH the fee doesn't need to be adjusted, normally each block includes all tr
 2) Your Wallet needs to be online for certain steps during the Swap process. The same applies to Marketplace offers, your wallet needs to stay online for others to accept-, and execute on the offer.
 
 3) You are using Atomic Swaps to trade if you use the marketplace, make sure you understand the implications of this trading method.  
+
+4) Required MWC for the Offer you post on the Marketplace will get locked on your wallet level, to unlock them again cancel the Offer. 
 
 ------
 
@@ -94,6 +96,9 @@ A: Yes.
 _Q: Will I need to pay something to keep Offers broadcasted?_ <br>
 A: Yes. The configured fees are paid daily, unless you cancel your offer it will renew itself after 24 hours. (1440 blocks) 
 
+_Q: Will I need to pay something to acceppt Offers?_ <br>
+A: No! (Only the fee's required for the Swap TX's)
+
 _Q: What is renewing itself? What does that mean?_ <br>
 A: Fee's are renewed daily to keep your offer "alive", see above. 
 
@@ -101,4 +106,8 @@ _Q: How does this work?_ <br>
 A: Its mostly a wrapper around Atomic Swaps, feel free to check the [Atomic Swaps Documentation for further conext](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet).
 
 _Q: My offer was Accepted but isn't getting completed._ 
-A: There's not much you can do about that. If someone accepts an offer and doesn't follow through
+A: There's not much you can do about that. If someone accepts an offer and doesn't follow through you will need to repost your offer once your funds got refunded.
+
+_Q: Why can't I spend my funds while I have an offer on the Marketplace?_ <br>
+A: The required MWC for the Swap are locked on the walletside, once you cancel the offerthe funds are availlable again.
+[See here for more information about locked outputs](https://github.com/mwcproject/docs/wiki/Managing-Outputs-and-locking-them-to-prevent-spending)
