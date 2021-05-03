@@ -69,9 +69,19 @@ Once The Buyer has locked their collateral, both parties will need to wait for t
 ------
 
  ### Accept a Marketplace offer
-_**WORK IN PROGRESS**_
 
-If you see an offer that you like you can accept it and follow onscreen instructions. 
+To accept a marketplace offer you like, you can just click "acceppt" and follow the on-screen Instructions:
+
+1.1) Select "Details" on the offer you like
+<br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_accepptoffer.png)
+1.2) Select "Accept" if you want to acceppt this offer 
+<br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_accepptoffer_2.png)
+1.3) Wait for the Hostwallet of the Offer to send you the Swap Offer Details. 
+<br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_accepptoffer_3.png)
+1.4) Now the Wallet will display the Swap offer details in a Pop-up, click on "Review and acceppt" to get to the familiar Swap offer process. 
+> Note you could still decline the offer if the details don't match up.  
+1.5) If the details are correct, enter a Refund address for your secondary currency and click "acceppt". 
+1.6) Now the "tradeplan" is showing and is a normal Swap transaction, see [the Swap docs for detailed information. Otherwise follow the onscreen Instructions. ](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet)
 
 ------
 
@@ -94,3 +104,5 @@ A: Fee's are renewed daily to keep your offer "alive", see above.
 Q: How does this work? <br>
 A: Its mostly a wrapper around Atomic Swaps, feel free to check the [Atomic Swaps Documentation for further conext](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet).
 
+Q: My offer was Accepted but isn't getting completed. 
+A: There's not much you can do about that. If someone accepts an offer and doesn't follow through
