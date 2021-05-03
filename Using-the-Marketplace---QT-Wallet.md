@@ -81,12 +81,12 @@ If there are some errors during the swap trade, the “Marketpalce” icon will 
 
  ### FAQ
 
-Q: Will I need to pay something to keep Offers broadcasted? 
+Q: Will I need to pay something to keep Offers broadcasted? <br>
 A: Yes. The configured fees are paid daily, unless you cancel your offer it will renew itself after 24 hours. (1440 blocks) 
 
-Q: What is renewing itself? What does that mean? 
+Q: What is renewing itself? What does that mean? <br>
 A: Fee's are renewed daily to keep your offer "alive", see above. 
 
-Q: How does this work? 
+Q: How does this work? <br>
 A: Its mostly a wrapper around Atomic Swaps, feel free to check the [Atomic Swaps Documentation for further conext](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet).
 
