@@ -71,7 +71,7 @@ If you have another party that wants to trade with you, you just need their mwcm
 Both, mwcmqs- and TOR- addresses are shown on the “Receive” page.<br><br>
 Once both parties have agreed upon exchange Rates and locktimes you can create an offer as follows: 
 
- 1.1) Select the Secondary Currency you want to Swap your MWC for, we Support BTC and BCH as of V 1.2.1<br> 
+ 1.1) Select the Secondary Currency you want to Swap your MWC for<br> 
 > **There are some Limitations on what type of addresses can be used for Swaps**, please make sure you use a supported address type from the list below:
 
 <details open>
