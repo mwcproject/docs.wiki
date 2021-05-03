@@ -45,16 +45,16 @@ For BCH the fee doesn't need to be adjusted, normally each block includes all tr
  ### Create a Marketplace offer
   
  1.1) Select the marketplace Tab, select "my Offers" and make sure to choose a backup directory (this is only required once)
- <br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_createoffer.png)
+ <br> <br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_createoffer.png)
 
- 1.2) Select the Secondary Currency you want to Swap your MWC for and how many MWC to buy or sell<br> 
+  <br>1.2) Select the Secondary Currency you want to Swap your MWC for and how many MWC to buy or sell<br> 
 > **There are some Limitations on what type of addresses&Secondary Currencies can be used for Swaps**, please make sure you use a supported address type from [This List](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet#create-a-trade-offer)!
 
  <br>1.3) Enter your Secondary Currency Address to receive funds from the Swap. (or a refund from the offer if it fails)
  <br>1.4) Set a TX Fee to make sure the Transaction is included in a Block by Miners before the BTC Redeem time window is over.
 The default fee value is usually reasonable for the current time.
  <br>1.5) Make sure the Locktimes are long enough for your preference and Click "continue" 
-<br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_createoffer_2.png)
+ <br><br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_createoffer_2.png)
 
 <br>1.6) When you are sure everything is correct Click "Submit" 
 
@@ -69,16 +69,16 @@ At this point you will need to wait for your offer to propagate through Nodes an
 
 To accept a marketplace offer you like, you can just click "acceppt" and follow the on-screen Instructions:
 
-1.1) Select "Details" on the offer you like
-<br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_accepptoffer.png)
-1.2) Select "Accept" if you want to acceppt this offer 
-<br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_accepptoffer_2.png)
-1.3) Wait for the Hostwallet of the Offer to send you the Swap Offer Details. 
-<br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_accepptoffer_3.png)
-1.4) Now the Wallet will display the Swap offer details in a Pop-up, click on "Review and acceppt" to get to the familiar Swap offer process. 
+ 1.1) Select "Details" on the offer you like
+ <br><br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_accepptoffer.png)
+ <br>1.2) Select "Accept" if you want to acceppt this offer 
+ <br><br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_accepptoffer_2.png)
+ <br>1.3) Wait for the Hostwallet of the Offer to send you the Swap Offer Details. 
+ <br><br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_accepptoffer_3.png)
+ <br>1.4) Now the Wallet will display the Swap offer details in a Pop-up, click on "Review and acceppt" to get to the familiar Swap offer process. 
 > Note you could still decline the offer if the details don't match up.  
-1.5) If the details are correct, enter a Refund address for your secondary currency and click "acceppt". 
-1.6) Now the "tradeplan" is showing and is a normal Swap transaction, see [the Swap docs for detailed information. Otherwise follow the onscreen Instructions. ](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet)
+ <br>1.5) If the details are correct, enter a Refund address for your secondary currency and click "acceppt". 
+ <br>1.6) Now the "tradeplan" is showing and is a normal Swap transaction, see [the Swap docs for detailed information. Otherwise follow the onscreen Instructions. ](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet)
 
 ------
 
