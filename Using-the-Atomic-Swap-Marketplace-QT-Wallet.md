@@ -99,7 +99,7 @@ Integrity fees are required to ensure posted offers are of honest participants. 
 You can change the amount of fees you are willing to pay which may indicate that this offer is "more serious" than offers with lower fees. 
 
 In order to change the Fee Amount you can select the "Fees"-section of the marketplace and select a fee-level. 
-<img src="https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_fees.png" width="80%" height="80%">
+<img src="https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_fees.png" width="100%" height="100%">
 
 You can also see how long your already paid integrity fee is valid if you paid one already. This fee is automatically paid if you post an offer. 
 Please note it always reserves 1 MWC for Fees after you first participated in the marketplace to ensure there are funds to renew posted offers after 24 hours. 
