@@ -83,6 +83,7 @@ To accept a marketplace offer you like, you can just click "accept" and follow t
  <br><br><img src="https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_accepptoffer_3.png" width="60%" height="60%">
  <br>1.4) Now the Wallet will display the Swap offer details in a Pop-up, click on "Review and accept" to get to the familiar Swap offer process. 
 > Note you could still decline the offer if the details don't match up.  
+
  <br>1.5) If the details are correct, enter a Refund address for your secondary currency and click "accept". 
  <br>1.6) Now the "tradeplan" is showing and is a normal Swap transaction, see [the Swap docs for detailed information. Otherwise follow the onscreen Instructions. ](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet)
 
