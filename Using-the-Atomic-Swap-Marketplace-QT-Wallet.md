@@ -72,9 +72,9 @@ To accept a marketplace offer you like, you can just click "acceppt" and follow 
  1.1) Select "Details" on the offer you like
  <br><br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_accepptoffer.png)
  <br>1.2) Select "Accept" if you want to acceppt this offer 
- <br><br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_accepptoffer_2.png)
+ <br><br><img src="https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_accepptoffer_2.png" width="60%" height="60%">
  <br>1.3) Wait for the Hostwallet of the Offer to send you the Swap Offer Details. 
- <br><br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_accepptoffer_3.png)
+ <br><br><img src="https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_accepptoffer_3.png" width="60%" height="60%">
  <br>1.4) Now the Wallet will display the Swap offer details in a Pop-up, click on "Review and acceppt" to get to the familiar Swap offer process. 
 > Note you could still decline the offer if the details don't match up.  
  <br>1.5) If the details are correct, enter a Refund address for your secondary currency and click "acceppt". 
