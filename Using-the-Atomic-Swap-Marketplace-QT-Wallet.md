@@ -17,7 +17,7 @@ Before you start, make sure your Software is up to date and to _carefully_ read 
  ### Important to know
  
 Atomic Swaps are a special way to make sure a crosschain peer to peer trade either completes on both sides, or not at all. 
-This enables trustless trades between 2 parties without an exchange, but for this to work there are 2 important requirements, 1 relates to "acting in a timely manner" and a second one relates to not setting fee values high enough. 
+This enables trustless trades between 2 parties without an exchange, but for this to work there are 2 important requirements, 1 relates to "acting in a timely manner" and a second one relates to not setting mining fees values high enough. 
 
 Due to the nature of Swaps using Multisigs there are technically 2 transactions connected to a trade, the first one "locks" the assets into the multisig. 
 The second transaction redeems the locked funds once both parties know required secrets (or in simpler words, the trade was succesfull). 
@@ -27,7 +27,7 @@ The marketplace allows you to post Swap offers to everyone, or to accept offers 
 
 **_What to take away from this paragragh?_**
 
-For a Swap Offer you'll pay a reoccuring maintenace fee to keep the offer posted and you need to define "Number of Confirmations", let's explain those terms and important caviats here.  <br>
+For a Swap Offer you'll pay a reoccuring integrity fee to keep the offer posted and you need to define "Number of Confirmations", let's explain those terms and important caviats here.  <br>
 
 1) Make sure needed Block confirmation fit your security needs.
 
