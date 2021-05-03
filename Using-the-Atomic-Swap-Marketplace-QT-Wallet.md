@@ -85,7 +85,7 @@ To accept a marketplace offer you like, you can just click "accept" and follow t
 > Note you could still decline the offer if the details don't match up.  
 
  <br>1.5) If the details are correct, enter a Refund address for your secondary currency and click "accept". 
- <br>1.6) Now the "tradeplan" is showing and is a normal Swap transaction, see [the Swap docs for detailed information. Otherwise follow the onscreen Instructions. ](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet)
+ <br>1.6) Now the "tradeplan" is showing and is a normal Swap transaction, see [the Swap docs for detailed information.](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet) Otherwise follow the onscreen Instructions. 
 
 ------
 
