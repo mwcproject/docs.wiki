@@ -88,17 +88,17 @@ If there are some errors during the swap trade, the “Marketpalce” icon will 
 ------
 
  ### FAQ
-Q: Does my wallet need to stay online?  <br>
+_Q: Does my wallet need to stay online?_  <br>
 A: Yes.
 
-Q: Will I need to pay something to keep Offers broadcasted? <br>
+_Q: Will I need to pay something to keep Offers broadcasted?_ <br>
 A: Yes. The configured fees are paid daily, unless you cancel your offer it will renew itself after 24 hours. (1440 blocks) 
 
-Q: What is renewing itself? What does that mean? <br>
+_Q: What is renewing itself? What does that mean?_ <br>
 A: Fee's are renewed daily to keep your offer "alive", see above. 
 
-Q: How does this work? <br>
+_Q: How does this work?_ <br>
 A: Its mostly a wrapper around Atomic Swaps, feel free to check the [Atomic Swaps Documentation for further conext](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet).
 
-Q: My offer was Accepted but isn't getting completed. 
+_Q: My offer was Accepted but isn't getting completed._ 
 A: There's not much you can do about that. If someone accepts an offer and doesn't follow through
