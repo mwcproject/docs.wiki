@@ -3,7 +3,7 @@
   * [Important to know](#important-to-know)
   * [Create a Trade (Offer)](#create-a-marketplace-offer)
   * [Accept a Trade (Offer)](#accept-a-marketplace-offer)	
-  * [Monitoring and troubleshooting](#monitoring-and-troubleshooting
+  * [Monitoring and troubleshooting](#monitoring-and-troubleshooting)
   * [FAQ](#faq)
 
  ### Requirements
