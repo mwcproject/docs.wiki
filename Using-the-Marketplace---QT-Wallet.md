@@ -38,7 +38,7 @@ For BCH the fee doesn't need to be adjusted, normally each block includes all tr
  
 2) Your Wallet needs to be online for certain steps during the Swap process. The same applies to Marketplace offers, your wallet needs to stay online for others to accept-, and execute on the offer.
 
-3)You are using Atomic Swaps to trade if you use the marketplace, make sure you understand the implications of this trading method.  
+3) You are using Atomic Swaps to trade if you use the marketplace, make sure you understand the implications of this trading method.  
 
 ------
 
