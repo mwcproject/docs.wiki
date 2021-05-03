@@ -68,17 +68,17 @@ At this point you will need to wait for your offer to propagate through Nodes an
 
  ### Accept a Marketplace offer
 
-To accept a marketplace offer you like, you can just click "acceppt" and follow the on-screen Instructions:
+To accept a marketplace offer you like, you can just click "accept" and follow the on-screen Instructions:
 
  1.1) Select "Details" on the offer you like
  <br><br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_accepptoffer.png)
- <br>1.2) Select "Accept" if you want to acceppt this offer 
+ <br>1.2) Select "Accept" if you want to accept this offer 
  <br><br><img src="https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_accepptoffer_2.png" width="60%" height="60%">
  <br>1.3) Wait for the Hostwallet of the Offer to send you the Swap Offer Details. 
  <br><br><img src="https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_accepptoffer_3.png" width="60%" height="60%">
- <br>1.4) Now the Wallet will display the Swap offer details in a Pop-up, click on "Review and acceppt" to get to the familiar Swap offer process. 
+ <br>1.4) Now the Wallet will display the Swap offer details in a Pop-up, click on "Review and accept" to get to the familiar Swap offer process. 
 > Note you could still decline the offer if the details don't match up.  
- <br>1.5) If the details are correct, enter a Refund address for your secondary currency and click "acceppt". 
+ <br>1.5) If the details are correct, enter a Refund address for your secondary currency and click "accept". 
  <br>1.6) Now the "tradeplan" is showing and is a normal Swap transaction, see [the Swap docs for detailed information. Otherwise follow the onscreen Instructions. ](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet)
 
 ------
@@ -99,7 +99,7 @@ A: The wallet will detect this and ask you if you want to "continue" those offer
 _Q: Will I need to pay something to keep Offers broadcasted?_ <br>
 A: Yes. The configured fees are paid daily, unless you cancel your offer it will renew itself after 24 hours. (1440 blocks) 
 
-_Q: Will I need to pay something to acceppt Offers?_ <br>
+_Q: Will I need to pay something to accept Offers?_ <br>
 A: No! (Only the fee's required for the Swap TX's)
 
 _Q: What is renewing itself? What does that mean?_ <br>
