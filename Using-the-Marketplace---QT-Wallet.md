@@ -82,6 +82,8 @@ If there are some errors during the swap trade, the “Marketpalce” icon will 
 ------
 
  ### FAQ
+Q: Does my wallet need to stay online?  <br>
+A: Yes.
 
 Q: Will I need to pay something to keep Offers broadcasted? <br>
 A: Yes. The configured fees are paid daily, unless you cancel your offer it will renew itself after 24 hours. (1440 blocks) 
