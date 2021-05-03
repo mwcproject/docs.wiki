@@ -118,11 +118,11 @@ _Q: What happens if I close my wallet while an offer is active?_  <br>
 A: The wallet will detect this and ask you if you want to "continue" those offers!
 <img src="https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_oldoffers.png" width="60%" height="60%">
 
-_Q: Will I need to pay something to keep Offers broadcasted?_ <br>
+_Q: Will I need to pay an Integrity fee to keep Offers broadcasted?_ <br>
 A: Yes. The configured fees are paid daily, unless you cancel your offer it will renew itself after 24 hours. (1440 blocks) 
 
-_Q: Will I need to pay something to accept Offers?_ <br>
-A: No! (Only the fee's required for the Swap TX's)
+_Q: Will I need to pay an Integrity fee to accept Offers?_ <br>
+A: No! You will pay the fee's required for the Swap TX's however. (deducted from the total received, this fee is technically required to do a swap)
 
 _Q: What is renewing itself? What does that mean?_ <br>
 A: Fee's are renewed daily to keep your offer "alive", see above. 
@@ -131,7 +131,7 @@ _Q: How does this work?_ <br>
 A: Its mostly a wrapper around Atomic Swaps, feel free to check the [Atomic Swaps Documentation for further conext](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet).
 
 _Q: My offer was Accepted but isn't getting completed._ 
-A: There's not much you can do about that. If someone accepts an offer and doesn't follow through you will need to repost your offer once your funds got refunded.
+A: There's not much you can do about that. If someone accepts an offer and doesn't follow through in a timely manner you will need to repost your offer once your funds got refunded.
 
 _Q: Why can't I spend my funds while I have an offer on the Marketplace?_ <br>
 A: The required MWC for the Swap are locked on the walletside, once you cancel the offerthe funds are availlable again.
