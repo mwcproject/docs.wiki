@@ -4,6 +4,7 @@
   * [Create a Trade (Offer)](#create-a-marketplace-offer)
   * [Accept a Trade (Offer)](#accept-a-marketplace-offer)	
   * [Monitoring and troubleshooting](#monitoring-and-troubleshooting)
+  * [Integrity Fees](#integrity-fees)	
   * [FAQ](#faq)
 
  ### Requirements
@@ -89,6 +90,21 @@ To accept a marketplace offer you like, you can just click "accept" and follow t
 
  ### Monitoring and troubleshooting
 If there are some errors during the swap trade, the “Marketpalce” icon will start blinking. Please check the status of the Swap for error messages. You might just have a connection problem, please restore your connection if possible.
+
+------
+
+ ### Integrity Fees
+
+Integrity fees are required to ensure posted offers are of honest participants. The fees are always determined based on the MWC amount of the Trade offer.
+You can change the amount of fees you are willing to pay which may indicate that this offer is "more serious" than offers with lower fees. 
+
+In order to change the Fee Amount you can select the "Fees"-section of the marketplace and select a fee-level. 
+<img src="https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_fees.png" width="80%" height="80%">
+
+You can also see how long your already paid integrity fee is valid if you paid one already. This fee is automatically paid if you post an offer. 
+Please note it always reserves 1 MWC for Fees after you first participated in the marketplace to ensure there are funds to renew posted offers after 24 hours. 
+
+Those fees are paid to miners as an incentive to secure the network and to divert a potential attackers funds to miners, creating a "positive feedback loop" strengthening the network if someone would try to spam the marketplace with offers. 
 
 ------
 
