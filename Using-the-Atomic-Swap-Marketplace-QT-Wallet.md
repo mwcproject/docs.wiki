@@ -114,3 +114,6 @@ A: There's not much you can do about that. If someone accepts an offer and doesn
 _Q: Why can't I spend my funds while I have an offer on the Marketplace?_ <br>
 A: The required MWC for the Swap are locked on the walletside, once you cancel the offerthe funds are availlable again.
 [See here for more information about locked outputs](https://github.com/mwcproject/docs/wiki/Managing-Outputs-and-locking-them-to-prevent-spending)
+
+_Q: Why are more funds locked than I need for the Offer I posted?_ <br>
+A: You can only lock "an Output". You may have an Output that contains alot of MWC. To break this down into "smaller volumes per Output" do a selfspend with an amount slightly above what you want to post an Offer for.
