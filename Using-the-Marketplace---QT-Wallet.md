@@ -1,0 +1,92 @@
+## Contents : 
+  * [Requirements](#Requirements)
+  * [Important to know](#important-to-know)
+  * [Create a Trade (Offer)](#create-a-trade-offer)
+  * [Accept a Trade (Offer)](#accept-a-trade-offer)	
+  * [FAQ](#faq)
+
+ ### Requirements
+To follow this tutorial, you will need the following:
+
+Up-to-date MWC QT-Wallet Software: https://github.com/mwcproject/mwc-qt-wallet/releases <br>
+Before you start, make sure your Software is up to date and to _carefully_ read through needed instructions. 
+
+ ------
+
+ ### Important to know
+ 
+Atomic Swaps are a special way to make sure a crosschain peer to peer trade either completes on both sides, or not at all. 
+This enables trustless trades between 2 parties without an exchange, but for this to work there are 2 important requirements, 1 relates to "acting in a timely manner" and a second one relates to not setting fee values high enough. 
+
+Due to the nature of Swaps using Multisigs there are technically 2 transactions connected to a trade, the first one "locks" the assets into the multisig. 
+The second transaction redeems the locked funds once both parties know required secrets (or in simpler words, the trade was succesfull). 
+This second redeem transaction however is required to be mined "in a timely manner" which is set in the Trade Offer initially.
+
+The marketplace allows you to post Swap offers to everyone, or to accept offers of others. Please make sure to choose high enough confirmation times (Blocks) to ensure trades are not vulnerable to small Reorgs!
+
+**_What to take away from this paragragh?_**
+
+For a Swap Offer you'll pay a reoccuring maintenace fee to keep the offer posted and you need to define "Number of Confirmations", let's explain those terms and important caviats here.  <br>
+
+1) Make sure needed Block confirmation fit your security needs.
+
+`Number of confirmations` need to be large enough so the cost of attack will be higher than your swap amount. The QT wallet calculates what should be a reasonable default value for you; however, you may adjust them as you see fit.
+
+Furhtermore the wallet requests the BTC transaction fee to be included in 2 Blocks from now using www.bitgo.com API's. BTC fees are fluctuating over time, therefore the optimal fee value might be slightly different when the BTC redeem/refund transcation happens. During the trade you can adjust the transaction fee. If you see that your transaction is stuck at the transaction pool, please increase the fee and it will be reposted to the blockchain.
+For BCH the fee doesn't need to be adjusted, normally each block includes all transactions from the memory pool.
+ 
+2) Your Wallet needs to be online for certain steps during the Swap process. The same applies to Marketplace offers, your wallet needs to stay online for others to accept-, and execute on the offer.
+
+3)You are using Atomic Swaps to trade if you use the marketplace, make sure you understand the implications of this trading method.  
+
+------
+
+ ### Create a Marketplace offer
+  
+ 1.1) Select the marketplace Tab, select "my Offers" and make sure to choose a backup directory (this is only required once)
+![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_createoffer.png)
+
+ 1.2) Select the Secondary Currency you want to Swap your MWC for and how many MWC to buy or sell<br> 
+> **There are some Limitations on what type of addresses&Secondary Currencies can be used for Swaps**, please make sure you use a supported address type from [This List](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet#create-a-trade-offer) :
+
+ <br>1.3) Enter your Secondary Currency Address to receive funds from the Swap. (or a refund from the offer if it fails)
+ <br>1.4) Set a TX Fee to make sure the Transaction is included in a Block by Miners before the BTC Redeem time window is over.
+The default fee value is usually reasonable for the current time.
+ <br>1.5) Make sure the Locktimes are long enough for your preference and Click "continue" 
+<br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_createoffer_2.png)
+
+<br>1.6) When you are sure everything is correct Click "Submit" 
+
+> Transaction fees can be adjusted at any moment. If your transaction is stuck at the memory pool, you can increase the fee to decrease the time needed for confirmations.
+
+
+At this point you will need to wait for your offer to propagate through Nodes and for a Buyer/seller to accept the Trade Offer. Once accepted whoever created the offer will lock his Funds first and wait for the Buyer/seller to post the collateral.
+
+Once The Buyer has locked their collateral, both parties will need to wait for the specified number of confirmations, after which the wallet will complete the Swap, and redeem the Funds accordingly. <br>Congratulations, you swapped your MWC succesfully =) 
+
+
+------
+
+ ### Accept a Trade offer
+
+If you see an offer that you like you can accept it and follow onscreen instructions. 
+
+------
+
+ ### Monitoring and troubleshooting
+If there are some errors during the swap trade, the “Marketpalce” icon will start blinking. Please check the status of the Swap for error messages. You might just have a connection problem, please restore your connection if possible.
+
+
+------
+
+ ### FAQ
+
+Q: Will I need to pay something to keep Offers broadcasted? 
+A: Yes. The configured fees are paid daily, unless you cancel your offer it will renew itself after 24 hours. (1440 blocks) 
+
+Q: What is renewing itself? What does that mean? 
+A: Fee's are renewed daily to keep your offer "alive", see above. 
+
+Q: How does this work? 
+A: Its mostly a wrapper around Atomic Swaps, feel free to check the [Atomic Swaps Documentation for further conext](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet).
+
