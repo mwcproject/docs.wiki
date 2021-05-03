@@ -91,7 +91,7 @@ To accept a marketplace offer you like, you can just click "accept" and follow t
 
  ### Monitoring and troubleshooting
 
-If there are some errors during the swap trade, the “Marketplace” icon will start blinking. Please check the status of the Swap for error messages. You might just have a connection problem, please restore your connection if possible.
+If there are some errors during a swap trade after an offer was accepted, the “Swap” icon will start blinking. Please check the status of the Swap for error messages. You might just have a connection problem, please restore your connection if possible.
 
 ------
 
