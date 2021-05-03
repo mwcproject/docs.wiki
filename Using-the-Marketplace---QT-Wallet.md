@@ -3,6 +3,7 @@
   * [Important to know](#important-to-know)
   * [Create a Trade (Offer)](#create-a-marketplace-offer)
   * [Accept a Trade (Offer)](#accept-a-marketplace-offer)	
+  * [Monitoring and troubleshooting](#monitoring-and-troubleshooting
   * [FAQ](#faq)
 
  ### Requirements
@@ -68,6 +69,7 @@ Once The Buyer has locked their collateral, both parties will need to wait for t
 ------
 
  ### Accept a Marketplace offer
+_**WORK IN PROGRESS**_
 
 If you see an offer that you like you can accept it and follow onscreen instructions. 
 
