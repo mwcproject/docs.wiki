@@ -45,10 +45,10 @@ For BCH the fee doesn't need to be adjusted, normally each block includes all tr
  ### Create a Marketplace offer
   
  1.1) Select the marketplace Tab, select "my Offers" and make sure to choose a backup directory (this is only required once)
-![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_createoffer.png)
+ <br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/marketplace_createoffer.png)
 
  1.2) Select the Secondary Currency you want to Swap your MWC for and how many MWC to buy or sell<br> 
-> **There are some Limitations on what type of addresses&Secondary Currencies can be used for Swaps**, please make sure you use a supported address type from [This List](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet#create-a-trade-offer) :
+> **There are some Limitations on what type of addresses&Secondary Currencies can be used for Swaps**, please make sure you use a supported address type from [This List](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet#create-a-trade-offer)!
 
  <br>1.3) Enter your Secondary Currency Address to receive funds from the Swap. (or a refund from the offer if it fails)
  <br>1.4) Set a TX Fee to make sure the Transaction is included in a Block by Miners before the BTC Redeem time window is over.
@@ -61,10 +61,7 @@ The default fee value is usually reasonable for the current time.
 > Transaction fees can be adjusted at any moment. If your transaction is stuck at the memory pool, you can increase the fee to decrease the time needed for confirmations.
 
 
-At this point you will need to wait for your offer to propagate through Nodes and for a Buyer/seller to accept the Trade Offer. Once accepted whoever created the offer will lock his Funds first and wait for the Buyer/seller to post the collateral.
-
-Once The Buyer has locked their collateral, both parties will need to wait for the specified number of confirmations, after which the wallet will complete the Swap, and redeem the Funds accordingly. <br>Congratulations, you swapped your MWC succesfully =) 
-
+At this point you will need to wait for your offer to propagate through Nodes and for a Buyer/seller to accept the Trade Offer. Once accepted whoever created the offer will lock his Funds first and wait for the Buyer/seller to post the collateral. Leave the wallet online and it will complete the Swap for you. 
 
 ------
 
@@ -87,7 +84,6 @@ To accept a marketplace offer you like, you can just click "acceppt" and follow 
 
  ### Monitoring and troubleshooting
 If there are some errors during the swap trade, the “Marketpalce” icon will start blinking. Please check the status of the Swap for error messages. You might just have a connection problem, please restore your connection if possible.
-
 
 ------
 
