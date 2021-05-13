@@ -8,6 +8,7 @@
 <details>
   <summary>Sending Guides</summary>
 
+* [Create Swap Offer - QT Wallet](https://github.com/mwcproject/docs/wiki/Using-the-Atomic-Swap-Marketplace-QT-Wallet#create-a-marketplace-offer)
 * [Send via Atomic Swap - QT Wallet](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet#create-a-trade-offer)
 * [Send via HTTP - QT Wallet](https://github.com/mwcproject/docs/wiki/Send-via-HTTP-using-the-QT-Wallet)
 * [Send via HTTP - CLI Wallet](https://github.com/mwcproject/docs/wiki/Send-via-HTTP-using-the-CLI-Wallet)
@@ -23,6 +24,7 @@
 <details>
   <summary>Receiving Guides</summary>
 
+* [Accept Swap Offer - QT Wallet](https://github.com/mwcproject/docs/wiki/Using-the-Atomic-Swap-Marketplace-QT-Wallet#accept-a-marketplace-offer)
 * [Receive via Atomic Swap - QT Wallet](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet#accept-a-trade-offer)
 * [Receive via HTTP (NGrok) - QT Wallet](https://github.com/mwcproject/docs/wiki/Receive-via-HTTP-with-ngrok-using-a-QT-Wallet)
 * [Receive via HTTP (Port Forwarding) - QT Wallet](https://github.com/mwcproject/docs/wiki/Receive-via-HTTP-with-a-forwarded-Port-using-a-QT-Wallet)
