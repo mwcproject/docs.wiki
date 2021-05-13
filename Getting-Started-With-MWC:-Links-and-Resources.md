@@ -26,7 +26,7 @@ If you are using the QT Wallet the [GUI Wallet Guides](https://github.com/mwcpro
 
 ### Receiving Funds
 
-* [Accepting Swap Offer - QT Wallet](https://github.com/mwcproject/docs/wiki/Using-the-Atomic-Swap-Marketplace-QT-Wallet#accept-a-marketplace-offer)
+* [Accept Swap Offer - QT Wallet](https://github.com/mwcproject/docs/wiki/Using-the-Atomic-Swap-Marketplace-QT-Wallet#accept-a-marketplace-offer)
 * [Receive via Atomic Swap - QT Wallet](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet#accept-a-trade-offer)
 * [Receive via HTTP (NGrok) using the QT Wallet](Receive-via-HTTP-with-ngrok-using-a-QT-Wallet)
 * [Receive via HTTP (Port Forwarding) using the QT Wallet](Receive-via-HTTP-with-a-forwarded-Port-using-a-QT-Wallet)
