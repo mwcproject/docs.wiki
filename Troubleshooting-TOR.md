@@ -4,9 +4,18 @@ To send and receive via TOR, TOR needs to be running.
 Here is a List of known Issue(s) which might cause a Problem
 
 ## Known Issues
-
+* [Tor can't start with Error 127 (Unix)](https://github.com/mwcproject/docs/wiki/Troubleshooting-TOR/#tor-cant-start-with-error-127-unix)
 * [Foreign API Listener bound to '0.0.0.0:3415' (Windows)](https://github.com/mwcproject/docs/wiki/Troubleshooting-TOR/#foreign-api-listener-bound-to-00003415-windows)
 * [Unable to start TOR Listener; Check that TOR is installed and on your path (CLI/Windows Only)](https://github.com/mwcproject/docs/wiki/Troubleshooting-TOR#unable-to-start-tor-listener-check-that-tor-is-installed-and-on-your-path-cliwindows-only)
+
+### Tor can't start with Error 127 (Unix)
+
+On some Unix Distributions the tor binary included with the QT may not be suitable. 
+If you get an error "127" trying to start the wallet you need to use the allready included TOR binary of your Distro. 
+
+To do this you can change the `tor_path = "build in"` in  the `mwc-gui-wallet-v3.conf` file ot the fullpath of TOR. 
+1) Open a Temrinal and type "whereis tor" and copy this path
+2) Move into `~/mwc-qt-wallet` to edit the Configuration file and replace `tor_path = "build in"` with the path you received from step 1
 
 ### Foreign API Listener bound to '0.0.0.0:3415' (Windows)
 
