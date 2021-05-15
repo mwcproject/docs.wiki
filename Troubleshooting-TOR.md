@@ -14,7 +14,7 @@ On some Unix Distributions the tor binary included with the QT may not be suitab
 If you get an error "127" trying to start the wallet you need to use the allready included TOR binary of your Distro. 
 You can change the `tor_path` in  the `mwc-gui-wallet-v3.conf` file to the fullpath of TOR. 
 
-1) Open a Temrinal and type "whereis tor" and copy this path
+1) Open a Terminal and type "whereis tor" and copy this path
 2) Move into `~/mwc-qt-wallet` to edit the Configuration file and replace `tor_path = "build in"` with the path you received from step 1
 
 ### Foreign API Listener bound to '0.0.0.0:3415' (Windows)
