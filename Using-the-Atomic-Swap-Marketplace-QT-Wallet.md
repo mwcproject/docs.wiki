@@ -15,6 +15,10 @@ Before you start, make sure your Software is up to date and to _carefully_ read 
 
  ------
 
+ ### Explanation Videos
+In addition to this document there is also [a Video explaining the Marketplace process](https://www.youtube.com/watch?v=0FWR3xFQK78). <br>For more Information consider checking the [Video explaining the Swap process](https://www.youtube.com/watch?v=qSYP-uq4KX0) or reading through [the Atomic Swap Documentation](https://github.com/mwcproject/docs/wiki/Atomic-Swaps-using-the-QT-Wallet).
+
+ ------
  ### Important to know
  
 Atomic Swaps are a special way to make sure a crosschain peer to peer trade either completes on both sides, or not at all. 
