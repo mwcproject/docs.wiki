@@ -2,8 +2,8 @@
   * [Requirements](#Requirements)
   * [Explanation Video](#Explanation-Video)
   * [Important to know](#important-to-know)
-  * [Supported Address Types](#supported-address-types)
   * [Create a Trade (Offer)](#create-a-trade-offer)
+  * [Supported Address Types](#supported-address-types)
   * [Accept a Trade (Offer)](#accept-a-trade-offer)	
   * [Monitoring and Troubleshooting](Monitoring-and-troubleshooting)
   * [Safety Advisory](#Safety-Advisory)	
@@ -12,19 +12,19 @@
 To follow this tutorial, you will need the following:
 
 Up-to-date MWC QT-Wallet Software: https://github.com/mwcproject/mwc-qt-wallet/releases <br>
-Before you start, make sure your Software is up to date and to _carefully_ read through needed instructions. 
 
  ------
 
  ### Explanation Video
-In addition to this document there is also [a Video explaining the Swap process](https://www.youtube.com/watch?v=qSYP-uq4KX0), but consider reading through this document first to understand important context about Atomic Swaps.
+In addition to this document there is also [a Video explaining the Swap process](https://www.youtube.com/watch?v=qSYP-uq4KX0)<br> Please consider reading through this document first to understand important context about Atomic Swaps.
 
  ------
-
- ### Important to know
+### Important to know
+ <details open>
+  <summary>Here are the most important key Details about Swaps:</summary>
  
 
-Atomic Swaps are a special way to make sure a crosschain peer to peer trade either completes on both sides, or not at all. 
+<br>Atomic Swaps are a special way to make sure a crosschain peer to peer trade either completes on both sides, or not at all. 
 This enables trustless trades between 2 parties without an exchange, but for this to work there are 2 important requirements, 1 relates to "acting in a timely manner" and a second one relates to not setting fee values high enough. 
 
 Due to the nature of Swaps using Multisigs there are technically 2 transactions connected to a trade, the first one "locks" the assets into the multisig. 
@@ -62,17 +62,12 @@ The QT wallet does it's best to protect you from possible mistakes. You will not
 
 Every swap trade uses special secret keys and signatures from another party. As a result, if you lost this data during some hardware failure, you will lose access to your funds which are used in ongoing Swaps. By default the QT wallet forces you to backup your trade data that is needed to refund your trade (this backup doesn’t cover redeem steps). The Trade will be stopped until you successfully saved the trade data. The secondary backup is optional, it doesn't stop the trade and it can be skipped. With the secondary backup you will be able to redeem your funds or get a refund if your peer walks away.
 For the backup we recommend using external data storage that will survive possible hardware failure.
-
+</details>
 
 ------
 
  ### Create a Trade offer
   
-If you have another party that wants to trade with you, you just need their mwcmqs:// or tor-address in order to send a Proposal. 
-Both, mwcmqs- and TOR- addresses are shown on the “Receive” page.<br><br>
-Once both parties have agreed upon exchange Rates and locktimes you can create an offer as follows: 
-
- 1.1) Select the Secondary Currency you want to Swap your MWC for<br> 
 > **There are some Limitations on what type of addresses can be used for Swaps**, please make sure you use a supported address type from the list below:
 #### Supported Address Types
 <details open>
@@ -137,11 +132,15 @@ _**BTC:**_   (https://en.bitcoin.it/wiki/List_of_address_prefixes)
    - Testnet pubkey hash, leading symbol is ‘m’ or ‘n’
 </details>
 
+<br>If you have another party that wants to trade with you, you just need their mwcmqs:// or tor-address in order to send a Proposal. <br>
+Both, mwcmqs- and TOR- addresses are shown on the “Receive” page.<br>
+Once both parties have agreed upon exchange Rates and locktimes you can create an offer as follows: 
 
- <br>1.2) Enter your Bitcoin Address to receive the funds from the Swap. 
+ 1.1) Select the Secondary Currency you want to Swap your MWC for<br> 
+ 1.2) Enter your Bitcoin Address to receive the funds from the Swap. 
  <br>1.3) Enter the mwcmqs:// or .onion tor address into the "Send Offer to..." Field.
  <br>1.4) Click "continue" 
-<br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Createoffer1.png)
+<br><img src="https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Createoffer1.png" width="70%" height="70%">
 
  2.1) Set an "Offer Expiration time" - the Offer is only Valid for this time-frame.
 Please include enough time to start locking the funds in this time-frame.
@@ -152,16 +151,16 @@ The default fee value is usually reasonable for the current time.
 
 > fees can be adjusted at any moment. If your transaction is stuck at the memory pool, you can increase the fee to decrease the time needed for confirmations.
 
-<br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Createoffer2.png)
+<br><img src="https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Createoffer2.png" width="70%" height="70%">
 
 The next window (not displayed here) will display the parameters you have chosen for your trade.Please make sure to review all the parameters of the Trade. <br>If you are sure everything is correct and the Fee/Redemtion time is high enough click "Send Offer".
 
 At this point you will need to wait for the Buyer to accept the Trade Offer. Once accepted your Wallet will Lock your MWC Funds automatically and wait for the Buyer to post the BTC collateral. The Wallet will ask you to Backup the Trade to File, if possible save this externally on an USB drive to make sure you have access to those funds in case of catastrophic system failures (such as your hard drive dying).
 
 Once Backed-up you just need to wait for the buyer to post their funds to the lock address. This will look similar to the following Screen: 
-![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Createoffer5_waiting.png)
+<img src="https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Createoffer5_waiting.png" width="70%" height="70%">
 
-Once The Buyer has locked their collateral, both parties will need to wait for the specified number of confirmations, after which the wallet will complete the Swap, and redeem the Funds accordingly. <br>Congratulations, you swapped your MWC succesfully =) 
+Once The Buyer has locked their collateral, both parties will need to wait for the specified number of confirmations, after which the wallet will complete the Swap, and redeem the Funds accordingly. <br><br>Congratulations, you swapped your MWC succesfully =) 
 
 
 ------
@@ -169,18 +168,18 @@ Once The Buyer has locked their collateral, both parties will need to wait for t
  ### Accept a Trade offer
   
  1.1)When you receive a new offer, you will be notified via a pop-up dialogue. click on "review" (you can also see received Offers in the swaps window)
-<br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Receiveoffer1.png)
+<br><img src="https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Receiveoffer1.png" width="50%" height="50%">
  <br>2.1) Make sure the receiver's BTC Address is displayed as receiving address
 > If the wallet rejects the address, please ensure that your address conforms to one listed in the [Create a Trade Offer](#create-a-trade-offer) section of this guide. If the address gets rejected you may need to create a new standard legacy BTC wallet in order to receive such an address.
 
  <br>2.2) Review the Information of the Swap Offer, make sure the Redeem times&Fees are high enough.
-<br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Receiveoffer2.png)
+<br><img src="https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Receiveoffer2.png" width="60%" height="60%">
  <br>3.1) Make sure to Backup the Trade to ensure access to your funds in case of a Hardware failure.
-<br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Receiveoffer3.png)
+<br><img src=https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Receiveoffer3.png" width="60%" height="60%">
  <br>4.1) Deposit your Funds into the Multisig Address displayed to you 
 <br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Receiveoffer5.png)
  <br>5.1) Leave the Wallet open and wait for required Confirmations/Locktimes and the Wallet will redeem the MWC automatically to finish the Trade. <br>
-<br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Receiveoffer6_waiting.png)
+<br><img src="https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Receiveoffer6_waiting.png" width="60%" height="60%">
 
 
 
