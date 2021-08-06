@@ -2,6 +2,7 @@
   * [Requirements](#Requirements)
   * [Explanation Video](#Explanation-Video)
   * [Important to know](#important-to-know)
+  * [Supported Address Types](#supported-address-types)
   * [Create a Trade (Offer)](#create-a-trade-offer)
   * [Accept a Trade (Offer)](#accept-a-trade-offer)	
   * [Monitoring and Troubleshooting](Monitoring-and-troubleshooting)
@@ -73,7 +74,7 @@ Once both parties have agreed upon exchange Rates and locktimes you can create a
 
  1.1) Select the Secondary Currency you want to Swap your MWC for<br> 
 > **There are some Limitations on what type of addresses can be used for Swaps**, please make sure you use a supported address type from the list below:
-
+#### Supported Address Types
 <details open>
   <summary>Supported Address Types for Version 1.2.3 and above</summary>
 
