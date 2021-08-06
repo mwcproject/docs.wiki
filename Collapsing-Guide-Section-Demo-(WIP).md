@@ -1,4 +1,4 @@
-Currently for Demonstration purposes only!
+Currently for Demonstration purposes only! (Can be done so not expanded sections dissappear above or below the selected ones to "make them vanish")
 
 What platform are you using?
 <details>
