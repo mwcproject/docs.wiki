@@ -175,7 +175,7 @@ Once The Buyer has locked their collateral, both parties will need to wait for t
  <br>2.2) Review the Information of the Swap Offer, make sure the Redeem times&Fees are high enough.
 <br><img src="https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Receiveoffer2.png" width="60%" height="60%">
  <br>3.1) Make sure to Backup the Trade to ensure access to your funds in case of a Hardware failure.
-<br><img src=https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Receiveoffer3.png" width="60%" height="60%">
+<br><img src="https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Receiveoffer3.png" width="60%" height="60%">
  <br>4.1) Deposit your Funds into the Multisig Address displayed to you 
 <br>![](https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Receiveoffer5.png)
  <br>5.1) Leave the Wallet open and wait for required Confirmations/Locktimes and the Wallet will redeem the MWC automatically to finish the Trade. <br>
