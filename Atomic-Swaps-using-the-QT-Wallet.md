@@ -157,7 +157,7 @@ The next window (not displayed here) will display the parameters you have chosen
 
 At this point you will need to wait for the Buyer to accept the Trade Offer. Once accepted your Wallet will Lock your MWC Funds automatically and wait for the Buyer to post the BTC collateral. The Wallet will ask you to Backup the Trade to File, if possible save this externally on an USB drive to make sure you have access to those funds in case of catastrophic system failures (such as your hard drive dying).
 
-Once Backed-up you just need to wait for the buyer to post their funds to the lock address. This will look similar to the following Screen: 
+Once Backed-up you just need to wait for the buyer to post their funds to the lock address. This will look similar to the following Screen: <br>
 <img src="https://raw.githubusercontent.com/mwcproject/docs/master/static/img/QT_Swap_Createoffer5_waiting.png" width="70%" height="70%">
 
 Once The Buyer has locked their collateral, both parties will need to wait for the specified number of confirmations, after which the wallet will complete the Swap, and redeem the Funds accordingly. <br><br>Congratulations, you swapped your MWC succesfully =) 
