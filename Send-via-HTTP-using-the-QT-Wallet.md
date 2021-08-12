@@ -27,27 +27,40 @@ To follow this tutorial, you will need the following:
  7) Confirm typing your password and wait for the transaction to confirm
  
  
-- **Select the "Send" Tab of your Wallet and enter the Amount you want to send:**
+- **Select the "Send" Tab of your Wallet, choose a transaction method and enter the Amount you want to send:**
+
+<details open>
+  <summary>Desktop Screenshot</summary>
+  <img src="https://github.com/mwcproject/docs/blob/master/static/img/selectsend.png"" width="70%" height="70%">  
   
-  ![selectsend](https://github.com/mwcproject/docs/blob/master/static/img/selectsend.png "Select Send")  
+</details>
+<details>
+  <summary>Mobile Screenshot (click to expand)</summary>
+  <img src="https://github.com/mwcproject/docs/blob/master/static/img/m_selectsend.png" width="70%" height="70%">
   
-  <br />
-  <br /> 
-  <br /> 
+</details>
+
+   <br /> 
+   <br /> 
   
 - **Enter the receiving Address and click "Send"**
+
+<details open>
+  <summary>Desktop Screenshot</summary>
+  <img src="https://github.com/mwcproject/docs/blob/master/static/img/sendtransaction.png" width="70%" height="70%">  
   
-   ![sendtransaction](https://github.com/mwcproject/docs/blob/master/static/img/sendtransaction.png "sendtransaction")  
+</details>
    
-   <br />
+
    <br /> 
    <br /> 
    
 - **If you got HODL'ed Outputs, check if you want to spend those and Confirm by clicking "Continue" and enter your password**
-  
-   ![hodldialog](https://github.com/mwcproject/docs/blob/master/static/img/hodldialog.png "HODL Dialog")  
-  
-  <br />
+
+
+  <img src="https://github.com/mwcproject/docs/blob/master/static/img/hodldialog.png" width="50%" height="50%"> 
+
+
   <br /> 
   <br /> 
   
@@ -56,7 +69,7 @@ To follow this tutorial, you will need the following:
 
 ![unconfirmed](https://github.com/mwcproject/docs/blob/master/static/img/gui10.png "Unconfirmed")
 
-  <br />
+
   <br /> 
   <br />
 
@@ -65,7 +78,7 @@ To follow this tutorial, you will need the following:
 
 ![confirmed](https://github.com/mwcproject/docs/blob/master/static/img/gui11.png "awaiting confirmations")
 
-  <br />
+
   <br /> 
   <br />
 
