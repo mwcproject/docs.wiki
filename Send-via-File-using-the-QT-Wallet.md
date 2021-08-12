@@ -64,7 +64,7 @@ To follow this tutorial, you will need the following:
   <br /> 
 
 
-   - **Download the Anwserfile of the Recipient and Finalize the Transaction by Uploading it in the "Finalize" Tab of the Wallet**  <br /> 
+- **Download the Anwserfile of the Recipient and Finalize the Transaction by Uploading it in the "Finalize" Tab of the Wallet**  <br /> 
    (Hint: On exchanges you can usually Download them right after)
 
  <details open>
