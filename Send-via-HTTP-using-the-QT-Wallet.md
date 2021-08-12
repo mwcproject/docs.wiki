@@ -25,7 +25,8 @@ To follow this tutorial, you will need the following:
  6) If you have registered HODL Coins you will see a Dialog to doublecheck the Outputs that are spent.
  If you want to spend those Outputs confirm by clicking "Continue"
  7) Confirm typing your password and wait for the transaction to confirm
- 
+   <br /> 
+   <br /> 
  
 - **Select the "Send" Tab of your Wallet, choose a transaction method and enter the Amount you want to send:**
 
