@@ -56,10 +56,8 @@ To follow this tutorial, you will need the following:
    <br /> 
    <br /> 
    
-- **If you got HODL'ed Outputs, check if you want to spend those and Confirm by clicking "Continue" and enter your password**
+- **Confirm by clicking "Continue" and enter your password**
 
-
-  <img src="https://github.com/mwcproject/docs/blob/master/static/img/hodldialog.png" width="50%" height="50%"> 
 
 
   <br /> 
