@@ -30,35 +30,53 @@ To follow this tutorial, you will need the following:
  11) Select "Finalize" in the Wallet and click on "Paste Slatepack"
  12) Paste in the Response Slatepack you received and confirm the TX by typing your password
  
+ <br />
+  <br /> 
  
-- **Select the "Send" Tab of your Wallet, select the Slatepack Method and enter the Amount you want to send:**
+- **Go to the "Send" Tab of your Wallet, select the Slatepack Method and enter the Amount you want to send:**
   
-  ![selectsendfile](https://github.com/mwcproject/docs/blob/master/static/img/selectsendslatepack.png "Select Sendfile")  
+ <details open>
+  <summary>Desktop Screenshot</summary>
+  <img src="https://github.com/mwcproject/docs/blob/master/static/img/selectsendslatepack.png" width="70%" height="70%">  
+  
+</details>
+<details>
+  <summary>Mobile Screenshot (click to expand)</summary>
+  <img src="https://github.com/mwcproject/docs/blob/master/static/img/m_selectsend.png" width="35%" height="35%">
+  
+</details>
   
   <br />
   <br /> 
-  <br /> 
+
   
-- **Enter the recipients TOR Address and add a Description if you want to, then click "Continue"** (_Recipient TOR-Address is optional but required for encryption_)
+- **Enter the recipients TOR Address if available and add a Description if you want to, then click "Continue"** (_Recipients TOR-Address is optional but required for encryption of the slatepack_)
   
    ![sendtransactionfile](https://github.com/mwcproject/docs/blob/master/static/img/sendslatepack.png "sendtransactionfile")  
    
    <br />
    <br /> 
-   <br /> 
-   
+
 
 - **Exchange your Slatepack with the recipient** (Hint: This can be done via copy paste)
  
   ![createtransfile](https://github.com/mwcproject/docs/blob/master/static/img/copyslatepack.png "Create Transaction File")  
   <br />
   <br /> 
-  <br />
+
 
 - **Receive the response Slatepack of the Recipient and Finalize the Transaction in the "Finalize" Tab of the Wallet** (Hint: This can be done via copy paste)
 
-  ![finalizefile](https://github.com/mwcproject/docs/blob/master/static/img/finalizeslatepack.png "Finalize Anwserfile")  
- 
+ <details open>
+  <summary>Desktop Screenshot</summary>
+  <img src="https://github.com/mwcproject/docs/blob/master/static/img/finalizeslatepack.png" width="70%" height="70%">  
+  
+</details>
+<details>
+  <summary>Mobile Screenshot (click to expand)</summary>
+  <img src="https://github.com/mwcproject/docs/blob/master/static/img/m_finalizefile.png" width="35%" height="35%">
+  
+</details> 
   <br />
   <br /> 
   <br />
