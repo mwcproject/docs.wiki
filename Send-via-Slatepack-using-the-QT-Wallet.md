@@ -73,7 +73,7 @@ To follow this tutorial, you will need the following:
   <br />
 
 
-- **Once the transaction is confirmed and sent, the recipient needs to wait for enough confirmations (set to 10 blocks by default) to spend the fund received recently.**   
+- **Once the transaction is confirmed and sent, the recipient needs to wait for enough confirmations to spend the fund received recently.(set to 10 blocks by default) **   
 
 ![confirmed](https://github.com/mwcproject/docs/blob/master/static/img/gui11.png "awaiting confirmations")
 
