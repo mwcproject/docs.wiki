@@ -36,7 +36,7 @@ To follow this tutorial, you will need the following:
 </details>
 <details>
   <summary>Mobile Screenshot (click to expand)</summary>
-  <img src="https://github.com/mwcproject/docs/blob/master/static/img/m_selectsend.png" width="70%" height="70%">
+  <img src="https://github.com/mwcproject/docs/blob/master/static/img/m_selectsend.png" width="50%" height="50%">
   
 </details>
 
