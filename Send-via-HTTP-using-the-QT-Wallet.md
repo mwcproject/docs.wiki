@@ -67,7 +67,7 @@ To follow this tutorial, you will need the following:
 
 - **To check the current status of the transaction the receiver can go in the _Transaction_ tab. We will need at least to wait 2 min to see it as confirmed.**
 
-![unconfirmed](https://github.com/mwcproject/docs/blob/master/static/img/gui10.png "Unconfirmed")
+  <img src="https://github.com/mwcproject/docs/blob/master/static/img/gui10.png" width="70%" height="70%"> 
 
 
   <br /> 
@@ -76,7 +76,7 @@ To follow this tutorial, you will need the following:
 
 - **Once the transaction is confirmed and sent, the recipient needs to wait for enough confirmations (set to 10 blocks by default) to spend the fund received recently.**   
 
-![confirmed](https://github.com/mwcproject/docs/blob/master/static/img/gui11.png "awaiting confirmations")
+  <img src="https://github.com/mwcproject/docs/blob/master/static/img/gui11.png" width="70%" height="70%"> 
 
 
   <br /> 
@@ -85,7 +85,7 @@ To follow this tutorial, you will need the following:
 
 - **Once 10 confirmations (10 minutes) are reached, the recipient received his fund and can spend it directly after**.   
 
-![+10confirmation](https://github.com/mwcproject/docs/blob/master/static/img/gui12.png "+10 confirmations")
+  <img src="https://github.com/mwcproject/docs/blob/master/static/img/gui12.png" width="70%" height="70%"> 
 
 
 
