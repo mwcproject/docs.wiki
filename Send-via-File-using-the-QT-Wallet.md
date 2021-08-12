@@ -29,29 +29,29 @@ To follow this tutorial, you will need the following:
  9) Download the Anwserfile from your recipient or exchange 
  10) Select "Finalize" in the Wallet and click on "Upload a File"
  11) Confirm Typing your password and wait for the transaction to confirm
- 
+  <br />
+  <br /> 
  
 - **Select the "Send" Tab of your Wallet, select the File Method and enter the Amount you want to send:**
   
-  ![selectsendfile](https://github.com/mwcproject/docs/blob/master/static/img/selectsendfile.png "Select Sendfile")  
+ <details open>
+  <summary>Desktop Screenshot</summary>
+  <img src="https://github.com/mwcproject/docs/blob/master/static/img/selectsend.png"" width="70%" height="70%">  
+  
+</details>
+<details>
+  <summary>Mobile Screenshot (click to expand)</summary>
+  <img src="https://github.com/mwcproject/docs/blob/master/static/img/m_selectsend.png" width="35%" height="35%">
+  
+</details>
   
   <br />
   <br /> 
-  <br /> 
+
   
 - **Enter a Description if you want to and click "Send"**
-  
-   ![sendtransactionfile](https://github.com/mwcproject/docs/blob/master/static/img/sendtransactionfile.png "sendtransactionfile")  
-   
-   <br />
-   <br /> 
-   <br /> 
-   
-- **If you got HODL'ed Outputs, check if you want to spend those and Confirm clicking "Continue"**
-  
-   ![hodldialog](https://github.com/mwcproject/docs/blob/master/static/img/hodldialog.png "HODL Dialog")  
-  
-  <br />
+
+
   <br /> 
   <br /> 
   
@@ -62,39 +62,47 @@ To follow this tutorial, you will need the following:
   ![createtransfile](https://github.com/mwcproject/docs/blob/master/static/img/createtransfile.png "Create Transaction File")  
   <br />
   <br /> 
-  <br />
+
 
    - **Download the Anwserfile of the Recipient and Finalize the Transaction by Uploading it in the "Finalize" Tab of the Wallet**  <br /> 
    (Hint: On exchanges you can usually Download them right after)
 
-  ![finalizefile](https://github.com/mwcproject/docs/blob/master/static/img/finalizefile.png "Finalize Anwserfile")  
+ <details open>
+  <summary>Desktop Screenshot</summary>
+  <img src="https://github.com/mwcproject/docs/blob/master/static/img/finalizefile.png" width="70%" height="70%">  
+  
+</details>
+<details>
+  <summary>Mobile Screenshot (click to expand)</summary>
+  <img src="https://github.com/mwcproject/docs/blob/master/static/img/m_finalizefile.png" width="35%" height="35%">
+  
+</details>
  
   <br />
   <br /> 
-  <br />
+
  
  
 - **To check the current status of the transaction the receiver can go in the _Transaction_ tab. We will need at least to wait 2 min to see it as confirmed.**
 
-![unconfirmed](https://github.com/mwcproject/docs/blob/master/static/img/gui10.png "Unconfirmed")
+<img src="https://github.com/mwcproject/docs/blob/master/static/img/gui10.png" width="70%" height="70%"> 
 
   <br />
   <br /> 
-  <br />
+
 
 
 - **Once the transaction is confirmed and sent, the recipient needs to wait for enough confirmations (set to 10 blocks by default) to spend the fund received recently.**   
 
-![confirmed](https://github.com/mwcproject/docs/blob/master/static/img/gui11.png "awaiting confirmations")
+<img src="https://github.com/mwcproject/docs/blob/master/static/img/gui11.png" width="70%" height="70%"> 
 
   <br />
   <br /> 
-  <br />
 
 
 - **Once 10 confirmations (10 minutes) are reached, the recipient received his fund and can spend it directly after**.   
 
-![+10confirmation](https://github.com/mwcproject/docs/blob/master/static/img/gui12.png "+10 confirmations")
+<img src="https://github.com/mwcproject/docs/blob/master/static/img/gui12.png" width="70%" height="70%"> 
 
 
 
