@@ -83,7 +83,7 @@ To follow this tutorial, you will need the following:
 
  
  
-- **To check the current status of the transaction the receiver can go in the _Transaction_ tab. We will need at least to wait 2 min to see it as confirmed.**
+- **To check the current status of the transaction the receiver can go in the _Transactions_ tab. We will need at least to wait 2 min to see it as confirmed.**
 
 <img src="https://github.com/mwcproject/docs/blob/master/static/img/gui10.png" width="70%" height="70%"> 
 
