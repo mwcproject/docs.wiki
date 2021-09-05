@@ -1,4 +1,4 @@
-# Managing Instances in the QT Wallet
+# Managing Instances in the QT Wallet 
 
   To make sure you are seperating different Amounts of MWC you can create different Instances. <br>
   This is recommended to ensure you don't accidentally spend any of your HODL'ed Outputs. 
